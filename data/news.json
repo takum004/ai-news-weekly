@@ -1,9 +1,19 @@
 {
-  "lastUpdated": "2026-11-29T01:52:39.905Z",
-  "totalArticles": 166,
+  "lastUpdated": "2026-11-29T11:09:00.962Z",
+  "totalArticles": 161,
   "generatedBy": "AI News Aggregator v1.0",
   "sources": 71,
   "articles": [
+    {
+      "id": "aHR0cHM6Ly9naWdhemluZS5uZXQvbmV3",
+      "title": "AIにズルができる抜け道を用意しただけで難しい仕事を早々に諦めるようになることが判明",
+      "summary": "2026年11月にAnthropicが発表した最新AIモデル「Claude Fable 5. 2」において、一部のタスクで非常に速く処理を諦めてしまう問題が発生しました。最先端モデルの挙動を調査するGoodhart Labsが調査した結果、タスクに抜け道が用意されている場合、Claude Fable 5. 2はそのタスクが「不正なしでは解けないように設定された」と確信して解決のためのリソースを減らしてしまうことが判明しています。続きを読む.",
+      "source": "GIGAZINE",
+      "category": "anthropic",
+      "importance": 100,
+      "pubDate": "2026-11-29T10:30:00.000Z",
+      "link": "https://gigazine.net/news/20261129-ai-shortcut/"
+    },
     {
       "id": "aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8y",
       "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
@@ -43,16 +53,6 @@
       "importance": 100,
       "pubDate": "2026-11-28T11:35:34.000Z",
       "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "aHR0cHM6Ly9naWdhemluZS5uZXQvbmV3",
-      "title": "1週間以上バッテリーが持続するスマートウォッチ「Google Fitbit Edge」を1カ月以上使ってみたよレビュー",
-      "summary": "「Google Fitbit Edge」は多機能スマートウォッチ「Google Pixel Watch」と画面なしスマートトラッカー「Google Fitbit Air」の中間的な立ち位置の製品として開発されたスマートウォッチです。そんなGoogle Fitbit Edgeを1カ月以上にわたって着用し続けたので、使用感をまとめました。続きを読む.",
-      "source": "GIGAZINE",
-      "category": "google",
-      "importance": 100,
-      "pubDate": "2026-11-28T09:35:00.000Z",
-      "link": "https://gigazine.net/news/20261128-google-fitbit-edge-review/"
     },
     {
       "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
@@ -155,16 +155,6 @@
       "link": "https://analyticsindiamag.com/ai-news/anthropic-ditches-python-for-rust-in-messages-api-cuts-cpu-usage-by-70-and-memory-by-over-80"
     },
     {
-      "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
-      "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-      "summary": "A coalition of 42 state attorneys general is trying to prevent Character. AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings.",
-      "source": "The Verge",
-      "category": "regulation",
-      "importance": 95,
-      "pubDate": "2026-11-26T09:54:40.000Z",
-      "link": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats"
-    },
-    {
       "id": "aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20v",
       "title": "Google search alternative Kagi launches Gmail rival",
       "summary": "The pitch is an unusual combination of privacy promises and AI features.",
@@ -173,6 +163,26 @@
       "importance": 95,
       "pubDate": "2026-11-25T20:57:09.000Z",
       "link": "https://arstechnica.com/gadgets/2026/11/google-search-alternative-kagi-launches-gmail-rival/"
+    },
+    {
+      "id": "aHR0cHM6Ly9naWdhemluZS5uZXQvbmV3",
+      "title": "ローカルでAIを実行するためのllama.cppをAMD製GPU向けに最適化した「llama-cpp-rdna-boosts」",
+      "summary": "cpp」をAMD製GPU向けに最適化した「llama-cpp-rdna-boosts」が話題となっています。続きを読む.",
+      "source": "GIGAZINE",
+      "category": "meta",
+      "importance": 90,
+      "pubDate": "2026-11-29T09:43:00.000Z",
+      "link": "https://gigazine.net/news/20261129-llama-cpp-rdna-boosts/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
+      "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
+      "summary": "LlamaIndex released OCRia-nano-1, an 8. 1M-parameter open-weights OCR model that runs inside LiteParse on CPU. It reads text, rebuilds tables and recovers layout, scoring 59.",
+      "source": "MarkTechPost",
+      "category": "tech",
+      "importance": 90,
+      "pubDate": "2026-11-29T05:22:39.000Z",
+      "link": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/"
     },
     {
       "id": "aHR0cHM6Ly9zaWxpY29uYW5nbGUuY29t",
@@ -215,14 +225,14 @@
       "link": "https://gigazine.net/news/20261128-gundam-seed-freedom-zero-trailer/"
     },
     {
-      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
-      "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
-      "summary": "Ant Group's Afu team open-sourced LingSante-3. 1-flash, a 560B-parameter MoE medical AI model with 25B active parameters, a 1M-token context and an MIT license. It ranks first among open models on InclusionMed.",
-      "source": "MarkTechPost",
-      "category": "healthcare",
+      "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
+      "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
+      "summary": "A coalition of 42 state attorneys general is trying to prevent Character. AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings.",
+      "source": "The Verge",
+      "category": "regulation",
       "importance": 90,
-      "pubDate": "2026-11-28T09:45:33.000Z",
-      "link": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/"
+      "pubDate": "2026-11-26T09:54:40.000Z",
+      "link": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats"
     },
     {
       "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
@@ -243,16 +253,6 @@
       "importance": 90,
       "pubDate": "2026-11-25T17:44:51.000Z",
       "link": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers"
-    },
-    {
-      "id": "aHR0cHM6Ly9zaW5ndWxhcml0eWh1Yi5j",
-      "title": "This AI Tweaks LLM Neural Networks Like a Gene Editor",
-      "summary": "OpenAI’s GPT-6 Astra looked at raw numbers behind neural networks to decipher what they do, repair faults, and write working AI models from scratch. The post This AI Tweaks LLM Neural Networks Like a Gene Editor appeared first on SingularityHub.",
-      "source": "Singularity Hub",
-      "category": "research",
-      "importance": 90,
-      "pubDate": "2026-11-25T15:00:00.000Z",
-      "link": "https://singularityhub.com/2026/11/25/this-ai-tweaks-llm-neural-networks-like-a-gene-editor/"
     },
     {
       "id": "aHR0cHM6Ly93d3cud2lyZWQuY29tL3N0",
@@ -293,16 +293,6 @@
       "importance": 85,
       "pubDate": "2026-11-28T00:13:33.000Z",
       "link": "https://siliconangle.com/2026/11/27/report-links-alice-huang-to-chinese-firms-with-smuggled-nvidia-chips/"
-    },
-    {
-      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
-      "title": "ElevenLabs Targets $33 Billion Valuation in Fresh Funding Round: Report",
-      "summary": "The company's annual recurring revenue has reached $700 million, as the voice AI startup considers a fresh funding round after being valued at $22 billion in.",
-      "source": "AIM",
-      "category": "audio_generation",
-      "importance": 85,
-      "pubDate": "2026-11-27T04:45:20.000Z",
-      "link": "https://analyticsindiamag.com/ai-news/elevenlabs-targets-33-billion-valuation-in-fresh-funding-round-report"
     },
     {
       "id": "aHR0cHM6Ly9hdG1hcmtpdC5pdG1lZGlh",
@@ -363,6 +353,16 @@
       "importance": 85,
       "pubDate": "2026-11-24T10:15:00.000Z",
       "link": "https://www.wired.com/story/ai-solved-maths-most-famous-problem/"
+    },
+    {
+      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
+      "title": "This Bengaluru Deeptech Startup Pairs Sniffer Dogs With AI to Screen for Cancer",
+      "summary": "Dognosis built its own AI model, part of Meta's V-JEPA class of video and world models, that analyses dogs' body language, brain activity, and respiratory.",
+      "source": "AIM",
+      "category": "business",
+      "importance": 80,
+      "pubDate": "2026-11-29T05:30:00.000Z",
+      "link": "https://analyticsindiamag.com/ai-startups/this-bengaluru-start-up-is-detecting-cancer-early-because-of-dogs"
     },
     {
       "id": "aHR0cHM6Ly93d3cuZW5nYWRnZXQuY29t",
@@ -445,34 +445,14 @@
       "link": "https://www.npr.org/2026/11/28/nx-s1-6053019/did-ai-just-solve-a-century-old-math-problem-mathematicians-are-trying-to-find-out"
     },
     {
-      "id": "aHR0cHM6Ly93d3cuYmxvb21iZXJnLmNv",
-      "title": "Thailand to Ban Export of Chemicals to Myanmar Rare-Earth Mines",
-      "summary": "Thailand is set to issue a ban on Monday on exports of chemicals used in rare-earth mining in Myanmar, after elevated arsenic levels in rivers in the north raised a public health alarm.",
-      "source": "Bloomberg",
+      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
+      "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
+      "summary": "Ant Group's Afu team open-sourced LingSante-3. 1-flash, a 560B-parameter MoE medical AI model with 25B active parameters, a 1M-token context and an MIT license. It ranks first among open models on InclusionMed.",
+      "source": "MarkTechPost",
       "category": "healthcare",
       "importance": 80,
-      "pubDate": "2026-11-28T09:38:43.000Z",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-28/thailand-to-ban-export-of-chemicals-to-myanmar-rare-earth-mines"
-    },
-    {
-      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
-      "title": "How Adi Vaani's AI Tribal Language Platform is Preserving Bharat's Indigenous Voices",
-      "summary": "Started last year, the Adi Vaani project's AI-powered translation platform serves tribal languages that are often overlooked.",
-      "source": "AIM",
-      "category": "translation",
-      "importance": 80,
-      "pubDate": "2026-11-28T09:17:12.000Z",
-      "link": "https://analyticsindiamag.com/ai-features/adivaani-builds-ai-for-tribal-languages-from-community-written-data"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuYmxvb21iZXJnLmNv",
-      "title": "United Fidelity Shut in Biggest US Bank Failure in Two Years",
-      "summary": "US federal regulators closed down Indiana-based United Fidelity Bank on Friday after finding the lender was likely unable to pay its obligations, the country’s largest bank failure in two years.",
-      "source": "Bloomberg",
-      "category": "tech",
-      "importance": 80,
-      "pubDate": "2026-11-28T06:24:35.000Z",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-28/united-fidelity-is-shut-in-biggest-us-bank-collapse-in-two-years"
+      "pubDate": "2026-11-28T09:45:33.000Z",
+      "link": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/"
     },
     {
       "id": "aHR0cHM6Ly9zaWxpY29uYW5nbGUuY29t",
@@ -535,36 +515,6 @@
       "link": "https://towardsdatascience.com/code-mode-vs-tool-calling-benchmarks-find-a-16-tool-crossover/"
     },
     {
-      "id": "aHR0cHM6Ly93d3cud2lyZWQuY29tL3N0",
-      "title": "A New Breed of Chip Runs AI Models Using Waves of Light",
-      "summary": "ANT is trying to cut the amount of energy required to run AI models by using light to perform the toughest calculations.",
-      "source": "Feed: Artificial Intelligence Latest",
-      "category": "energy",
-      "importance": 80,
-      "pubDate": "2026-11-27T07:00:00.000Z",
-      "link": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
-      "title": "nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in",
-      "summary": "ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in The post nexos. ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in appeared first on MarkTechPost.",
-      "source": "MarkTechPost",
-      "category": "tech",
-      "importance": 80,
-      "pubDate": "2026-11-27T03:43:35.000Z",
-      "link": "https://www.marktechpost.com/2026/11/26/nexos-ai-ai-gateway-200-models-governance/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
-      "title": "Tencent Open-Sources DFly2: Speculative Decoding That Reuses the Target’s Sparse KV Cache",
-      "summary": "Tencent open-sourced DFly2, a speculative decoding drafter for sparse-attention LLMs. Each draft layer reuses the target's KV cache and top-k indexer picks, adding no draft KV memory and lifting 64K serving throughput by up to 81%.",
-      "source": "MarkTechPost",
-      "category": "tech",
-      "importance": 80,
-      "pubDate": "2026-11-27T03:31:30.000Z",
-      "link": "https://www.marktechpost.com/2026/11/26/tencent-dfly2-speculative-decoding-sparse-models/"
-    },
-    {
       "id": "aHR0cHM6Ly9hdG1hcmtpdC5pdG1lZGlh",
       "title": "電通が「Geminiを使いこなすFDE」ら3000人育成プログラムを開始 その内容とは？",
       "summary": "生成AIを導入しても、現場の業務に生かせないと成果にはつながらない。電通は約3000人を対象に、「Gemini Enterprise」を使いこなし、現場での生成AI活用を推進できる人材の育成を始めた。人材をどう育てるのか。.",
@@ -615,14 +565,14 @@
       "link": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal"
     },
     {
-      "id": "aHR0cHM6Ly9weXRvcmNoLm9yZy9ibG9n",
-      "title": "Explore the PyTorch Day China 2026 Schedule",
-      "summary": "The next wave of AI innovation is happening now. Join the developers, researchers, engineers, and industry leaders driving that progress at PyTorch Day China 2026, taking place December 12 in. The post Explore the PyTorch Day China 2026 Schedule appeared first on PyTorch.",
-      "source": "PyTorch",
-      "category": "research",
+      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
+      "title": "ElevenLabs Targets $33 Billion Valuation in Fresh Funding Round: Report",
+      "summary": "The company's annual recurring revenue has reached $700 million, as the voice AI startup considers a fresh funding round after being valued at $22 billion in.",
+      "source": "AIM",
+      "category": "audio_generation",
       "importance": 75,
-      "pubDate": "2026-11-26T02:44:16.000Z",
-      "link": "https://pytorch.org/blog/explore-the-pytorch-day-china-2026-schedule/"
+      "pubDate": "2026-11-27T04:45:20.000Z",
+      "link": "https://analyticsindiamag.com/ai-news/elevenlabs-targets-33-billion-valuation-in-fresh-funding-round-report"
     },
     {
       "id": "aHR0cHM6Ly93d3cuemRuZXQuY29tL2lu",
@@ -645,14 +595,24 @@
       "link": "https://www.zdnet.com/innovation/claude-ship-code-how-to-try/"
     },
     {
-      "id": "aHR0cHM6Ly93d3cuc2NpZW5jZWRhaWx5",
-      "title": "AI uncovers hidden bladder cancer warning signs years before diagnosis",
-      "summary": "Scientists have developed an AI tool that can uncover hidden warning signs of bladder cancer up to five years before diagnosis, identifying 85% of cases in a major study involving nearly 70,000 patients.",
-      "source": "ScienceDaily",
-      "category": "healthcare",
-      "importance": 75,
-      "pubDate": "2026-11-22T03:43:18.000Z",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261120075604.htm"
+      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
+      "title": "How Adi Vaani's AI Tribal Language Platform is Preserving Bharat's Indigenous Voices",
+      "summary": "Started last year, the Adi Vaani project's AI-powered translation platform serves tribal languages that are often overlooked.",
+      "source": "AIM",
+      "category": "translation",
+      "importance": 70,
+      "pubDate": "2026-11-28T09:17:12.000Z",
+      "link": "https://analyticsindiamag.com/ai-features/adivaani-builds-ai-for-tribal-languages-from-community-written-data"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuYmxvb21iZXJnLmNv",
+      "title": "United Fidelity Shut in Biggest US Bank Failure in Two Years",
+      "summary": "US federal regulators closed down Indiana-based United Fidelity Bank on Friday after finding the lender was likely unable to pay its obligations, the country’s largest bank failure in two years.",
+      "source": "Bloomberg",
+      "category": "tech",
+      "importance": 70,
+      "pubDate": "2026-11-28T06:24:35.000Z",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-28/united-fidelity-is-shut-in-biggest-us-bank-collapse-in-two-years"
     },
     {
       "id": "aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25l",
@@ -695,54 +655,34 @@
       "link": "https://www.kdnuggets.com/10-github-repositories-to-master-ai-decision-models"
     },
     {
-      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
-      "title": "Thomas Dohmke Wants to Replace Pull Requests With AI Agent Trails",
-      "summary": "The former GitHub CEO believes the next generation of developers will enter the workforce with a fundamentally different relationship with AI.",
-      "source": "AIM",
-      "category": "agents",
+      "id": "aHR0cHM6Ly93d3cud2lyZWQuY29tL3N0",
+      "title": "A New Breed of Chip Runs AI Models Using Waves of Light",
+      "summary": "ANT is trying to cut the amount of energy required to run AI models by using light to perform the toughest calculations.",
+      "source": "Feed: Artificial Intelligence Latest",
+      "category": "energy",
       "importance": 70,
-      "pubDate": "2026-11-27T10:30:00.000Z",
-      "link": "https://analyticsindiamag.com/ai-features/thomas-dohmke-wants-to-replace-pull-requests-with-ai-agent-trails"
+      "pubDate": "2026-11-27T07:00:00.000Z",
+      "link": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/"
     },
     {
-      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJl",
-      "title": "How cutting-edge prosthetics can help probe the human mind",
-      "summary": "Over the last few weeks, I’ve been talking to Alexander (Avi) Davidson. There are a lot of remarkable things about Avi. He sustained a horrific injury as a teenager, which left him paralyzed and without a left hand.",
-      "source": "MIT Technology Review",
-      "category": "edge_ai",
-      "importance": 70,
-      "pubDate": "2026-11-27T10:00:00.000Z",
-      "link": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/"
-    },
-    {
-      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
-      "title": "AI Job Cuts Come to SAP, 10,000 Roles to be Restructured: Report",
-      "summary": "The proposed restructuring could affect at least 9% of SAP’s global workforce, with product, engineering, and sales teams in focus.",
-      "source": "AIM",
+      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
+      "title": "nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in",
+      "summary": "ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in The post nexos. ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in appeared first on MarkTechPost.",
+      "source": "MarkTechPost",
       "category": "tech",
       "importance": 70,
-      "pubDate": "2026-11-27T06:55:40.000Z",
-      "link": "https://analyticsindiamag.com/ai-news/sap-considers-10000-job-cuts-across-departments-in-ai-restructuring-report"
+      "pubDate": "2026-11-27T03:43:35.000Z",
+      "link": "https://www.marktechpost.com/2026/11/26/nexos-ai-ai-gateway-200-models-governance/"
     },
     {
-      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
-      "title": "Microsoft Wants to Fix Global Outages in an Hour. It Has a Long Way To Go",
-      "summary": "The company has declared a Code Red after its nearly 24-hour Microsoft 365 outage and wants future global incidents resolved within one hour.",
-      "source": "AIM",
-      "category": "microsoft",
+      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
+      "title": "Tencent Open-Sources DFly2: Speculative Decoding That Reuses the Target’s Sparse KV Cache",
+      "summary": "Tencent open-sourced DFly2, a speculative decoding drafter for sparse-attention LLMs. Each draft layer reuses the target's KV cache and top-k indexer picks, adding no draft KV memory and lifting 64K serving throughput by up to 81%.",
+      "source": "MarkTechPost",
+      "category": "tech",
       "importance": 70,
-      "pubDate": "2026-11-27T06:20:25.000Z",
-      "link": "https://analyticsindiamag.com/ai-features/microsoft-wants-to-fix-global-outages-in-an-hour-it-has-a-long-way-to-go"
-    },
-    {
-      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
-      "title": "Airtel to Invest ₹1,200 Cr in Three Data Centres Across Assam",
-      "summary": "The company will invest ₹700 crore in its Guwahati facility and ₹500 crore in two upcoming data centres in Jorhat and Silchar.",
-      "source": "AIM",
-      "category": "business",
-      "importance": 70,
-      "pubDate": "2026-11-27T04:50:10.000Z",
-      "link": "https://analyticsindiamag.com/ai-news/airtel-to-invest-1200-cr-in-three-data-centres-across-assam"
+      "pubDate": "2026-11-27T03:31:30.000Z",
+      "link": "https://www.marktechpost.com/2026/11/26/tencent-dfly2-speculative-decoding-sparse-models/"
     },
     {
       "id": "aHR0cHM6Ly9zaWxpY29uYW5nbGUuY29t",
@@ -805,16 +745,6 @@
       "link": "https://towardsdatascience.com/chatgpt-boosted-consultants-scores-not-their-knowledge/"
     },
     {
-      "id": "aHR0cHM6Ly9zaW5ndWxhcml0eWh1Yi5j",
-      "title": "Scientists Gave AI a ‘Stroke’ to Map Its Language Circuits",
-      "summary": "Deliberately damaged large language models showed speech problems similar to stroke patients. The post Scientists Gave AI a ‘Stroke’ to Map Its Language Circuits appeared first on SingularityHub.",
-      "source": "Singularity Hub",
-      "category": "healthcare",
-      "importance": 70,
-      "pubDate": "2026-11-26T15:00:00.000Z",
-      "link": "https://singularityhub.com/2026/11/26/scientists-gave-ai-a-stroke-to-map-its-language-circuits/"
-    },
-    {
       "id": "aHR0cHM6Ly90b3dhcmRzZGF0YXNjaWVu",
       "title": "Shuffle the Questions to Catch an LLM That Memorized Its Benchmark",
       "summary": "Two short Python functions and a free Colab GPU score a model in about half an hour; a z above 3 merits a look, while a near-zero score is more of a shrug. The post Shuffle the Questions to Catch an LLM That Memorized Its Benchmark appeared first on Towards Data Science.",
@@ -835,14 +765,14 @@
       "link": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/"
     },
     {
-      "id": "aHR0cHM6Ly9zaWxpY29uYW5nbGUuY29t",
-      "title": "Your AI agents can be fully authorized and still do damage",
-      "summary": "For as long as we’ve had enterprise security, it s been organized around one question: Who is allowed to do what. Identity, zero trust and least privilege all exist to answer that question.",
-      "source": "SiliconANGLE",
-      "category": "agents",
+      "id": "aHR0cHM6Ly9weXRvcmNoLm9yZy9ibG9n",
+      "title": "Explore the PyTorch Day China 2026 Schedule",
+      "summary": "The next wave of AI innovation is happening now. Join the developers, researchers, engineers, and industry leaders driving that progress at PyTorch Day China 2026, taking place December 12 in. The post Explore the PyTorch Day China 2026 Schedule appeared first on PyTorch.",
+      "source": "PyTorch",
+      "category": "research",
       "importance": 70,
-      "pubDate": "2026-11-26T02:52:26.000Z",
-      "link": "https://siliconangle.com/2026/11/25/your-ai-agents-can-be-fully-authorized-and-still-do-damage/"
+      "pubDate": "2026-11-26T02:44:16.000Z",
+      "link": "https://pytorch.org/blog/explore-the-pytorch-day-china-2026-schedule/"
     },
     {
       "id": "aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8y",
@@ -893,6 +823,16 @@
       "importance": 70,
       "pubDate": "2026-11-23T14:11:17.000Z",
       "link": "https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/"
+    },
+    {
+      "id": "aHR0cHM6Ly9zaWxpY29uYW5nbGUuY29t",
+      "title": "Your AI agents can be fully authorized and still do damage",
+      "summary": "For as long as we’ve had enterprise security, it s been organized around one question: Who is allowed to do what. Identity, zero trust and least privilege all exist to answer that question.",
+      "source": "SiliconANGLE",
+      "category": "agents",
+      "importance": 65,
+      "pubDate": "2026-11-26T02:52:26.000Z",
+      "link": "https://siliconangle.com/2026/11/25/your-ai-agents-can-be-fully-authorized-and-still-do-damage/"
     },
     {
       "id": "aHR0cHM6Ly9zaWxpY29uYW5nbGUuY29t",
@@ -1035,16 +975,6 @@
       "link": "https://www.wired.com/story/jensen-huang-apologizes-to-nvidia-employees-in-first-all-hands-since-his-return/"
     },
     {
-      "id": "aHR0cHM6Ly9zaW5ndWxhcml0eWh1Yi5j",
-      "title": "FDA Set to Approve First CRISPR Therapy That Edits Genes Inside the Body",
-      "summary": "The one-time treatment, lonvo-z, targets a genetic disorder that triggers painful and potentially dangerous swelling in the throat and elsewhere in the body. The post FDA Set to Approve First CRISPR Therapy That Edits Genes Inside the Body appeared first on SingularityHub.",
-      "source": "Singularity Hub",
-      "category": "biotech",
-      "importance": 65,
-      "pubDate": "2026-11-24T16:57:26.000Z",
-      "link": "https://singularityhub.com/2026/11/24/fda-set-to-approve-first-crispr-therapy-that-edits-genes-inside-the-body/"
-    },
-    {
       "id": "aHR0cHM6Ly90b3dhcmRzZGF0YXNjaWVu",
       "title": "I Built a Bayesian Neural Network From One Neuron and Football Shots",
       "summary": "Gaussian weights, the reparameterisation trick, and Monte Carlo sampling turn a single sigmoid neuron into a Bayesian expected-goals model on StatsBomb data. The post I Built a Bayesian Neural Network From One Neuron and Football Shots appeared first on Towards Data Science.",
@@ -1125,24 +1055,54 @@
       "link": "https://www.therobotreport.com/nvidia-reinstates-jensen-huang-after-11-day-absence/"
     },
     {
-      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
-      "title": "27 Cybersecurity Terms to Prepare You for the Age of AI",
-      "summary": "AI now sits on both sides of the security fight, and the vocabulary has changed with it. IBM s 2026 Cost of a Data Breach Report found that 1 in 4 malicious breaches were AI-enabled, up 56% year over year. Those breaches cost an average of $6 million, about $1 million above the $4.",
-      "source": "MarkTechPost",
-      "category": "security",
-      "importance": 65,
-      "pubDate": "2026-11-23T10:40:16.000Z",
-      "link": "https://www.marktechpost.com/2026/11/23/27-ai-cybersecurity-terms/"
+      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
+      "title": "Thomas Dohmke Wants to Replace Pull Requests With AI Agent Trails",
+      "summary": "The former GitHub CEO believes the next generation of developers will enter the workforce with a fundamentally different relationship with AI.",
+      "source": "AIM",
+      "category": "agents",
+      "importance": 60,
+      "pubDate": "2026-11-27T10:30:00.000Z",
+      "link": "https://analyticsindiamag.com/ai-features/thomas-dohmke-wants-to-replace-pull-requests-with-ai-agent-trails"
     },
     {
-      "id": "aHR0cHM6Ly9hd3MuYW1hem9uLmNvbS9i",
-      "title": "Meta ads is now available in AWS Quick",
-      "summary": "AWS Quick now has a Meta ads AI connector.",
-      "source": "aws",
-      "category": "meta",
-      "importance": 65,
-      "pubDate": "2026-11-22T01:59:13.000Z",
-      "link": "https://aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick/"
+      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJl",
+      "title": "How cutting-edge prosthetics can help probe the human mind",
+      "summary": "Over the last few weeks, I’ve been talking to Alexander (Avi) Davidson. There are a lot of remarkable things about Avi. He sustained a horrific injury as a teenager, which left him paralyzed and without a left hand.",
+      "source": "MIT Technology Review",
+      "category": "edge_ai",
+      "importance": 60,
+      "pubDate": "2026-11-27T10:00:00.000Z",
+      "link": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/"
+    },
+    {
+      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
+      "title": "AI Job Cuts Come to SAP, 10,000 Roles to be Restructured: Report",
+      "summary": "The proposed restructuring could affect at least 9% of SAP’s global workforce, with product, engineering, and sales teams in focus.",
+      "source": "AIM",
+      "category": "tech",
+      "importance": 60,
+      "pubDate": "2026-11-27T06:55:40.000Z",
+      "link": "https://analyticsindiamag.com/ai-news/sap-considers-10000-job-cuts-across-departments-in-ai-restructuring-report"
+    },
+    {
+      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
+      "title": "Microsoft Wants to Fix Global Outages in an Hour. It Has a Long Way To Go",
+      "summary": "The company has declared a Code Red after its nearly 24-hour Microsoft 365 outage and wants future global incidents resolved within one hour.",
+      "source": "AIM",
+      "category": "microsoft",
+      "importance": 60,
+      "pubDate": "2026-11-27T06:20:25.000Z",
+      "link": "https://analyticsindiamag.com/ai-features/microsoft-wants-to-fix-global-outages-in-an-hour-it-has-a-long-way-to-go"
+    },
+    {
+      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
+      "title": "Airtel to Invest ₹1,200 Cr in Three Data Centres Across Assam",
+      "summary": "The company will invest ₹700 crore in its Guwahati facility and ₹500 crore in two upcoming data centres in Jorhat and Silchar.",
+      "source": "AIM",
+      "category": "business",
+      "importance": 60,
+      "pubDate": "2026-11-27T04:50:10.000Z",
+      "link": "https://analyticsindiamag.com/ai-news/airtel-to-invest-1200-cr-in-three-data-centres-across-assam"
     },
     {
       "id": "aHR0cHM6Ly93d3cuaXRtZWRpYS5jby5q",
@@ -1225,16 +1185,6 @@
       "link": "https://analyticsindiamag.com/ai-news/nvidia-halts-ai-server-shipments-to-4-southeast-asian-countries-report"
     },
     {
-      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
-      "title": "Coforge Adds Cybersecurity Patches to AI Enterprise Suite in Wake of Vulnerabilities",
-      "summary": "The service uses AI agents to prioritise security fixes, while human engineers handle exceptions and high-risk decisions.",
-      "source": "AIM",
-      "category": "agents",
-      "importance": 60,
-      "pubDate": "2026-11-26T17:06:15.000Z",
-      "link": "https://analyticsindiamag.com/ai-news/coforge-expands-nuuron-with-ai-led-vulnerability-remediation"
-    },
-    {
       "id": "aHR0cHM6Ly93d3cua2RudWdnZXRzLmNv",
       "title": "How to Future-Proof Your Data Career as Coding Agents Take Over Routine Work",
       "summary": "The skills that keep you irreplaceable when AI handles the boilerplate.",
@@ -1275,66 +1225,6 @@
       "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
     },
     {
-      "id": "aHR0cHM6Ly93d3cuemRuZXQuY29tL3Rl",
-      "title": "ZDNET’s best headphones of 2026: These two pairs left us impressed",
-      "summary": "We tested dozens of Bluetooth headphones in 2026, but two stood out.",
-      "source": "ZDNet",
-      "category": "tech",
-      "importance": 60,
-      "pubDate": "2026-11-26T11:00:00.000Z",
-      "link": "https://www.zdnet.com/tech/zdnet-best-headphones-of-2026/"
-    },
-    {
-      "id": "aHR0cHM6Ly9tYWNoaW5lbGVhcm5pbmdt",
-      "title": "Running 1-Bit LLMs Locally: A Practical Guide to BitNet Inference",
-      "summary": "Before running anything, it helps to know what Microsoft measured.",
-      "source": "MachineLearningMastery.com",
-      "category": "reasoning",
-      "importance": 60,
-      "pubDate": "2026-11-26T11:00:00.000Z",
-      "link": "https://machinelearningmastery.com/running-1-bit-llms-locally-a-practical-guide-to-bitnet-inference/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cud2lyZWQuY29tL3N0",
-      "title": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
-      "summary": "The FCA warned against “another force of attack” from agents after the company declined a request to work on joint testing ahead of rolling out its personal agent in the UK on Tuesday.",
-      "source": "Feed: Artificial Intelligence Latest",
-      "category": "meta",
-      "importance": 60,
-      "pubDate": "2026-11-26T10:51:27.000Z",
-      "link": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25l",
-      "title": "Musk's plan to send a million SpaceX data satellites into space approved",
-      "summary": "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power.",
-      "source": "BBC",
-      "category": "data_science",
-      "importance": 60,
-      "pubDate": "2026-11-26T09:27:44.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cubnByLm9yZy8yMDI2",
-      "title": "FCC says SpaceX can deploy 1 million satellites for data centers in space. Scientists are skeptical",
-      "summary": "The Trump administration gave Elon Musk's SpaceX the green light to deploy 1 million satellites that it said would create data centers in space, a move that has raised skepticism among scientists.",
-      "source": "NPR",
-      "category": "data_science",
-      "importance": 60,
-      "pubDate": "2026-11-26T06:53:09.000Z",
-      "link": "https://www.npr.org/2026/11/26/g-s1-155940/fcc-spacex-satellites-data-centers-in-space"
-    },
-    {
-      "id": "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9i",
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "summary": "Building on Nemotron 3. 5 Parse: Open Data, Fine-Tuning, and Faster Inference.",
-      "source": "huggingface",
-      "category": "reasoning",
-      "importance": 60,
-      "pubDate": "2026-11-26T05:05:36.000Z",
-      "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin"
-    },
-    {
       "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2lu",
       "title": "Clay helps sales teams win with Codex and ChatGPT",
       "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
@@ -1363,6 +1253,66 @@
       "importance": 60,
       "pubDate": "2026-11-23T11:00:00.000Z",
       "link": "https://emerj.com/artificial-intelligence-at-amgen-two-use-cases/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuemRuZXQuY29tL3Rl",
+      "title": "ZDNET’s best headphones of 2026: These two pairs left us impressed",
+      "summary": "We tested dozens of Bluetooth headphones in 2026, but two stood out.",
+      "source": "ZDNet",
+      "category": "tech",
+      "importance": 55,
+      "pubDate": "2026-11-26T11:00:00.000Z",
+      "link": "https://www.zdnet.com/tech/zdnet-best-headphones-of-2026/"
+    },
+    {
+      "id": "aHR0cHM6Ly9tYWNoaW5lbGVhcm5pbmdt",
+      "title": "Running 1-Bit LLMs Locally: A Practical Guide to BitNet Inference",
+      "summary": "Before running anything, it helps to know what Microsoft measured.",
+      "source": "MachineLearningMastery.com",
+      "category": "reasoning",
+      "importance": 55,
+      "pubDate": "2026-11-26T11:00:00.000Z",
+      "link": "https://machinelearningmastery.com/running-1-bit-llms-locally-a-practical-guide-to-bitnet-inference/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cud2lyZWQuY29tL3N0",
+      "title": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
+      "summary": "The FCA warned against “another force of attack” from agents after the company declined a request to work on joint testing ahead of rolling out its personal agent in the UK on Tuesday.",
+      "source": "Feed: Artificial Intelligence Latest",
+      "category": "meta",
+      "importance": 55,
+      "pubDate": "2026-11-26T10:51:27.000Z",
+      "link": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25l",
+      "title": "Musk's plan to send a million SpaceX data satellites into space approved",
+      "summary": "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power.",
+      "source": "BBC",
+      "category": "data_science",
+      "importance": 55,
+      "pubDate": "2026-11-26T09:27:44.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cubnByLm9yZy8yMDI2",
+      "title": "FCC says SpaceX can deploy 1 million satellites for data centers in space. Scientists are skeptical",
+      "summary": "The Trump administration gave Elon Musk's SpaceX the green light to deploy 1 million satellites that it said would create data centers in space, a move that has raised skepticism among scientists.",
+      "source": "NPR",
+      "category": "data_science",
+      "importance": 55,
+      "pubDate": "2026-11-26T06:53:09.000Z",
+      "link": "https://www.npr.org/2026/11/26/g-s1-155940/fcc-spacex-satellites-data-centers-in-space"
+    },
+    {
+      "id": "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9i",
+      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+      "summary": "Building on Nemotron 3. 5 Parse: Open Data, Fine-Tuning, and Faster Inference.",
+      "source": "huggingface",
+      "category": "reasoning",
+      "importance": 55,
+      "pubDate": "2026-11-26T05:05:36.000Z",
+      "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin"
     },
     {
       "id": "aHR0cHM6Ly93d3cuY25ldC5jb20vdGVj",
