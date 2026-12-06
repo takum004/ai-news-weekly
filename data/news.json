@@ -1,9 +1,19 @@
 {
-  "lastUpdated": "2026-12-06T02:03:24.656Z",
+  "lastUpdated": "2026-12-06T11:03:02.519Z",
   "totalArticles": 200,
   "generatedBy": "AI News Aggregator v1.0",
   "sources": 71,
   "articles": [
+    {
+      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
+      "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
+      "summary": "Amazon released Chronos-3, an Apache 2. 0 time series foundation model family from 25M to 1. It forecasts zero-shot with 32K context and can be steered with plain-text notes about holidays or launches.",
+      "source": "MarkTechPost",
+      "category": "tech",
+      "importance": 100,
+      "pubDate": "2026-12-06T04:15:25.000Z",
+      "link": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/"
+    },
     {
       "id": "aHR0cHM6Ly9pbm5vdmF0b3BpYS5qcC9h",
       "title": "AIに下書き、公開は人──Claude Code で WordPress を運用する「AIサイト運用担当者 養成講座」開講",
@@ -125,16 +135,6 @@
       "link": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "source": "Open",
-      "category": "openai",
-      "importance": 100,
-      "pubDate": "2026-12-05T09:00:00.000Z",
-      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography"
-    },
-    {
       "id": "aHR0cHM6Ly9iYWlyLmJlcmtlbGV5LmVk",
       "title": "Fantastic ML Discoveries and Where to Find Them",
       "summary": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough.",
@@ -183,26 +183,6 @@
       "importance": 100,
       "pubDate": "2026-12-04T21:02:42.000Z",
       "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
-      "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
-      "summary": "Google released MedGemma 2, an open-weight medical model built on Gemma 4. The 26B MoE scores 86. 3 on MedAgentBench, while the E4B version runs offline on phones, tablets, and laptops.",
-      "source": "MarkTechPost",
-      "category": "google",
-      "importance": 100,
-      "pubDate": "2026-12-04T08:17:08.000Z",
-      "link": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/"
-    },
-    {
-      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
-      "title": "Google Launches MedGemma 2 Healthcare AI With Native Tool Calling",
-      "summary": "Healthcare developers can access Google's MedGemma 2 through Hugging Face Transformers, vLLM, Ollama, Unsloth, llama.",
-      "source": "AIM",
-      "category": "google",
-      "importance": 100,
-      "pubDate": "2026-12-04T05:39:56.000Z",
-      "link": "https://analyticsindiamag.com/ai-news/google-launches-medgemma-2-adds-tool-calling-capabilities-for-healthcare-ai-applications"
     },
     {
       "id": "aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5v",
@@ -255,6 +235,16 @@
       "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
     },
     {
+      "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "source": "Open",
+      "category": "openai",
+      "importance": 95,
+      "pubDate": "2026-12-05T09:00:00.000Z",
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
+    {
       "id": "aHR0cHM6Ly9zaWxpY29uYW5nbGUuY29t",
       "title": "TSMC to invest $100B more in US chip infrastructure",
       "summary": "Taiwan Semiconductor Manufacturing Co. today announced plans to invest an additional $100 billion in its U. Wei detailed the initiative during a groundbreaking ceremony for the company’s fifth stateside fab.",
@@ -295,24 +285,14 @@
       "link": "https://innovatopia.jp/quantum/quantum-news/122047/"
     },
     {
-      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJl",
-      "title": "Here’s how AI is hijacking the drug industry from the inside",
-      "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.",
-      "source": "MIT Technology Review",
-      "category": "video_generation",
+      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
+      "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
+      "summary": "Google released MedGemma 2, an open-weight medical model built on Gemma 4. The 26B MoE scores 86. 3 on MedAgentBench, while the E4B version runs offline on phones, tablets, and laptops.",
+      "source": "MarkTechPost",
+      "category": "google",
       "importance": 95,
-      "pubDate": "2026-12-04T10:00:00.000Z",
-      "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuaXRtZWRpYS5jby5q",
-      "title": "AWSとOpenAIが協力してFDEを展開へ",
-      "summary": "米Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。.",
-      "source": "ITmedia AI＋ 最新記事一覧",
-      "category": "openai",
-      "importance": 95,
-      "pubDate": "2026-12-04T05:08:28.000Z",
-      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003712/"
+      "pubDate": "2026-12-04T08:17:08.000Z",
+      "link": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/"
     },
     {
       "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
@@ -353,6 +333,36 @@
       "importance": 95,
       "pubDate": "2026-11-30T13:31:36.000Z",
       "link": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/"
+    },
+    {
+      "id": "aHR0cHM6Ly9naWdhemluZS5uZXQvbmV3",
+      "title": "無料でAIコーディングエージェント向けに配色・書体・余白・構図を題材から決める日本語のフロントエンドデザインスキル「Anything Frontend Art Direction」、247作品の調査データと単体HTMLの映画祭作例を収録",
+      "summary": "AIコーディングエージェントにウェブページの制作を任せると、配置は整っていても配色・書体・枠線が毎回似たような仕上がりになりがちです。そこで247作品の調査データと単体HTMLの映画祭作例を収録し、題材の主役や利用目的から配色・書体・余白・構図を決められる無料の日本語フロントエンドデザインスキル「Anything Frontend Art Direction」をAntigravityへ組み込んで実際に使ってみました。続きを読む.",
+      "source": "GIGAZINE",
+      "category": "tech",
+      "importance": 90,
+      "pubDate": "2026-12-06T09:00:00.000Z",
+      "link": "https://gigazine.net/news/20261206-anything-frontend-art-direction/"
+    },
+    {
+      "id": "aHR0cHM6Ly9naWdhemluZS5uZXQvbmV3",
+      "title": "病院がPCの起動やログインに費やされた職員の未払賃金約1.5億円を補償",
+      "summary": "業務時間外に行われたPCの起動処理について賃金が未払いだったとして、アメリカの総合病院メイヨークリニックが90万6000ドル(約1億4600万円)を補償することを約束しました。続きを読む.",
+      "source": "GIGAZINE",
+      "category": "tech",
+      "importance": 90,
+      "pubDate": "2026-12-06T04:00:00.000Z",
+      "link": "https://gigazine.net/news/20261206-mayo-clinic-pay-unpaid/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuYmxvb21iZXJnLmNv",
+      "title": "Standard Chartered Suffers Widespread Digital Banking Outage",
+      "summary": "Standard Chartered Plc’s digital banking services suffered outages at the weekend affecting customers across Asia and Africa, with one regulator saying the lender suspended some services after implementing new cybersecurity measures.",
+      "source": "Bloomberg",
+      "category": "presentation",
+      "importance": 90,
+      "pubDate": "2026-12-06T01:57:10.000Z",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-06/standard-chartered-suffers-widespread-digital-banking-outage"
     },
     {
       "id": "aHR0cHM6Ly9naWdhemluZS5uZXQvbmV3",
@@ -435,16 +445,6 @@
       "link": "https://siliconangle.com/2026/12/05/cloud-2-builds-ai-primitives-agents-become-developers-awsreinvent/"
     },
     {
-      "id": "aHR0cHM6Ly93d3cuYmxvb21iZXJnLmNv",
-      "title": "Bitcoin’s Security Faces a Test From New Technology",
-      "summary": "Bloomberg News senior executive editor stacy-marie ishmael tells hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend how advances in artificial intelligence and quantum computing are fueling fears about cryptocurrency security following Bitcoin’s sharp selloff.",
-      "source": "Bloomberg",
-      "category": "finance",
-      "importance": 90,
-      "pubDate": "2026-12-05T13:31:41.000Z",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-05/bitcoin-s-security-faces-a-test-from-new-technology-video"
-    },
-    {
       "id": "aHR0cHM6Ly93d3cua2RudWdnZXRzLmNv",
       "title": "12 Python Libraries You Need to Try by Year End",
       "summary": "Python libraries move fast, and the last three months were busy. If you want the new Python libraries worth your time before 2026 ends, this list covers 12 of them across data, AI agents, and developer tooling.",
@@ -475,26 +475,6 @@
       "link": "https://www.npr.org/2026/12/05/nx-s1-6064065/bloomberg-news-david-pan-on-bitcoins-crash-and-ai-threats-to-crypto-security"
     },
     {
-      "id": "aHR0cHM6Ly9naWdhemluZS5uZXQvbmV3",
-      "title": "Mistralが車両衝突シミュレーションAI「Crashtral」を発表",
-      "summary": "フランスに拠点を置くAI企業のMistralが車両衝突シミュレーション用の基盤モデル「Mistral Crash Dynamics(別名：Crashtral)」を発表しました。続きを読む.",
-      "source": "GIGAZINE",
-      "category": "tech",
-      "importance": 90,
-      "pubDate": "2026-12-05T09:33:00.000Z",
-      "link": "https://gigazine.net/news/20261205-crashtral-mistral-crash-dynamics/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cubnByLm9yZy8yMDI2",
-      "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
-      "summary": "House lawmakers released a 253-page transcript from Jensen Huang's nearly 12 hours of closed-door testimony earlier this week before his blistering Senate hearing.",
-      "source": "NPR",
-      "category": "nvidia",
-      "importance": 90,
-      "pubDate": "2026-12-05T03:49:54.000Z",
-      "link": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony"
-    },
-    {
       "id": "aHR0cHM6Ly9pbm5vdmF0b3BpYS5qcC9h",
       "title": "ウィブル証券、ChatGPTやClaudeからの株式・オプション注文に対応 同社は「日本初」、最終判断はアプリで",
       "summary": "ChatGPTやClaudeに話しかけるだけで、株やETF、オプションの注文を出せる。ウィブル証券が12月4日、そうした機能の提供を始めたと発表しました。ただし、同社によると注文にはアプリでの最終的な意思決定の選択が必要 [ ].",
@@ -503,16 +483,6 @@
       "importance": 90,
       "pubDate": "2026-12-04T20:40:33.000Z",
       "link": "https://innovatopia.jp/ai/ai-news/122071/"
-    },
-    {
-      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
-      "title": "LTM Opens Gemini Experience Centre in Bengaluru",
-      "summary": "The Bengaluru centre will showcase Gemini applications across five industries, including manufacturing, banking and retail.",
-      "source": "AIM",
-      "category": "finance",
-      "importance": 90,
-      "pubDate": "2026-12-04T08:55:06.000Z",
-      "link": "https://analyticsindiamag.com/ai-news/ltm-opens-gemini-experience-centre-in-bengaluru"
     },
     {
       "id": "aHR0cHM6Ly9ibG9ncy5udmlkaWEuY29t",
@@ -595,34 +565,24 @@
       "link": "https://pytorch.org/blog/building-the-open-intelligence-layer-quarterly-progress-across-pytorch-foundation-projects/"
     },
     {
-      "id": "aHR0cHM6Ly9iYWlyLmJlcmtlbGV5LmVk",
-      "title": "BAIR at NeurIPS 2026",
-      "summary": "--> The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13.",
-      "source": "Berkeley AI Research",
-      "category": "meta",
+      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJl",
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.",
+      "source": "MIT Technology Review",
+      "category": "video_generation",
       "importance": 85,
-      "pubDate": "2026-12-04T09:00:00.000Z",
-      "link": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/"
+      "pubDate": "2026-12-04T10:00:00.000Z",
+      "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
     },
     {
-      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
-      "title": "Mistral Launches Crashtral, an AI Model That Predicts Vehicle Crash Outcomes in Seconds",
-      "summary": "The model is trained on more than 40,000 full-vehicle crash simulations across eight vehicle design and can predict structural deformation.",
-      "source": "AIM",
-      "category": "tech",
+      "id": "aHR0cHM6Ly93d3cuaXRtZWRpYS5jby5q",
+      "title": "AWSとOpenAIが協力してFDEを展開へ",
+      "summary": "米Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。.",
+      "source": "ITmedia AI＋ 最新記事一覧",
+      "category": "openai",
       "importance": 85,
-      "pubDate": "2026-12-04T06:00:12.000Z",
-      "link": "https://analyticsindiamag.com/ai-news/mistral-launches-crashtral-an-ai-model-that-predicts-vehicle-crash-outcomes-in-seconds"
-    },
-    {
-      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
-      "title": "Devin Maker Cognition's Valuation Soars to $78 Bn on Agentic Coding Boom",
-      "summary": "Cognition said the fresh $3 billion in capital will support the development of AI agents that can work alongside engineering teams and expand its software.",
-      "source": "AIM",
-      "category": "agents",
-      "importance": 85,
-      "pubDate": "2026-12-04T05:51:10.000Z",
-      "link": "https://analyticsindiamag.com/ai-news/cognition-raises-3-bn-at-78-bn-valuation-as-revenue-run-rate-crosses-14-bn"
+      "pubDate": "2026-12-04T05:08:28.000Z",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003712/"
     },
     {
       "id": "aHR0cHM6Ly93d3cudGhlcm9ib3RyZXBv",
@@ -645,16 +605,6 @@
       "link": "https://openai.com/business/customer-stories/intuit"
     },
     {
-      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
-      "title": "NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases",
-      "summary": "NVIDIA Kumo Engine is an Apache 2. 0 Python and Rust engine that turns relational tables into an on-disk graph, samples time-correct neighborhoods from NVMe, and trains GNNs on billion-row enterprise data.",
-      "source": "MarkTechPost",
-      "category": "nvidia",
-      "importance": 85,
-      "pubDate": "2026-12-03T08:52:35.000Z",
-      "link": "https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/"
-    },
-    {
       "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4",
       "title": "The demand for frontier intelligence",
       "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
@@ -663,6 +613,46 @@
       "importance": 85,
       "pubDate": "2026-12-02T20:00:00.000Z",
       "link": "https://openai.com/index/the-demand-for-frontier-intelligence"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuYmxvb21iZXJnLmNv",
+      "title": "China’s Moore Threads Delivers 20,000 GPUs for AI Cluster",
+      "summary": "Moore Threads Technology Co. said it completed delivery of 20,000 graphics processing units for a single artificial intelligence computing cluster, its largest batch delivery for such a project.",
+      "source": "Bloomberg",
+      "category": "tech",
+      "importance": 80,
+      "pubDate": "2026-12-06T09:41:25.000Z",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-moore-threads-delivers-20-000-gpus-for-ai-cluster"
+    },
+    {
+      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
+      "title": "No Wonder 'Slopaganda' is Oxford’s Word of the Year for 2026",
+      "summary": "From talking vegetables and absurd AI videos to political memes and fabricated visuals, slopaganda is reshaping the content people encounter on social media.",
+      "source": "AIM",
+      "category": "entertainment",
+      "importance": 80,
+      "pubDate": "2026-12-06T07:02:26.000Z",
+      "link": "https://analyticsindiamag.com/ai-trends/no-wonder-slopaganda-was-oxfords-word-of-the-year-for-2026"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuaXRtZWRpYS5jby5q",
+      "title": "英MI6長官、AIの「再帰的自己改善」が目前に迫っていると警告 開発企業に3つの要請",
+      "summary": "英秘密情報部（MI6）のメトレウェリ長官は、カタールのドーハ・フォーラムで演説し、AIの「再帰的自己改善」（RSI）が目前に迫り、広範なサイバー混乱が起きる恐れがあると警告した。世界のAI開発企業に対し、オープンウェイトを含む公開前の第三者評価や防御側への優先提供、人間の監督維持の3点を求めた。.",
+      "source": "ITmedia AI＋ 最新記事一覧",
+      "category": "tech",
+      "importance": 80,
+      "pubDate": "2026-12-06T06:38:32.000Z",
+      "link": "https://www.itmedia.co.jp/news/article/2612/06/2000003754/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuYmxvb21iZXJnLmNv",
+      "title": "China Police Find AI Data Issues at Over 60% of Firms Inspected",
+      "summary": "More than 60% of companies inspected by Chinese police had issues with the sourcing, labeling or use of artificial intelligence training data, exposing compliance gaps in the country’s AI industry.",
+      "source": "Bloomberg",
+      "category": "research",
+      "importance": 80,
+      "pubDate": "2026-12-06T05:35:14.000Z",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-06/china-police-find-ai-data-issues-at-over-60-of-firms-inspected"
     },
     {
       "id": "aHR0cHM6Ly9pbm5vdmF0b3BpYS5qcC9h",
@@ -765,24 +755,14 @@
       "link": "https://analyticsindiamag.com/deep-tech/ai-can-build-almost-anything-but-can-it-make-it-good"
     },
     {
-      "id": "aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25l",
-      "title": "Meet the face behind a viral AI chatbot",
-      "summary": "An AI chatbot modelled on a real person has gone viral - with some clips of its interactions being viewed more than 70 million times.",
-      "source": "BBC",
-      "category": "tech",
+      "id": "aHR0cHM6Ly93d3cubnByLm9yZy8yMDI2",
+      "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
+      "summary": "House lawmakers released a 253-page transcript from Jensen Huang's nearly 12 hours of closed-door testimony earlier this week before his blistering Senate hearing.",
+      "source": "NPR",
+      "category": "nvidia",
       "importance": 80,
-      "pubDate": "2026-12-05T07:48:33.000Z",
-      "link": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
-      "title": "Satellite Internet Wants a Seat on India’s Telecom Tower, Not Every Rooftop",
-      "summary": "TRAI’s proposed wholesale model and direct-to-device rules could shift satcom from household dishes to mobile networks. Its recommendations offer a clearer.",
-      "source": "AIM",
-      "category": "space",
-      "importance": 80,
-      "pubDate": "2026-12-05T03:30:00.000Z",
-      "link": "https://analyticsindiamag.com/deep-tech/satellite-internet-wants-a-seat-on-indias-telecom-tower-not-every-rooftop"
+      "pubDate": "2026-12-05T03:49:54.000Z",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony"
     },
     {
       "id": "aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8y",
@@ -935,34 +915,24 @@
       "link": "https://towardsdatascience.com/qlora-fine-tuning-on-one-rtx-4090-doubled-qwens-working-blender-scripts/"
     },
     {
-      "id": "aHR0cHM6Ly93d3cud2lyZWQuY29tL3N0",
-      "title": "AI Kids Toys Are Close to Extinction This Christmas",
-      "summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
-      "source": "Feed: Artificial Intelligence Latest",
-      "category": "tech",
+      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
+      "title": "LTM Opens Gemini Experience Centre in Bengaluru",
+      "summary": "The Bengaluru centre will showcase Gemini applications across five industries, including manufacturing, banking and retail.",
+      "source": "AIM",
+      "category": "finance",
       "importance": 80,
-      "pubDate": "2026-12-04T11:00:00.000Z",
-      "link": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/"
+      "pubDate": "2026-12-04T08:55:06.000Z",
+      "link": "https://analyticsindiamag.com/ai-news/ltm-opens-gemini-experience-centre-in-bengaluru"
     },
     {
       "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
-      "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
-      "summary": "Alibaba's Qwen team released Qwen4-35B-A3B, an Apache 2. 0 open-weight MoE model with 3B active parameters, native 1M-token context and text, image and video input. 8-27B on 8 charted benchmarks.",
+      "title": "NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases",
+      "summary": "NVIDIA Kumo Engine is an Apache 2. 0 Python and Rust engine that turns relational tables into an on-disk graph, samples time-correct neighborhoods from NVMe, and trains GNNs on billion-row enterprise data.",
       "source": "MarkTechPost",
-      "category": "tech",
+      "category": "nvidia",
       "importance": 80,
-      "pubDate": "2026-12-04T10:50:28.000Z",
-      "link": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
-      "title": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
-      "summary": "MiniMax released M4, a 2. 74T-parameter open-weight MoE model with 66B active parameters and a 1M-token context. It offloads KV cache to SSDs, costs $0.",
-      "source": "MarkTechPost",
-      "category": "tech",
-      "importance": 80,
-      "pubDate": "2026-12-04T05:28:03.000Z",
-      "link": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/"
+      "pubDate": "2026-12-03T08:52:35.000Z",
+      "link": "https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/"
     },
     {
       "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4",
@@ -995,14 +965,54 @@
       "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
     },
     {
-      "id": "aHR0cHM6Ly93d3cud2lyZWQuY29tL3N0",
-      "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
-      "summary": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
-      "source": "Feed: Artificial Intelligence Latest",
-      "category": "research",
+      "id": "aHR0cHM6Ly9iYWlyLmJlcmtlbGV5LmVk",
+      "title": "BAIR at NeurIPS 2026",
+      "summary": "--> The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13.",
+      "source": "Berkeley AI Research",
+      "category": "meta",
       "importance": 75,
-      "pubDate": "2026-12-04T10:30:00.000Z",
-      "link": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/"
+      "pubDate": "2026-12-04T09:00:00.000Z",
+      "link": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/"
+    },
+    {
+      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
+      "title": "Mistral Launches Crashtral, an AI Model That Predicts Vehicle Crash Outcomes in Seconds",
+      "summary": "The model is trained on more than 40,000 full-vehicle crash simulations across eight vehicle design and can predict structural deformation.",
+      "source": "AIM",
+      "category": "tech",
+      "importance": 75,
+      "pubDate": "2026-12-04T06:00:12.000Z",
+      "link": "https://analyticsindiamag.com/ai-news/mistral-launches-crashtral-an-ai-model-that-predicts-vehicle-crash-outcomes-in-seconds"
+    },
+    {
+      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
+      "title": "Devin Maker Cognition's Valuation Soars to $78 Bn on Agentic Coding Boom",
+      "summary": "Cognition said the fresh $3 billion in capital will support the development of AI agents that can work alongside engineering teams and expand its software.",
+      "source": "AIM",
+      "category": "agents",
+      "importance": 75,
+      "pubDate": "2026-12-04T05:51:10.000Z",
+      "link": "https://analyticsindiamag.com/ai-news/cognition-raises-3-bn-at-78-bn-valuation-as-revenue-run-rate-crosses-14-bn"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25l",
+      "title": "Meet the face behind a viral AI chatbot",
+      "summary": "An AI chatbot modelled on a real person has gone viral - with some clips of its interactions being viewed more than 70 million times.",
+      "source": "BBC",
+      "category": "tech",
+      "importance": 70,
+      "pubDate": "2026-12-05T07:48:33.000Z",
+      "link": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
+      "title": "Satellite Internet Wants a Seat on India’s Telecom Tower, Not Every Rooftop",
+      "summary": "TRAI’s proposed wholesale model and direct-to-device rules could shift satcom from household dishes to mobile networks. Its recommendations offer a clearer.",
+      "source": "AIM",
+      "category": "space",
+      "importance": 70,
+      "pubDate": "2026-12-05T03:30:00.000Z",
+      "link": "https://analyticsindiamag.com/deep-tech/satellite-internet-wants-a-seat-on-indias-telecom-tower-not-every-rooftop"
     },
     {
       "id": "aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20v",
@@ -1195,124 +1205,34 @@
       "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
     },
     {
-      "id": "aHR0cHM6Ly9tYWNoaW5lbGVhcm5pbmdt",
-      "title": "Model Routing for AI Agents: Send Each Step to the Right LLM in Python",
-      "summary": "In this article, you will learn how to send each step of an AI agent to the right model, escalate to a stronger model when.",
-      "source": "MachineLearningMastery.com",
-      "category": "agents",
+      "id": "aHR0cHM6Ly93d3cud2lyZWQuY29tL3N0",
+      "title": "AI Kids Toys Are Close to Extinction This Christmas",
+      "summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
+      "source": "Feed: Artificial Intelligence Latest",
+      "category": "tech",
       "importance": 70,
       "pubDate": "2026-12-04T11:00:00.000Z",
-      "link": "https://machinelearningmastery.com/model-routing-for-ai-agents-send-each-step-to-the-right-llm-in-python/"
+      "link": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/"
     },
     {
-      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
-      "title": "AI Deflation to Weigh on Indian IT Growth Until FY29: HSBC",
-      "summary": "AI could affect up to 75% of Indian IT services business by FY27-end, with sector growth expected to resume in FY29, the report estimates.",
-      "source": "AIM",
-      "category": "business",
-      "importance": 70,
-      "pubDate": "2026-12-04T10:36:35.000Z",
-      "link": "https://analyticsindiamag.com/ai-news/ai-deflation-to-weigh-on-indian-it-growth-until-fy29-hsbc"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJl",
-      "title": "Air-breathing engines are in a race for the lowest Earth orbits",
-      "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere.",
-      "source": "MIT Technology Review",
-      "category": "space",
-      "importance": 70,
-      "pubDate": "2026-12-04T10:00:00.000Z",
-      "link": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cubnByLm9yZy8yMDI2",
-      "title": "AI agents can save you money — but this is what you have to give up",
-      "summary": "Getting the most out of agents requires handing over more privacy to tech companies with a mixed record on user data.",
-      "source": "NPR",
-      "category": "agents",
-      "importance": 70,
-      "pubDate": "2026-12-04T10:00:00.000Z",
-      "link": "https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cubnByLm9yZy8yMDI2",
-      "title": "NSA says AI labs have discovered vulnerabilities in encryption tools",
-      "summary": "The National Security Agency says the AI labs have discovered a potential threat to encryption, targeting the mathematical underpinnings of the security of the entire internet.",
-      "source": "NPR",
-      "category": "security",
-      "importance": 70,
-      "pubDate": "2026-12-04T09:42:10.000Z",
-      "link": "https://www.npr.org/2026/12/04/nx-s1-6064015/nsa-says-ai-labs-have-discovered-vulnerabilities-in-encryption-tools"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cubnByLm9yZy8yMDI2",
-      "title": "Professor discusses the efforts underway to prepare for AI that can crack encryptions",
-      "summary": "NPR's A Martinez speaks with University of Michigan professor Chris Peikert on the importance of the U. tech companies transitioning to post-quantum cryptography.",
-      "source": "NPR",
-      "category": "academic",
-      "importance": 70,
-      "pubDate": "2026-12-04T09:42:05.000Z",
-      "link": "https://www.npr.org/2026/12/04/nx-s1-6063612/professor-discusses-the-efforts-underway-to-prepare-for-ai-that-can-crack-encryptions"
-    },
-    {
-      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
-      "title": "The Jensen Huang Tragicomedy ft the US Senate",
-      "summary": "Jensen Huang found himself dodging allegations and confronting the repercussions of his relationship with Alice Huang, as senators mocked and berated the CEO of.",
-      "source": "AIM",
+      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
+      "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
+      "summary": "Alibaba's Qwen team released Qwen4-35B-A3B, an Apache 2. 0 open-weight MoE model with 3B active parameters, native 1M-token context and text, image and video input. 8-27B on 8 charted benchmarks.",
+      "source": "MarkTechPost",
       "category": "tech",
       "importance": 70,
-      "pubDate": "2026-12-04T09:34:11.000Z",
-      "link": "https://analyticsindiamag.com/ai-trends/the-jensen-huang-tragicomedy-ft-the-us-senate"
+      "pubDate": "2026-12-04T10:50:28.000Z",
+      "link": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/"
     },
     {
-      "id": "aHR0cHM6Ly93d3cuaXRtZWRpYS5jby5q",
-      "title": "「Qwen4-35B-A3B」登場 約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう",
-      "summary": "Alibaba Cloudは新たなAIモデル「Qwen4-35B-A3B」のウェイトを「Apache 2.",
-      "source": "ITmedia AI＋ 最新記事一覧",
+      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
+      "title": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
+      "summary": "MiniMax released M4, a 2. 74T-parameter open-weight MoE model with 66B active parameters and a 1M-token context. It offloads KV cache to SSDs, costs $0.",
+      "source": "MarkTechPost",
       "category": "tech",
       "importance": 70,
-      "pubDate": "2026-12-04T07:36:58.000Z",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/"
-    },
-    {
-      "id": "aHR0cHM6Ly9tb25vaXN0Lml0bWVkaWEu",
-      "title": "横河電機が生産スケジューラ開発のフレクシェを子会社化、20年超の協業を基盤に",
-      "summary": "横河電機は生産スケジューラ「FLEXSCHE」を手掛けるフレクシェを買収し、子会社化した。20年以上の協業を基盤に、グローバル提供体制の整備やERP／MESとの連携強化、AI活用による製品競争力向上を進める。.",
-      "source": "ITmedia AI＋ 最新記事一覧",
-      "category": "tech",
-      "importance": 70,
-      "pubDate": "2026-12-04T07:00:00.000Z",
-      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news081.html"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuaXRtZWRpYS5jby5q",
-      "title": "2027年は「AI訴訟でCEO退任」も Forresterが警告する3つのリスク",
-      "summary": "米Forresterが2027年のセキュリティとリスクに関する予測を発表した。AIに重要な判断を任せた企業が過失を問われる訴訟で、CEOの退任や取締役会の刷新に発展するおそれがあるという。残る2つの予測では、攻撃者がいなくても起きる大規模な障害に、多くの組織が備えられていないと指摘している。.",
-      "source": "ITmedia AI＋ 最新記事一覧",
-      "category": "tech",
-      "importance": 70,
-      "pubDate": "2026-12-04T06:00:00.000Z",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news042.html"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuaXRtZWRpYS5jby5q",
-      "title": "始動した「約3兆円」の新データセンター計画 “政府戦略”に基づき展開、建設地は？",
-      "summary": "データセンター事業者のAirTrunkが、日本国内に約3兆円を投じてデータセンターを新設することが分かった。政府の戦略に基づき、複数エリアに建設する。.",
-      "source": "ITmedia AI＋ 最新記事一覧",
-      "category": "tech",
-      "importance": 70,
-      "pubDate": "2026-12-04T04:30:00.000Z",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/04/news074.html"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuaXRtZWRpYS5jby5q",
-      "title": "富士通が「フルスクラッチ国産モデル」を開発 性能は「Gemma 4 26B A4Bと同等以上」",
-      "summary": "富士通は、自社でフルスクラッチから学習した国産LLM「Fujitsu Kozuchi PHOTON 35B A3B」を発表した。.",
-      "source": "ITmedia AI＋ 最新記事一覧",
-      "category": "tech",
-      "importance": 70,
-      "pubDate": "2026-12-04T03:49:26.000Z",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723/"
+      "pubDate": "2026-12-04T05:28:03.000Z",
+      "link": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/"
     },
     {
       "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
@@ -1405,16 +1325,6 @@
       "link": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/"
     },
     {
-      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
-      "title": "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL",
-      "summary": "Ai2 released MolmoWeb 2, an open visual web agent family in 4B, 9B and 27B sizes built on Qwen3. The 27B model scores 94. 2% on WebVoyager and 75.",
-      "source": "MarkTechPost",
-      "category": "agents",
-      "importance": 70,
-      "pubDate": "2026-12-03T06:50:44.000Z",
-      "link": "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/"
-    },
-    {
       "id": "aHR0cHM6Ly9ibG9ncy5udmlkaWEuY29t",
       "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
       "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.",
@@ -1485,6 +1395,16 @@
       "link": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130"
     },
     {
+      "id": "aHR0cHM6Ly93d3cud2lyZWQuY29tL3N0",
+      "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+      "summary": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
+      "source": "Feed: Artificial Intelligence Latest",
+      "category": "research",
+      "importance": 65,
+      "pubDate": "2026-12-04T10:30:00.000Z",
+      "link": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/"
+    },
+    {
       "id": "aHR0cHM6Ly9uZXdzLm1pdC5lZHUvMjAy",
       "title": "Could AI be used to predict pregnancy complications?",
       "summary": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.",
@@ -1493,6 +1413,16 @@
       "importance": 65,
       "pubDate": "2026-12-03T22:00:00.000Z",
       "link": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
+      "title": "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL",
+      "summary": "Ai2 released MolmoWeb 2, an open visual web agent family in 4B, 9B and 27B sizes built on Qwen3. The 27B model scores 94. 2% on WebVoyager and 75.",
+      "source": "MarkTechPost",
+      "category": "agents",
+      "importance": 65,
+      "pubDate": "2026-12-03T06:50:44.000Z",
+      "link": "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/"
     },
     {
       "id": "aHR0cHM6Ly93d3cudGhlcm9ib3RyZXBv",
@@ -1563,16 +1493,6 @@
       "importance": 65,
       "pubDate": "2026-12-02T16:53:30.000Z",
       "link": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
-      "title": "AWS Alternatives Compared 2026: 10 Cheaper Clouds Ranked by Real Cost",
-      "summary": "The cheapest AWS alternatives in December 2026 are DigitalOcean, Akamai Cloud, Vultr, Oracle Cloud and OVHcloud for servers. For storage, use Cloudflare R2 and Backblaze B2. For GPUs, use RunPod and Lambda.",
-      "source": "MarkTechPost",
-      "category": "tech",
-      "importance": 65,
-      "pubDate": "2026-12-02T14:24:20.000Z",
-      "link": "https://www.marktechpost.com/2026/12/02/cheaper-aws-alternatives/"
     },
     {
       "id": "aHR0cHM6Ly90b3dhcmRzZGF0YXNjaWVu",
@@ -1715,14 +1635,124 @@
       "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
     },
     {
-      "id": "aHR0cHM6Ly9tb25vaXN0Lml0bWVkaWEu",
-      "title": "熟練者の知見とAIで検図効率化へ、神奈川機器工業が専用アプリ導入",
-      "summary": "アクセラテクノロジは、神奈川機器工業における検図業務専用のAIアプリの導入事例を発表した。過去の承認済み図面や仕様書、熟練者の判断ノウハウを活用し、マルチモーダル生成AIによる図面の照合を通じて、検図業務の効率化と設計品質の向上を目指す。.",
+      "id": "aHR0cHM6Ly9tYWNoaW5lbGVhcm5pbmdt",
+      "title": "Model Routing for AI Agents: Send Each Step to the Right LLM in Python",
+      "summary": "In this article, you will learn how to send each step of an AI agent to the right model, escalate to a stronger model when.",
+      "source": "MachineLearningMastery.com",
+      "category": "agents",
+      "importance": 60,
+      "pubDate": "2026-12-04T11:00:00.000Z",
+      "link": "https://machinelearningmastery.com/model-routing-for-ai-agents-send-each-step-to-the-right-llm-in-python/"
+    },
+    {
+      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
+      "title": "AI Deflation to Weigh on Indian IT Growth Until FY29: HSBC",
+      "summary": "AI could affect up to 75% of Indian IT services business by FY27-end, with sector growth expected to resume in FY29, the report estimates.",
+      "source": "AIM",
+      "category": "business",
+      "importance": 60,
+      "pubDate": "2026-12-04T10:36:35.000Z",
+      "link": "https://analyticsindiamag.com/ai-news/ai-deflation-to-weigh-on-indian-it-growth-until-fy29-hsbc"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJl",
+      "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+      "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere.",
+      "source": "MIT Technology Review",
+      "category": "space",
+      "importance": 60,
+      "pubDate": "2026-12-04T10:00:00.000Z",
+      "link": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cubnByLm9yZy8yMDI2",
+      "title": "AI agents can save you money — but this is what you have to give up",
+      "summary": "Getting the most out of agents requires handing over more privacy to tech companies with a mixed record on user data.",
+      "source": "NPR",
+      "category": "agents",
+      "importance": 60,
+      "pubDate": "2026-12-04T10:00:00.000Z",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cubnByLm9yZy8yMDI2",
+      "title": "NSA says AI labs have discovered vulnerabilities in encryption tools",
+      "summary": "The National Security Agency says the AI labs have discovered a potential threat to encryption, targeting the mathematical underpinnings of the security of the entire internet.",
+      "source": "NPR",
+      "category": "security",
+      "importance": 60,
+      "pubDate": "2026-12-04T09:42:10.000Z",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6064015/nsa-says-ai-labs-have-discovered-vulnerabilities-in-encryption-tools"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cubnByLm9yZy8yMDI2",
+      "title": "Professor discusses the efforts underway to prepare for AI that can crack encryptions",
+      "summary": "NPR's A Martinez speaks with University of Michigan professor Chris Peikert on the importance of the U. tech companies transitioning to post-quantum cryptography.",
+      "source": "NPR",
+      "category": "academic",
+      "importance": 60,
+      "pubDate": "2026-12-04T09:42:05.000Z",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6063612/professor-discusses-the-efforts-underway-to-prepare-for-ai-that-can-crack-encryptions"
+    },
+    {
+      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
+      "title": "The Jensen Huang Tragicomedy ft the US Senate",
+      "summary": "Jensen Huang found himself dodging allegations and confronting the repercussions of his relationship with Alice Huang, as senators mocked and berated the CEO of.",
+      "source": "AIM",
+      "category": "tech",
+      "importance": 60,
+      "pubDate": "2026-12-04T09:34:11.000Z",
+      "link": "https://analyticsindiamag.com/ai-trends/the-jensen-huang-tragicomedy-ft-the-us-senate"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuaXRtZWRpYS5jby5q",
+      "title": "「Qwen4-35B-A3B」登場 約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう",
+      "summary": "Alibaba Cloudは新たなAIモデル「Qwen4-35B-A3B」のウェイトを「Apache 2.",
       "source": "ITmedia AI＋ 最新記事一覧",
       "category": "tech",
       "importance": 60,
-      "pubDate": "2026-12-04T02:00:00.000Z",
-      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news014.html"
+      "pubDate": "2026-12-04T07:36:58.000Z",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/"
+    },
+    {
+      "id": "aHR0cHM6Ly9tb25vaXN0Lml0bWVkaWEu",
+      "title": "横河電機が生産スケジューラ開発のフレクシェを子会社化、20年超の協業を基盤に",
+      "summary": "横河電機は生産スケジューラ「FLEXSCHE」を手掛けるフレクシェを買収し、子会社化した。20年以上の協業を基盤に、グローバル提供体制の整備やERP／MESとの連携強化、AI活用による製品競争力向上を進める。.",
+      "source": "ITmedia AI＋ 最新記事一覧",
+      "category": "tech",
+      "importance": 60,
+      "pubDate": "2026-12-04T07:00:00.000Z",
+      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news081.html"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuaXRtZWRpYS5jby5q",
+      "title": "2027年は「AI訴訟でCEO退任」も Forresterが警告する3つのリスク",
+      "summary": "米Forresterが2027年のセキュリティとリスクに関する予測を発表した。AIに重要な判断を任せた企業が過失を問われる訴訟で、CEOの退任や取締役会の刷新に発展するおそれがあるという。残る2つの予測では、攻撃者がいなくても起きる大規模な障害に、多くの組織が備えられていないと指摘している。.",
+      "source": "ITmedia AI＋ 最新記事一覧",
+      "category": "tech",
+      "importance": 60,
+      "pubDate": "2026-12-04T06:00:00.000Z",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news042.html"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuaXRtZWRpYS5jby5q",
+      "title": "始動した「約3兆円」の新データセンター計画 “政府戦略”に基づき展開、建設地は？",
+      "summary": "データセンター事業者のAirTrunkが、日本国内に約3兆円を投じてデータセンターを新設することが分かった。政府の戦略に基づき、複数エリアに建設する。.",
+      "source": "ITmedia AI＋ 最新記事一覧",
+      "category": "tech",
+      "importance": 60,
+      "pubDate": "2026-12-04T04:30:00.000Z",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/04/news074.html"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuaXRtZWRpYS5jby5q",
+      "title": "富士通が「フルスクラッチ国産モデル」を開発 性能は「Gemma 4 26B A4Bと同等以上」",
+      "summary": "富士通は、自社でフルスクラッチから学習した国産LLM「Fujitsu Kozuchi PHOTON 35B A3B」を発表した。.",
+      "source": "ITmedia AI＋ 最新記事一覧",
+      "category": "tech",
+      "importance": 60,
+      "pubDate": "2026-12-04T03:49:26.000Z",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723/"
     },
     {
       "id": "aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8y",
@@ -1815,16 +1845,6 @@
       "link": "https://www.kdnuggets.com/meet-laya-a-fast-open-source-typesafe-jev-alternative-that-runs-without-a-gpu"
     },
     {
-      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJl",
-      "title": "Rethinking governance for AI at scale",
-      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage.",
-      "source": "MIT Technology Review",
-      "category": "tech",
-      "importance": 60,
-      "pubDate": "2026-12-03T14:00:00.000Z",
-      "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
-    },
-    {
       "id": "aHR0cHM6Ly93d3cud2lyZWQuY29tL3N0",
       "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
       "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
@@ -1833,6 +1853,16 @@
       "importance": 60,
       "pubDate": "2026-12-03T14:00:00.000Z",
       "link": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJl",
+      "title": "Rethinking governance for AI at scale",
+      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage.",
+      "source": "MIT Technology Review",
+      "category": "tech",
+      "importance": 60,
+      "pubDate": "2026-12-03T14:00:00.000Z",
+      "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
     },
     {
       "id": "aHR0cHM6Ly93d3cua2RudWdnZXRzLmNv",
@@ -1855,12 +1885,22 @@
       "link": "https://openai.com/index/how-we-measure-alignment"
     },
     {
+      "id": "aHR0cHM6Ly93d3cuc2NpZW5jZWRhaWx5",
+      "title": "A tiny electronic device that learns like the brain could transform AI",
+      "summary": "Researchers have developed brain-inspired electronic components that can process information, store memories, and adapt based on previous activity. The technology uses special oxide materials to mimic fundamental behaviors of neurons and synapses.",
+      "source": "ScienceDaily",
+      "category": "research",
+      "importance": 60,
+      "pubDate": "2026-12-01T12:25:47.000Z",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm"
+    },
+    {
       "id": "aHR0cHM6Ly9tYWNoaW5lbGVhcm5pbmdt",
       "title": "Calibrating Scikit-LLM Classifiers: Knowing When to Trust an LLM Prediction",
       "summary": "Looking at the diagram, it is not difficult to notice the classic LLM overconfidence issue.",
       "source": "MachineLearningMastery.com",
       "category": "tech",
-      "importance": 60,
+      "importance": 55,
       "pubDate": "2026-12-03T11:00:53.000Z",
       "link": "https://machinelearningmastery.com/calibrating-scikit-llm-classifiers-knowing-when-to-trust-an-llm-prediction/"
     },
@@ -1870,7 +1910,7 @@
       "summary": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.",
       "source": "Feed: Artificial Intelligence Latest",
       "category": "tech",
-      "importance": 60,
+      "importance": 55,
       "pubDate": "2026-12-03T10:00:00.000Z",
       "link": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/"
     },
@@ -1880,7 +1920,7 @@
       "summary": "The CEO is facing questions over how his company's advanced AI chips are reaching China, as well as his relationship with Alice Huang, whom U. officials say had contact with Chinese intelligence.",
       "source": "NPR",
       "category": "nvidia",
-      "importance": 60,
+      "importance": 55,
       "pubDate": "2026-12-03T10:00:00.000Z",
       "link": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing"
     },
@@ -1890,19 +1930,9 @@
       "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
       "source": "Open",
       "category": "regulation",
-      "importance": 60,
+      "importance": 55,
       "pubDate": "2026-12-03T08:00:00.000Z",
       "link": "https://openai.com/business/customer-stories/pillsbury"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuc2NpZW5jZWRhaWx5",
-      "title": "A tiny electronic device that learns like the brain could transform AI",
-      "summary": "Researchers have developed brain-inspired electronic components that can process information, store memories, and adapt based on previous activity. The technology uses special oxide materials to mimic fundamental behaviors of neurons and synapses.",
-      "source": "ScienceDaily",
-      "category": "research",
-      "importance": 60,
-      "pubDate": "2026-12-01T12:25:47.000Z",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm"
     },
     {
       "id": "aHR0cHM6Ly93d3cuemRuZXQuY29tL2lu",
@@ -1973,36 +2003,6 @@
       "importance": 55,
       "pubDate": "2026-12-01T22:00:00.000Z",
       "link": "https://news.mit.edu/2026/children-ai-and-chatbots-1201"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJl",
-      "title": "Building the next cognitive network",
-      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management.",
-      "source": "MIT Technology Review",
-      "category": "agents",
-      "importance": 55,
-      "pubDate": "2026-12-01T15:00:00.000Z",
-      "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cua2RudWdnZXRzLmNv",
-      "title": "Frameworks That Will Define Agentic AI Development in 2027",
-      "summary": "From LangGraph to MCP, the tools and protocols separating production-grade agent systems from expensive experiments.",
-      "source": "KDnuggets",
-      "category": "agents",
-      "importance": 55,
-      "pubDate": "2026-12-01T15:00:00.000Z",
-      "link": "https://www.kdnuggets.com/frameworks-that-will-define-agentic-ai-development-in-2027"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cua2RudWdnZXRzLmNv",
-      "title": "5 Free Zoomcamps From Data Pipelines to AI Agents",
-      "summary": "Explore five free hands-on workshops covering data engineering, machine learning, MLOps, LLMs, AI agents, and AI development through practical lessons, homework, projects, and community-based learning.",
-      "source": "KDnuggets",
-      "category": "agents",
-      "importance": 55,
-      "pubDate": "2026-12-01T13:00:14.000Z",
-      "link": "https://www.kdnuggets.com/5-free-zoomcamps-from-data-pipelines-to-ai-agents"
     }
   ]
 }
