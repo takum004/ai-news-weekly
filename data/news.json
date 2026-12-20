@@ -1,9 +1,39 @@
 {
-  "lastUpdated": "2026-12-19T23:43:59.294Z",
+  "lastUpdated": "2026-12-20T08:49:30.403Z",
   "totalArticles": 200,
   "generatedBy": "AI News Aggregator v1.0",
   "sources": 71,
   "articles": [
+    {
+      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
+      "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
+      "summary": "Google Research's Model Specializer is an experimental agent system for LLM fine-tuning. It routes between SFT and prompt optimization, audits every metric, and improved held-out performance in 76% of simulated runs.",
+      "source": "MarkTechPost",
+      "category": "google",
+      "importance": 100,
+      "pubDate": "2026-12-20T06:17:58.000Z",
+      "link": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkvb3Bl",
+      "title": "OpenAI Releases Model-Generated Proof of BSD Rank Conjecture",
+      "summary": "OpenAI has released a model-generated preprint and an accompanying Lean formalization asserting the rank case of the Birch–Swinnerton–Dyer conjecture for every elliptic curve over the rationals.",
+      "source": "Unite.AI",
+      "category": "openai",
+      "importance": 100,
+      "pubDate": "2026-12-20T02:05:11.000Z",
+      "link": "https://www.unite.ai/openai-releases-model-generated-proof-of-bsd-rank-conjecture/"
+    },
+    {
+      "id": "aHR0cHM6Ly9pbm5vdmF0b3BpYS5qcC9h",
+      "title": "Google検索、PCではログインなしだと4ページ目から表示されず AIの要約を消すEFFの拡張機能も公開",
+      "summary": "Google検索で、PCのブラウザーではログインしないと4ページ目から先が見られなくなりました。同じ時期に、検索のAIの要約を消す拡張機能も公開されています。検索する人、順位を計測する人、AIの要約を消したい人は、それぞ [ ].",
+      "source": "innovaTopia",
+      "category": "google",
+      "importance": 100,
+      "pubDate": "2026-12-20T01:45:00.000Z",
+      "link": "https://innovatopia.jp/ai/ai-news/123330/"
+    },
     {
       "id": "aHR0cHM6Ly93d3cuaXRtZWRpYS5jby5q",
       "title": "Google DeepMindのAI安全性研究責任者が退社 「AI版チェルノブイリ」を警告、開発の減速訴え",
@@ -105,26 +135,6 @@
       "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/"
     },
     {
-      "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkveC1o",
-      "title": "X-Humanoid Launches TianYi 3.0 at Global Ecosystem Conference",
-      "summary": "X-Humanoid launched TianYi 3. 0 at its Global Ecosystem Partner Conference in Yizhuang, Beijing, on December 19, 2026, adding a new robot to a hardware lineup built for developing and deploying embodied AI. The official conference program placed the product launch at 11:00 a.",
-      "source": "Unite.AI",
-      "category": "robotics",
-      "importance": 100,
-      "pubDate": "2026-12-19T07:22:04.000Z",
-      "link": "https://www.unite.ai/x-humanoid-launches-tianyi-3-0-at-global-ecosystem-conference/"
-    },
-    {
-      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
-      "title": "Anthropic Debuts Rattle, a Programming Language Built to Verify AI Code",
-      "summary": "Rattle uses a dependent type system and a proof assistant called AnTT to mathematically verify programs. Anthropic warns against deploying it in production.",
-      "source": "AIM",
-      "category": "anthropic",
-      "importance": 100,
-      "pubDate": "2026-12-19T05:26:48.000Z",
-      "link": "https://analyticsindiamag.com/ai-news/anthropic-launches-rattle-a-new-programming-language-to-verify-ai-generated-code"
-    },
-    {
       "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkvYW50",
       "title": "Anthropic Plans LLM Pretraining Research Blocks for Next Claude Opus",
       "summary": "AI researchers using Claude will face visible blocks on work involving large language model pretraining, the initial stage of building an LLM, starting with Anthropic’s next Opus model.",
@@ -155,16 +165,6 @@
       "link": "https://www.unite.ai/openai-brings-skydive-to-windows-with-temporary-free-access/"
     },
     {
-      "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkvbmVl",
-      "title": "Neel Nanda Resigns From Google DeepMind and Urges AI Slowdown",
-      "summary": "Neel Nanda has resigned from Google DeepMind after three years leading its interpretability team and is joining METR, an independent AI evaluator.",
-      "source": "Unite.AI",
-      "category": "google",
-      "importance": 100,
-      "pubDate": "2026-12-18T23:10:06.000Z",
-      "link": "https://www.unite.ai/neel-nanda-resigns-from-google-deepmind-and-urges-ai-slowdown/"
-    },
-    {
       "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
       "title": "ChatGPT’s Skydive voice control is now on Windows",
       "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today.",
@@ -173,16 +173,6 @@
       "importance": 100,
       "pubDate": "2026-12-18T23:04:08.000Z",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
-    },
-    {
-      "id": "aHR0cHM6Ly9pbm5vdmF0b3BpYS5qcC9h",
-      "title": "Google「Gemini Helium」公開、単価はHydrogenと同じ 変わるのは使うトークンの量と無駄な動き",
-      "summary": "Googleが新しいAIモデル「Gemini Helium」を出しました。1か月前の「Hydrogen」と、料金表の単価は同じです。では、何が良くなり、誰が今日から何に使えるのでしょうか。 Googleは2026年12月 [ ].",
-      "source": "innovaTopia",
-      "category": "google",
-      "importance": 100,
-      "pubDate": "2026-12-18T23:00:00.000Z",
-      "link": "https://innovatopia.jp/ai/ai-news/123272/"
     },
     {
       "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
@@ -295,16 +285,6 @@
       "link": "https://openai.com/index/human-oversight-of-ai-research"
     },
     {
-      "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "source": "Open",
-      "category": "openai",
-      "importance": 100,
-      "pubDate": "2026-12-18T08:00:00.000Z",
-      "link": "https://openai.com/index/how-we-built-intelligent-ui"
-    },
-    {
       "id": "aHR0cHM6Ly9hdG1hcmtpdC5pdG1lZGlh",
       "title": "AIは相場を読み、賭け、稼げるのか？ ClaudeのMMORPG「EVE」試遊で分かったエージェントの限界",
       "summary": "Anthropicは公式ブログで、「Claude」モデルにMMORPGをプレイさせた結果を報告し、考察を加えた。模擬市場で取引させた他、サバイバルSFゲームをチームでプレイさせたという。.",
@@ -333,16 +313,6 @@
       "importance": 100,
       "pubDate": "2026-12-18T02:18:16.000Z",
       "link": "https://siliconangle.com/2026/12/17/anthropics-claude-gets-dictation-support-with-quick-write/"
-    },
-    {
-      "id": "aHR0cHM6Ly9zaWxpY29uYW5nbGUuY29t",
-      "title": "Micron to build US high-bandwidth memory packaging facility for $25B",
-      "summary": "Micron Technology Inc. today announced plans to build a memory packaging facility in Marcy, New York. The chipmaker expects to spend $25 billion on the project.",
-      "source": "SiliconANGLE",
-      "category": "research",
-      "importance": 100,
-      "pubDate": "2026-12-18T01:35:49.000Z",
-      "link": "https://siliconangle.com/2026/12/17/micron-to-build-us-high-bandwidth-memory-packaging-facility-for-25b/"
     },
     {
       "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
@@ -395,6 +365,26 @@
       "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
     },
     {
+      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
+      "title": "The Top 10 Biggest Tech Acquisitions of 2026 Explained",
+      "summary": "From AI coding and model development to cybersecurity and data centres, 2026 saw companies spending billions to secure their next competitive advantage.",
+      "source": "AIM",
+      "category": "security",
+      "importance": 95,
+      "pubDate": "2026-12-20T04:50:32.000Z",
+      "link": "https://analyticsindiamag.com/global-tech/the-top-10-biggest-tech-acquisitions-of-2026-explained"
+    },
+    {
+      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
+      "title": "India Promised a Dozen Foundation Models in 2026 and Only One Reached Real Scale",
+      "summary": "Sarvam, BharatGen, Soket, Gnani, CoRover, Tech Mahindra, Fractal and Krutrim rated on what they launched in 2026 and who actually uses their models.",
+      "source": "AIM",
+      "category": "tech",
+      "importance": 95,
+      "pubDate": "2026-12-20T04:30:00.000Z",
+      "link": "https://analyticsindiamag.com/ai-features/indian-llms-2026-scorecard-what-shipped-and-what-stalled"
+    },
+    {
       "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkvcGl4",
       "title": "PixVerse Review: Up to 60-Second AI Videos From One Prompt",
       "summary": "Most AI video clips end just as they get interesting. You get five or ten seconds, then you have to generate the next shot, hope the character still looks the same, and stitch it all together yourself. By the time you have a 30 second video, you ve spent an afternoon and most of your credits.",
@@ -435,14 +425,24 @@
       "link": "https://www.unite.ai/liquid-ai-details-parattt-for-parallel-test-time-training-layers/"
     },
     {
-      "id": "aHR0cHM6Ly9pbm5vdmF0b3BpYS5qcC9h",
-      "title": "ChatGPT、カメラと画面を見ながら会話 「GPT-Live-1.2」、無料とGoは音声のみ",
-      "summary": "ChatGPTの音声会話で、スマホのカメラに映したものや画面を見ながら話せる機能が、順次使えるようになっています。OpenAIが12月18日（米国時間）に出した「GPT-Live-1. 2」の機能です。ただし、無料とGoの [ ].",
-      "source": "innovaTopia",
-      "category": "openai",
+      "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkveC1o",
+      "title": "X-Humanoid Launches TianYi 3.0 at Global Ecosystem Conference",
+      "summary": "X-Humanoid launched TianYi 3. 0 at its Global Ecosystem Partner Conference in Yizhuang, Beijing, on December 19, 2026, adding a new robot to a hardware lineup built for developing and deploying embodied AI. The official conference program placed the product launch at 11:00 a.",
+      "source": "Unite.AI",
+      "category": "robotics",
       "importance": 95,
-      "pubDate": "2026-12-18T22:50:00.000Z",
-      "link": "https://innovatopia.jp/ai/ai-news/123271/"
+      "pubDate": "2026-12-19T07:22:04.000Z",
+      "link": "https://www.unite.ai/x-humanoid-launches-tianyi-3-0-at-global-ecosystem-conference/"
+    },
+    {
+      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
+      "title": "Anthropic Debuts Rattle, a Programming Language Built to Verify AI Code",
+      "summary": "Rattle uses a dependent type system and a proof assistant called AnTT to mathematically verify programs. Anthropic warns against deploying it in production.",
+      "source": "AIM",
+      "category": "anthropic",
+      "importance": 95,
+      "pubDate": "2026-12-19T05:26:48.000Z",
+      "link": "https://analyticsindiamag.com/ai-news/anthropic-launches-rattle-a-new-programming-language-to-verify-ai-generated-code"
     },
     {
       "id": "aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8y",
@@ -466,33 +466,13 @@
     },
     {
       "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "summary": "2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
       "source": "Open",
-      "category": "tech",
+      "category": "openai",
       "importance": 95,
       "pubDate": "2026-12-18T08:00:00.000Z",
-      "link": "https://openai.com/index/introducing-gpt-live-1-2"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25l",
-      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-      "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-      "source": "BBC",
-      "category": "anthropic",
-      "importance": 95,
-      "pubDate": "2026-12-18T07:06:04.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4",
-      "title": "From better models to faster inference with Etched",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "source": "Open",
-      "category": "reasoning",
-      "importance": 95,
-      "pubDate": "2026-12-18T00:00:00.000Z",
-      "link": "https://openai.com/index/faster-inference-with-etched"
+      "link": "https://openai.com/index/how-we-built-intelligent-ui"
     },
     {
       "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
@@ -533,6 +513,16 @@
       "importance": 95,
       "pubDate": "2026-12-14T08:00:00.000Z",
       "link": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/"
+    },
+    {
+      "id": "aHR0cHM6Ly9naWdhemluZS5uZXQvbmV3",
+      "title": "TVアニメ『チェンソーマン 刺客篇』2027年夏放送で吉田ヒロフミやクァンシら登場の新PV公開",
+      "summary": "2026年12月20日(日)に開催された「ジャンプフェスタ2027」のステージイベントで、アニメ『チェンソーマン 刺客篇』が2027年夏放送であるこや新たなPV、新キャストなどの情報が発表されました。続きを読む.",
+      "source": "GIGAZINE",
+      "category": "tech",
+      "importance": 90,
+      "pubDate": "2026-12-20T07:48:00.000Z",
+      "link": "https://gigazine.net/news/20261220-chainsaw-man-assassins-arc-trailer/"
     },
     {
       "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
@@ -585,14 +575,14 @@
       "link": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/"
     },
     {
-      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
-      "title": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute",
-      "summary": "Meta has released Muse Realtime Voice, a speech-to-speech model on the Meta Model API. It talks while a Muse model or your own agent works in the background, costs $0. 02 per minute, and scores 87 on the AA index.",
-      "source": "MarkTechPost",
-      "category": "meta",
+      "id": "aHR0cHM6Ly9zaWxpY29uYW5nbGUuY29t",
+      "title": "Micron to build US high-bandwidth memory packaging facility for $25B",
+      "summary": "Micron Technology Inc. today announced plans to build a memory packaging facility in Marcy, New York. The chipmaker expects to spend $25 billion on the project.",
+      "source": "SiliconANGLE",
+      "category": "research",
       "importance": 90,
-      "pubDate": "2026-12-19T01:33:27.000Z",
-      "link": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/"
+      "pubDate": "2026-12-18T01:35:49.000Z",
+      "link": "https://siliconangle.com/2026/12/17/micron-to-build-us-high-bandwidth-memory-packaging-facility-for-25b/"
     },
     {
       "id": "aHR0cHM6Ly9hd3MuYW1hem9uLmNvbS9i",
@@ -645,44 +635,34 @@
       "link": "https://analyticsindiamag.com/ai-news/e2e-networks-enters-ai-agent-compute-market-with-blazebox-launch"
     },
     {
-      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
-      "title": "BharatGen Launches 1.42B-Parameter Embedding Model for Search Across 23 Languages",
-      "summary": "The open-weight model can match queries in one language with documents written in another and is available for commercial use under an Apache 2.",
-      "source": "AIM",
+      "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "summary": "2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "source": "Open",
       "category": "tech",
       "importance": 85,
-      "pubDate": "2026-12-18T12:33:39.000Z",
-      "link": "https://analyticsindiamag.com/ai-news/bharatgen-launches-142b-parameter-embedding-model-for-search-across-23-languages"
-    },
-    {
-      "id": "aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8y",
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-      "source": "TechCrunch",
-      "category": "tech",
-      "importance": 85,
-      "pubDate": "2026-12-18T01:32:25.000Z",
-      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+      "pubDate": "2026-12-18T08:00:00.000Z",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2"
     },
     {
       "id": "aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25l",
-      "title": "Amazon versus Walmart – the race for faster delivery",
-      "summary": "The two retail giants are investing billions of dollars in speeding up delivery.",
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
       "source": "BBC",
-      "category": "business",
+      "category": "anthropic",
       "importance": 85,
-      "pubDate": "2026-12-18T00:02:50.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss"
+      "pubDate": "2026-12-18T07:06:04.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4",
-      "title": "Market beyond your means",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "title": "From better models to faster inference with Etched",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
       "source": "Open",
-      "category": "presentation",
+      "category": "reasoning",
       "importance": 85,
       "pubDate": "2026-12-18T00:00:00.000Z",
-      "link": "https://openai.com/index/market-beyond-your-means"
+      "link": "https://openai.com/index/faster-inference-with-etched"
     },
     {
       "id": "aHR0cHM6Ly93d3cud2lyZWQuY29tL3N0",
@@ -695,16 +675,6 @@
       "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/"
     },
     {
-      "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4",
-      "title": "Global post-election report",
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "source": "Open",
-      "category": "tech",
-      "importance": 85,
-      "pubDate": "2026-12-17T17:00:00.000Z",
-      "link": "https://openai.com/index/global-post-election-report"
-    },
-    {
       "id": "aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5v",
       "title": "Introducing EmbeddingGemma for Biomedicine",
       "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
@@ -713,6 +683,16 @@
       "importance": 85,
       "pubDate": "2026-12-17T17:00:00.000Z",
       "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+    },
+    {
+      "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4",
+      "title": "Global post-election report",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "source": "Open",
+      "category": "tech",
+      "importance": 85,
+      "pubDate": "2026-12-17T17:00:00.000Z",
+      "link": "https://openai.com/index/global-post-election-report"
     },
     {
       "id": "aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5v",
@@ -735,24 +715,44 @@
       "link": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/"
     },
     {
-      "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2lu",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "source": "Open",
-      "category": "agents",
-      "importance": 85,
-      "pubDate": "2026-12-17T00:00:00.000Z",
-      "link": "https://openai.com/business/customer-stories/perfectted"
+      "id": "aHR0cHM6Ly9pbm5vdmF0b3BpYS5qcC9x",
+      "title": "【解説】暗号はいつまで安全か｜量子とAI、2つの方向から測り直される距離",
+      "summary": "暗号が破られるまでの距離は、いま2つの方向から測り直されています。量子コンピューターで解くのに要る規模の見積もりが小さくなり、量子を使わない計算にも、AIの助けを得た新しい手法の報告が出ました。どちらも「破られた」という [ ].",
+      "source": "innovaTopia",
+      "category": "tech",
+      "importance": 80,
+      "pubDate": "2026-12-20T06:05:00.000Z",
+      "link": "https://innovatopia.jp/quantum/quantum-news/123333/"
     },
     {
-      "id": "aHR0cHM6Ly9pbm5vdmF0b3BpYS5qcC9h",
-      "title": "Meta「Muse」の会話要約が広告に、偽アプリでFacebook乗っ取りも 設定の確認を",
-      "summary": "MetaのAIエージェント「Muse」で、会話から作った興味の要約をFacebookやInstagramに渡す新機能「Interests」が始まります。新しい利用者は最初からオンの場合があり、広告への利用は早くても3月3 [ ].",
-      "source": "innovaTopia",
-      "category": "meta",
+      "id": "aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25l",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "source": "BBC",
+      "category": "tech",
       "importance": 80,
-      "pubDate": "2026-12-19T22:52:00.000Z",
-      "link": "https://innovatopia.jp/ai/ai-news/123325/"
+      "pubDate": "2026-12-20T00:40:33.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuZW5nYWRnZXQuY29t",
+      "title": "You can turn your old DVD player into a media center using Raspberry Pi",
+      "summary": "Who s up for a good DIY project.",
+      "source": "Technology News & Expert Reviews",
+      "category": "entertainment",
+      "importance": 80,
+      "pubDate": "2026-12-20T00:00:00.000Z",
+      "link": "https://www.engadget.com/2345330/turn-old-dvd-player-into-media-center-using-raspberry-pi/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuYmxvb21iZXJnLmNv",
+      "title": "Australia’s Home Affairs Unit Hacked in Non-Stop Wave of Attacks",
+      "summary": "Australia’s home affairs department said it was struck by a cyberattack, the highest-profile government site to be hit in the unprecedented nationwide wave of hacks.",
+      "source": "Bloomberg",
+      "category": "regulation",
+      "importance": 80,
+      "pubDate": "2026-12-19T23:47:27.000Z",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-19/australia-s-home-affairs-unit-hacked-in-non-stop-wave-of-attacks"
     },
     {
       "id": "aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20v",
@@ -773,26 +773,6 @@
       "importance": 80,
       "pubDate": "2026-12-19T20:43:28.000Z",
       "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuZW5nYWRnZXQuY29t",
-      "title": "You can mass-delete all of your iCloud emails in only a few clicks",
-      "summary": "A cluttered inbox can eat into your iCloud storage fast. Here s how the Mail app on your iPhone or iPad can help you clean house in a few taps.",
-      "source": "Technology News & Expert Reviews",
-      "category": "tech",
-      "importance": 80,
-      "pubDate": "2026-12-19T20:30:00.000Z",
-      "link": "https://www.engadget.com/2345288/how-to-mass-delete-all-emails-icloud/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuZW5nYWRnZXQuY29t",
-      "title": "What to do if your MacBook cursor keeps moving on its own",
-      "summary": "A cursor moving on its own can be creepy. Thankfully, it s probably not a ghost taking over your MacBook. Here are some places and settings to check.",
-      "source": "Technology News & Expert Reviews",
-      "category": "code_generation",
-      "importance": 80,
-      "pubDate": "2026-12-19T19:45:00.000Z",
-      "link": "https://www.engadget.com/2345279/what-do-macbook-cursor-moving-on-its-own/"
     },
     {
       "id": "aHR0cHM6Ly93d3cuYmxvb21iZXJnLmNv",
@@ -855,114 +835,14 @@
       "link": "https://www.wired.com/story/dune-ai-weapons-warfare/"
     },
     {
-      "id": "aHR0cHM6Ly93d3cuYmxvb21iZXJnLmNv",
-      "title": "Taiwan to Probe Firms Sanctioned by US Over Chip Diversion",
-      "summary": "Taiwan’s Ministry of Economic Affairs said it will investigate whether local companies that were added to a US trade blacklist over AI chip smuggling also violated domestic regulations.",
-      "source": "Bloomberg",
-      "category": "business",
-      "importance": 80,
-      "pubDate": "2026-12-19T08:44:06.000Z",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-19/taiwan-to-investigate-firms-sanctioned-by-us-over-chip-diversion"
-    },
-    {
-      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
-      "title": "Can This Indian AI Startup Help End 6 Infectious Diseases?",
-      "summary": "Froncort AI is using geospatial AI to help ASHA workers decide where to screen patients for TB, whom to approach, and where to send samples.",
-      "source": "AIM",
-      "category": "healthcare",
-      "importance": 80,
-      "pubDate": "2026-12-19T05:30:00.000Z",
-      "link": "https://analyticsindiamag.com/ai-startups/can-this-indian-ai-startup-help-end-six-infectious-diseases"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuYmxvb21iZXJnLmNv",
-      "title": "Aldi Says Australian Systems Impacted by ‘Security Incident’",
-      "summary": "Aldi’s Australian business said a “security incident” has hit some of the supermarket chain’s applications and systems, as the country reels from a wave of cyberattacks.",
-      "source": "Bloomberg",
-      "category": "business",
-      "importance": 80,
-      "pubDate": "2026-12-19T05:02:32.000Z",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-19/aldi-says-australian-systems-impacted-by-security-incident"
-    },
-    {
-      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
-      "title": "Every Indian AI Funding Round of 2026, Ranked From Sarvam to the Smallest Seed Cheque",
-      "summary": "All 90 Indian AI and deep-tech startup rounds AIM reported in 2026, ranked by size, with sectors, cities and the infrastructure deals that dwarfed them.",
-      "source": "AIM",
-      "category": "business",
-      "importance": 80,
-      "pubDate": "2026-12-19T04:30:00.000Z",
-      "link": "https://analyticsindiamag.com/ai-startups/every-indian-ai-funding-round-of-2026-ranked"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuaXRtZWRpYS5jby5q",
-      "title": "AI時代に必要なのは“スクショ力”だった 横スクロールもできる「FMV Mouse X」で見直すマウスの役割",
-      "summary": "エラー画面を前に、質問を文章で組み立てる前に、まず画面をそのままAIに見せたい。そんな場面が増えていないでしょうか。約70gのコンパクトなマウス「FMV Mouse X」は、横スクロール用のサイドホイールを備え、操作の割り当ても自在です。しばらく使ってみて、AIとの仕事でいちばん効いたのは、多機能な親指側ではなく、人差し指の下にあるボタンでした。.",
-      "source": "ITmedia AI＋ 最新記事一覧",
-      "category": "tech",
-      "importance": 80,
-      "pubDate": "2026-12-19T04:00:00.000Z",
-      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004164/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkvbWV0",
-      "title": "Meta’s Muse Interests Connector Will Share Preference Summaries",
-      "summary": "Meta is connecting its Muse AI agent to personalization across Instagram and Facebook through editable summaries of users’ interests and shopping preferences.",
-      "source": "Unite.AI",
+      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
+      "title": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute",
+      "summary": "Meta has released Muse Realtime Voice, a speech-to-speech model on the Meta Model API. It talks while a Muse model or your own agent works in the background, costs $0. 02 per minute, and scores 87 on the AA index.",
+      "source": "MarkTechPost",
       "category": "meta",
       "importance": 80,
-      "pubDate": "2026-12-19T03:25:03.000Z",
-      "link": "https://www.unite.ai/metas-muse-interests-connector-will-share-preference-summaries/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuYmxvb21iZXJnLmNv",
-      "title": "Widening Cracks Threaten AI-Driven Fundraising Boom in Taiwan",
-      "summary": "After racking up a record amount of fundraising this year, Taiwanese companies face a more challenging outlook as concerns increasingly swirl around the buildout in artificial intelligence and retreating markets.",
-      "source": "Bloomberg",
-      "category": "business",
-      "importance": 80,
-      "pubDate": "2026-12-19T02:00:00.000Z",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-19/widening-cracks-threaten-ai-driven-fundraising-boom-in-taiwan"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuYmxvb21iZXJnLmNv",
-      "title": "Australian Discounter Kmart Joins Hacked Brands Blaming Yotpo",
-      "summary": "One of Australia’s biggest discount retailers, Kmart, joined the long list of businesses that have lost data because of a cyberhack at third-party service provider Yotpo Ltd.",
-      "source": "Bloomberg",
-      "category": "business",
-      "importance": 80,
-      "pubDate": "2026-12-19T01:25:08.000Z",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-19/australian-discounter-kmart-joins-hacked-brands-blaming-yotpo"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuYmxvb21iZXJnLmNv",
-      "title": "Amazon Plans to Back Vistra Nuclear Project in Pennsylvania",
-      "summary": "plans to invest in a project to build a dozen small next-generation reactors at Vistra Corp. ’s Pennsylvania nuclear plant, part of its efforts to power the artificial intelligence build-out and other operations.",
-      "source": "Bloomberg",
-      "category": "business",
-      "importance": 80,
-      "pubDate": "2026-12-19T00:34:52.000Z",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-19/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkvZ3Jv",
-      "title": "Grok Bot Adds Apple CarPlay Support for Voice Task Delegation",
-      "summary": "Grok Bot users can now delegate tasks by voice through Apple CarPlay, giving drivers a way to start work without typing and continue it on another device. Grok Bot announced the support on December 18, 2026, extending its AI-agent app into an interface built around audio and brief visual feedback.",
-      "source": "Unite.AI",
-      "category": "xai",
-      "importance": 80,
-      "pubDate": "2026-12-19T00:14:09.000Z",
-      "link": "https://www.unite.ai/grok-bot-adds-apple-carplay-support-for-voice-task-delegation/"
-    },
-    {
-      "id": "aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8y",
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-      "source": "TechCrunch",
-      "category": "business",
-      "importance": 80,
-      "pubDate": "2026-12-18T23:43:27.000Z",
-      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+      "pubDate": "2026-12-19T01:33:27.000Z",
+      "link": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/"
     },
     {
       "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkvYm9v",
@@ -1075,16 +955,6 @@
       "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/"
     },
     {
-      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
-      "title": "The Open-Source AI Tools That Changed How Developers Built in 2026",
-      "summary": "From autonomous agents and coding assistants to inference engines, persistent memory and decision models, a new generation of developer-built tools is reshaping.",
-      "source": "AIM",
-      "category": "agents",
-      "importance": 80,
-      "pubDate": "2026-12-18T12:37:35.000Z",
-      "link": "https://analyticsindiamag.com/ai-features/the-open-source-ai-tools-that-changed-how-developers-built-in-2026"
-    },
-    {
       "id": "aHR0cHM6Ly93d3cud2lyZWQuY29tL3N0",
       "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
       "summary": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
@@ -1115,54 +985,14 @@
       "link": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/"
     },
     {
-      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
-      "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
-      "summary": "Mistral AI released Mistral 5 Flash (422B total, 24B active) and Mistral 5 Nano (95B total, 6. 7B active), open-weight MoE previews with 1M-token context, co-pretrained with NVIDIA. The post Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models appeared first on MarkTechPost.",
-      "source": "MarkTechPost",
-      "category": "tech",
+      "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2lu",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "source": "Open",
+      "category": "agents",
       "importance": 80,
-      "pubDate": "2026-12-18T08:24:50.000Z",
-      "link": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
-      "title": "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises",
-      "summary": "CopilotKit released OpenBot, an open-source agent workspace where every Bot gets its own sandboxed computer. Teams can self-host it on Kubernetes, bring their own LangChain, ADK or Mastra agents, and white-label it.",
-      "source": "MarkTechPost",
-      "category": "xai",
-      "importance": 80,
-      "pubDate": "2026-12-18T02:26:21.000Z",
-      "link": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/"
-    },
-    {
-      "id": "aHR0cHM6Ly9zaWxpY29uYW5nbGUuY29t",
-      "title": "Lawmakers press Howard Lutnick on failures to prevent Nvidia chip smuggling, calling for his resignation",
-      "summary": "Commerce Secretary Howard Lutnick today exchanged fire with lawmakers on Capitol Hill over his department’s handling of the Nvidia Corp.",
-      "source": "SiliconANGLE",
-      "category": "nvidia",
-      "importance": 80,
-      "pubDate": "2026-12-18T02:12:56.000Z",
-      "link": "https://siliconangle.com/2026/12/17/lawmakers-press-howard-lutnick-over-failures-to-prevent-nvidia-chip-smuggling-calling-for-his-resignation/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants.",
-      "source": "The Verge",
-      "category": "meta",
-      "importance": 80,
-      "pubDate": "2026-12-18T02:01:55.000Z",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
-    },
-    {
-      "id": "aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8y",
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-      "source": "TechCrunch",
-      "category": "business",
-      "importance": 80,
-      "pubDate": "2026-12-18T01:02:00.000Z",
-      "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
+      "pubDate": "2026-12-17T00:00:00.000Z",
+      "link": "https://openai.com/business/customer-stories/perfectted"
     },
     {
       "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2lu",
@@ -1235,6 +1065,36 @@
       "link": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/"
     },
     {
+      "id": "aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8y",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
+      "source": "TechCrunch",
+      "category": "tech",
+      "importance": 75,
+      "pubDate": "2026-12-18T01:32:25.000Z",
+      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25l",
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "summary": "The two retail giants are investing billions of dollars in speeding up delivery.",
+      "source": "BBC",
+      "category": "business",
+      "importance": 75,
+      "pubDate": "2026-12-18T00:02:50.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4",
+      "title": "Market beyond your means",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "source": "Open",
+      "category": "presentation",
+      "importance": 75,
+      "pubDate": "2026-12-18T00:00:00.000Z",
+      "link": "https://openai.com/index/market-beyond-your-means"
+    },
+    {
       "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
       "title": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
       "summary": "Perplexity has released Perplexity Hydra 1 Flash, an open-weight model for web research. It can work alone or as a team of agents sharing the same weights. For developers, the draw is cost: Vals AI measured $0.",
@@ -1295,6 +1155,76 @@
       "link": "https://www.kdnuggets.com/7-easy-steps-to-set-up-automatic-code-reviews-with-claude-code"
     },
     {
+      "id": "aHR0cHM6Ly93d3cuYmxvb21iZXJnLmNv",
+      "title": "Taiwan to Probe Firms Sanctioned by US Over Chip Diversion",
+      "summary": "Taiwan’s Ministry of Economic Affairs said it will investigate whether local companies that were added to a US trade blacklist over AI chip smuggling also violated domestic regulations.",
+      "source": "Bloomberg",
+      "category": "business",
+      "importance": 70,
+      "pubDate": "2026-12-19T08:44:06.000Z",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-19/taiwan-to-investigate-firms-sanctioned-by-us-over-chip-diversion"
+    },
+    {
+      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
+      "title": "Can This Indian AI Startup Help End 6 Infectious Diseases?",
+      "summary": "Froncort AI is using geospatial AI to help ASHA workers decide where to screen patients for TB, whom to approach, and where to send samples.",
+      "source": "AIM",
+      "category": "healthcare",
+      "importance": 70,
+      "pubDate": "2026-12-19T05:30:00.000Z",
+      "link": "https://analyticsindiamag.com/ai-startups/can-this-indian-ai-startup-help-end-six-infectious-diseases"
+    },
+    {
+      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
+      "title": "Every Indian AI Funding Round of 2026, Ranked From Sarvam to the Smallest Seed Cheque",
+      "summary": "All 90 Indian AI and deep-tech startup rounds AIM reported in 2026, ranked by size, with sectors, cities and the infrastructure deals that dwarfed them.",
+      "source": "AIM",
+      "category": "business",
+      "importance": 70,
+      "pubDate": "2026-12-19T04:30:00.000Z",
+      "link": "https://analyticsindiamag.com/ai-startups/every-indian-ai-funding-round-of-2026-ranked"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuaXRtZWRpYS5jby5q",
+      "title": "AI時代に必要なのは“スクショ力”だった 横スクロールもできる「FMV Mouse X」で見直すマウスの役割",
+      "summary": "エラー画面を前に、質問を文章で組み立てる前に、まず画面をそのままAIに見せたい。そんな場面が増えていないでしょうか。約70gのコンパクトなマウス「FMV Mouse X」は、横スクロール用のサイドホイールを備え、操作の割り当ても自在です。しばらく使ってみて、AIとの仕事でいちばん効いたのは、多機能な親指側ではなく、人差し指の下にあるボタンでした。.",
+      "source": "ITmedia AI＋ 最新記事一覧",
+      "category": "tech",
+      "importance": 70,
+      "pubDate": "2026-12-19T04:00:00.000Z",
+      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004164/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkvbWV0",
+      "title": "Meta’s Muse Interests Connector Will Share Preference Summaries",
+      "summary": "Meta is connecting its Muse AI agent to personalization across Instagram and Facebook through editable summaries of users’ interests and shopping preferences.",
+      "source": "Unite.AI",
+      "category": "meta",
+      "importance": 70,
+      "pubDate": "2026-12-19T03:25:03.000Z",
+      "link": "https://www.unite.ai/metas-muse-interests-connector-will-share-preference-summaries/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkvZ3Jv",
+      "title": "Grok Bot Adds Apple CarPlay Support for Voice Task Delegation",
+      "summary": "Grok Bot users can now delegate tasks by voice through Apple CarPlay, giving drivers a way to start work without typing and continue it on another device. Grok Bot announced the support on December 18, 2026, extending its AI-agent app into an interface built around audio and brief visual feedback.",
+      "source": "Unite.AI",
+      "category": "xai",
+      "importance": 70,
+      "pubDate": "2026-12-19T00:14:09.000Z",
+      "link": "https://www.unite.ai/grok-bot-adds-apple-carplay-support-for-voice-task-delegation/"
+    },
+    {
+      "id": "aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8y",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "source": "TechCrunch",
+      "category": "business",
+      "importance": 70,
+      "pubDate": "2026-12-18T23:43:27.000Z",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+    },
+    {
       "id": "aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20v",
       "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
       "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
@@ -1303,16 +1233,6 @@
       "importance": 70,
       "pubDate": "2026-12-18T23:23:02.000Z",
       "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/"
-    },
-    {
-      "id": "aHR0cHM6Ly9pbm5vdmF0b3BpYS5qcC9h",
-      "title": "Noetraが初の大規模言語モデル2種を発表 提供は国内の法人・団体に限り、非商用・審査制",
-      "summary": "国産AIの開発会社Noetraが12月18日、初の大規模言語モデル2種を発表しました。ただし、一般に公開されたわけではありません。提供先は審査を通った国内の法人・団体で、使えるのは非商用に限られます。自社で申請できるのか [ ].",
-      "source": "innovaTopia",
-      "category": "tech",
-      "importance": 70,
-      "pubDate": "2026-12-18T23:10:00.000Z",
-      "link": "https://innovatopia.jp/ai/ai-news/123273/"
     },
     {
       "id": "aHR0cHM6Ly9hd3MuYW1hem9uLmNvbS9i",
@@ -1455,54 +1375,54 @@
       "link": "https://emerj.com/how-technology-leaders-can-assess-skills-and-build-teams-for-ai-enabled-work/"
     },
     {
-      "id": "aHR0cHM6Ly93d3cuaXRtZWRpYS5jby5q",
-      "title": "「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に 従量課金で",
-      "summary": "Word、Excel、PowerPointのCopilotと、AIエージェント「Copilot Cowork」、AIエージェント作成ツール「Copilot Studio」で、「GPT-6.",
-      "source": "ITmedia AI＋ 最新記事一覧",
-      "category": "microsoft",
-      "importance": 70,
-      "pubDate": "2026-12-18T07:33:20.000Z",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004186/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuaXRtZWRpYS5jby5q",
-      "title": "「国産AI開発プロジェクト」初の成果、Noetra LLM2種類を無償提供、非商用・国内組織限定で",
-      "summary": "国内大手が出資するAI企業Noetraは、国産AIの開発を推進する「FRONTia（フロンティア）プロジェクト」で、初の成果となる大規模言語モデル（LLM）を開発したと発表した。.",
-      "source": "ITmedia AI＋ 最新記事一覧",
+      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
+      "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
+      "summary": "Mistral AI released Mistral 5 Flash (422B total, 24B active) and Mistral 5 Nano (95B total, 6. 7B active), open-weight MoE previews with 1M-token context, co-pretrained with NVIDIA. The post Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models appeared first on MarkTechPost.",
+      "source": "MarkTechPost",
       "category": "tech",
       "importance": 70,
-      "pubDate": "2026-12-18T03:32:46.000Z",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/"
+      "pubDate": "2026-12-18T08:24:50.000Z",
+      "link": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/"
     },
     {
-      "id": "aHR0cHM6Ly93d3cuaXRtZWRpYS5jby5q",
-      "title": "攻撃AIの前に「テトリス」配置→ハッキングそっちのけで熱中 AWS侵入実験で判明した“ゲームのおとり”の効き目",
-      "summary": "サイバーセキュリティ企業の英Tracebit が公開した研究は、攻撃を仕掛けてくるAIをビデオゲームで足止めできるかを検証した実験だ。.",
-      "source": "ITmedia AI＋ 最新記事一覧",
-      "category": "tech",
+      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
+      "title": "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises",
+      "summary": "CopilotKit released OpenBot, an open-source agent workspace where every Bot gets its own sandboxed computer. Teams can self-host it on Kubernetes, bring their own LangChain, ADK or Mastra agents, and white-label it.",
+      "source": "MarkTechPost",
+      "category": "xai",
       "importance": 70,
-      "pubDate": "2026-12-18T03:00:00.000Z",
-      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004079/"
+      "pubDate": "2026-12-18T02:26:21.000Z",
+      "link": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/"
     },
     {
-      "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2lu",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "source": "Open",
-      "category": "academic",
+      "id": "aHR0cHM6Ly9zaWxpY29uYW5nbGUuY29t",
+      "title": "Lawmakers press Howard Lutnick on failures to prevent Nvidia chip smuggling, calling for his resignation",
+      "summary": "Commerce Secretary Howard Lutnick today exchanged fire with lawmakers on Capitol Hill over his department’s handling of the Nvidia Corp.",
+      "source": "SiliconANGLE",
+      "category": "nvidia",
       "importance": 70,
-      "pubDate": "2026-12-18T00:00:00.000Z",
-      "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+      "pubDate": "2026-12-18T02:12:56.000Z",
+      "link": "https://siliconangle.com/2026/12/17/lawmakers-press-howard-lutnick-over-failures-to-prevent-nvidia-chip-smuggling-calling-for-his-resignation/"
     },
     {
-      "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2lu",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "summary": "6 speeds up reviews and cuts token use compared with GPT-5. 5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "source": "Open",
-      "category": "tech",
+      "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants.",
+      "source": "The Verge",
+      "category": "meta",
       "importance": 70,
-      "pubDate": "2026-12-18T00:00:00.000Z",
-      "link": "https://openai.com/business/customer-stories/qodo"
+      "pubDate": "2026-12-18T02:01:55.000Z",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+    },
+    {
+      "id": "aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8y",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "source": "TechCrunch",
+      "category": "business",
+      "importance": 70,
+      "pubDate": "2026-12-18T01:02:00.000Z",
+      "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
     },
     {
       "id": "aHR0cHM6Ly9ibG9nLmdpdGh1Yi5jb20v",
@@ -1635,26 +1555,6 @@
       "link": "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez"
     },
     {
-      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
-      "title": "TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support",
-      "summary": "TypeSafe AI has released Jev 1. 16, a decision model guaranteed through at least December 16, 2028. It adds workspaces, HIPAA support and a US-only endpoint, at $0.",
-      "source": "MarkTechPost",
-      "category": "space",
-      "importance": 70,
-      "pubDate": "2026-12-17T09:25:17.000Z",
-      "link": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuY25ldC5jb20vdGVj",
-      "title": "Microsoft Solitaire Now Costs $20 a Year. Everyone Hates It",
-      "summary": "Despite adding no new features, Microsoft has doubled the price of its ad-free subscription to Solitaire for Windows users.",
-      "source": "CNET",
-      "category": "microsoft",
-      "importance": 70,
-      "pubDate": "2026-12-17T00:31:15.000Z",
-      "link": "https://www.cnet.com/tech/gaming/microsoft-windows-solitaire-subscription-price-increase/"
-    },
-    {
       "id": "aHR0cHM6Ly93d3cuY211LmVkdS9uZXdz",
       "title": "The Neuroscience of Resolutions that Stick",
       "summary": "Researchers at Carnegie Mellon University who study the brain suggest that while it sometimes feels as though change is impossible, human brains are wired for growth.",
@@ -1703,6 +1603,16 @@
       "importance": 65,
       "pubDate": "2026-12-17T21:19:42.000Z",
       "link": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuY25ldC5jb20vdGVj",
+      "title": "Microsoft Solitaire Now Costs $20 a Year. Everyone Hates It",
+      "summary": "Despite adding no new features, Microsoft has doubled the price of its ad-free subscription to Solitaire for Windows users.",
+      "source": "CNET",
+      "category": "microsoft",
+      "importance": 65,
+      "pubDate": "2026-12-17T00:31:15.000Z",
+      "link": "https://www.cnet.com/tech/gaming/microsoft-windows-solitaire-subscription-price-increase/"
     },
     {
       "id": "aHR0cHM6Ly93d3cudGhlcm9ib3RyZXBv",
@@ -1865,6 +1775,56 @@
       "link": "https://towardsdatascience.com/identical-correlation-matrices-hid-a-326-point-mlp-accuracy-gap/"
     },
     {
+      "id": "aHR0cHM6Ly93d3cuaXRtZWRpYS5jby5q",
+      "title": "「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に 従量課金で",
+      "summary": "Word、Excel、PowerPointのCopilotと、AIエージェント「Copilot Cowork」、AIエージェント作成ツール「Copilot Studio」で、「GPT-6.",
+      "source": "ITmedia AI＋ 最新記事一覧",
+      "category": "microsoft",
+      "importance": 60,
+      "pubDate": "2026-12-18T07:33:20.000Z",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004186/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuaXRtZWRpYS5jby5q",
+      "title": "「国産AI開発プロジェクト」初の成果、Noetra LLM2種類を無償提供、非商用・国内組織限定で",
+      "summary": "国内大手が出資するAI企業Noetraは、国産AIの開発を推進する「FRONTia（フロンティア）プロジェクト」で、初の成果となる大規模言語モデル（LLM）を開発したと発表した。.",
+      "source": "ITmedia AI＋ 最新記事一覧",
+      "category": "tech",
+      "importance": 60,
+      "pubDate": "2026-12-18T03:32:46.000Z",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuaXRtZWRpYS5jby5q",
+      "title": "攻撃AIの前に「テトリス」配置→ハッキングそっちのけで熱中 AWS侵入実験で判明した“ゲームのおとり”の効き目",
+      "summary": "サイバーセキュリティ企業の英Tracebit が公開した研究は、攻撃を仕掛けてくるAIをビデオゲームで足止めできるかを検証した実験だ。.",
+      "source": "ITmedia AI＋ 最新記事一覧",
+      "category": "tech",
+      "importance": 60,
+      "pubDate": "2026-12-18T03:00:00.000Z",
+      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004079/"
+    },
+    {
+      "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2lu",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "source": "Open",
+      "category": "academic",
+      "importance": 60,
+      "pubDate": "2026-12-18T00:00:00.000Z",
+      "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+    },
+    {
+      "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2lu",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "summary": "6 speeds up reviews and cuts token use compared with GPT-5. 5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "source": "Open",
+      "category": "tech",
+      "importance": 60,
+      "pubDate": "2026-12-18T00:00:00.000Z",
+      "link": "https://openai.com/business/customer-stories/qodo"
+    },
+    {
       "id": "aHR0cHM6Ly93d3cubnByLm9yZy8yMDI2",
       "title": "A gunman's mosque attack video went viral on X. Experts say years ago, it wouldn't have",
       "summary": "A gunman's livestreamed video attacking a mosque in Milwaukee has been viewed millions of times on the platform X. It's raising concerns about the virality of such content, and failures to rein it in.",
@@ -1975,16 +1935,6 @@
       "link": "https://www.npr.org/2026/12/17/nx-s1-6081313/former-u-s-trade-official-discusses-lutnicks-role-in-nvidia-and-export-controls"
     },
     {
-      "id": "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9i",
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "summary": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness.",
-      "source": "huggingface",
-      "category": "tech",
-      "importance": 60,
-      "pubDate": "2026-12-17T00:00:00.000Z",
-      "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
-    },
-    {
       "id": "aHR0cHM6Ly93d3cua2RudWdnZXRzLmNv",
       "title": "Why Human-in-the-Loop Is Still Essential for Training Robust Behavioral Models",
       "summary": "Synthetic panels speed up behavioral research but produce overconfident, sterile data. Learn why human-in-the-loop review still matters and how to build a workflow that routes uncertain outputs to people.",
@@ -2003,6 +1953,56 @@
       "importance": 60,
       "pubDate": "2026-12-15T13:24:02.000Z",
       "link": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm"
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLm1pdC5lZHUvMjAy",
+      "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
+      "summary": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute.",
+      "source": "news",
+      "category": "research",
+      "importance": 60,
+      "pubDate": "2026-12-14T18:00:00.000Z",
+      "link": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214"
+    },
+    {
+      "id": "aHR0cHM6Ly9ibG9ncy5udmlkaWEuY29t",
+      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms.",
+      "source": "NVIDIA",
+      "category": "research",
+      "importance": 60,
+      "pubDate": "2026-12-14T17:00:57.000Z",
+      "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/"
+    },
+    {
+      "id": "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9i",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "summary": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness.",
+      "source": "huggingface",
+      "category": "tech",
+      "importance": 55,
+      "pubDate": "2026-12-17T00:00:00.000Z",
+      "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cua2RudWdnZXRzLmNv",
+      "title": "7 Statistical Concepts Data Scientists Still Get Wrong (And How to Fix Them)",
+      "summary": "Most statistical mistakes in data science aren't maths mistakes. The mistake is in what you think the number means, and the same seven misreadings show up again and again in notebooks, code reviews and slide decks.",
+      "source": "KDnuggets",
+      "category": "presentation",
+      "importance": 55,
+      "pubDate": "2026-12-16T13:00:00.000Z",
+      "link": "https://www.kdnuggets.com/7-statistical-concepts-data-scientists-still-get-wrong-and-how-to-fix-them"
+    },
+    {
+      "id": "aHR0cHM6Ly9lbWVyai5jb20vY3V0LWNv",
+      "title": "Cut Compliance Rework as AI and Cybersecurity Rules Change",
+      "summary": "This article is sponsored by Hyperproof and was written, edited, and published in alignment with our Emerj sponsored content guidelines. Learn more about our thought leadership and content creation services on our Emerj Media Services page.",
+      "source": "Emerj",
+      "category": "security",
+      "importance": 55,
+      "pubDate": "2026-12-16T11:00:00.000Z",
+      "link": "https://emerj.com/cut-compliance-rework-as-ai-and-cybersecurity-rules-change/"
     }
   ]
 }
