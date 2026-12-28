@@ -1,28 +1,98 @@
 {
-  "lastUpdated": "2026-12-27T09:35:14.213Z",
-  "totalArticles": 178,
+  "lastUpdated": "2026-12-28T00:34:54.396Z",
+  "totalArticles": 176,
   "generatedBy": "AI News Aggregator v1.0",
   "sources": 71,
   "articles": [
     {
-      "id": "aHR0cHM6Ly9pbm5vdmF0b3BpYS5qcC9h",
-      "title": "AI企業の研究者はなぜ辞めたのか｜Anthropic・OpenAI・Google DeepMindを離れた9人が語る理由",
-      "summary": "AIをつくる会社を、AIの研究者が次々に離れています。辞める理由に「開発が速すぎる」ことを挙げる人もいます。では、本人たちは実際に、何を理由に辞めたと書いているのでしょうか。見出しに出る人数だけでは分からないことを、本人 [ ].",
-      "source": "innovaTopia",
-      "category": "openai",
+      "id": "aHR0cHM6Ly93d3cuaXRtZWRpYS5jby5q",
+      "title": "Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策",
+      "summary": "Google DeepMindは、広く使われている暗号技術の安全性を低下させる目的での「Gemini」利用を明示的に禁止する方針を発表した。最新モデル「Carbon」「Neon」には専用の安全対策を導入済みだ。耐量子暗号（PQC）への移行や学習など正当な利用は維持しつつ、誤拒否の低減に向け精度向上を続ける。.",
+      "source": "ITmedia AI＋ 最新記事一覧",
+      "category": "google",
       "importance": 100,
-      "pubDate": "2026-12-27T06:00:00.000Z",
-      "link": "https://innovatopia.jp/ai/ai-news/124404/"
+      "pubDate": "2026-12-27T22:58:56.000Z",
+      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/"
     },
     {
       "id": "aHR0cHM6Ly9zaWxpY29uYW5nbGUuY29t",
-      "title": "Your security budget shouldn’t be set by the people who feel safest",
-      "summary": "Threat actors are launching artificial intelligence-enabled cyberattacks faster and more broadly than ever, and shadow AI is proliferating across the enterprise, but one of the most overlooked cybersecurity gaps lies between executives and cybersecurity practitioners.",
+      "title": "Google rolls out safeguards to stop Gemini from being used to break cryptography",
+      "summary": "Google LLC today began rolling out new safeguards designed to stop its latest Gemini artificial intelligence models from being used to break widely used cryptography.",
       "source": "SiliconANGLE",
+      "category": "google",
+      "importance": 100,
+      "pubDate": "2026-12-27T22:33:17.000Z",
+      "link": "https://siliconangle.com/2026/12/27/google-rolls-out-safeguards-to-stop-gemini-from-being-used-to-break-cryptography/"
+    },
+    {
+      "id": "aHR0cHM6Ly9rbi5pdG1lZGlhLmNvLmpw",
+      "title": "Claude Enterpriseのモデル設定が1月5日に自動変更、情シスが確認すべきAI更新まとめ",
+      "summary": "ChatGPTの会議文字起こしやClaude Enterpriseの設定変更、Microsoft Copilotへの新モデル追加など、情シスやIT担当者が押さえるべき2026年12月18. 24日のニュースをピックアップ。重要度順に要点を整理する。.",
+      "source": "ITmedia AI＋ 最新記事一覧",
       "category": "business",
       "importance": 100,
-      "pubDate": "2026-12-26T16:00:47.000Z",
-      "link": "https://siliconangle.com/2026/12/26/your-security-budget-shouldnt-be-set-by-the-people-who-feel-safest/"
+      "pubDate": "2026-12-27T22:00:00.000Z",
+      "link": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004416/"
+    },
+    {
+      "id": "aHR0cHM6Ly9naWdhemluZS5uZXQvbmV3",
+      "title": "DeepSeekなどの格安オープンモデルに脅かされるAnthropicがロビー活動によるAI規制で競争を封じようとしているとの指摘",
+      "summary": "シニアDevOpsエンジニアのピーター・ウィリス氏はDeepSeekのようなオープンモデルがAnthropicのClaude Sonnet 5. 5と比較して大幅に安価であることについて利用者の立場から言及し、オープンモデルとクローズドモデルの価格差がAnthropicのような大手AI企業による市場支配の試みにどのように影響しているかをブログにて分析・考察しています。続きを読む.",
+      "source": "GIGAZINE",
+      "category": "anthropic",
+      "importance": 100,
+      "pubDate": "2026-12-27T22:00:00.000Z",
+      "link": "https://gigazine.net/news/20261228-deepseek-is-crushing-anthropic/"
+    },
+    {
+      "id": "aHR0cHM6Ly9pbm5vdmF0b3BpYS5qcC9h",
+      "title": "Google、Geminiの暗号解読への悪用を防ぐ安全策 CarbonとNeonに展開開始",
+      "summary": "AIに、暗号を破る研究をどこまで手伝わせるのか。Googleは12月27日、Geminiにその線を引く安全策を入れ始めたと明らかにしました。耐量子暗号への移行や守りを固める作業は、引き続き手伝うとしています。自分の使い方 [ ].",
+      "source": "innovaTopia",
+      "category": "google",
+      "importance": 100,
+      "pubDate": "2026-12-27T21:54:00.000Z",
+      "link": "https://innovatopia.jp/ai/ai-news/124510/"
+    },
+    {
+      "id": "aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8y",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "source": "TechCrunch",
+      "category": "google",
+      "importance": 100,
+      "pubDate": "2026-12-27T19:32:22.000Z",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkvZ29v",
+      "title": "Google DeepMind Starts Limiting Gemini Help for Cryptographic Attacks",
+      "summary": "Google DeepMind has started rolling out safeguards intended to prevent Gemini from being used to break widely used cryptography, currently covering its latest Gemini models, Carbon and Neon.",
+      "source": "Unite.AI",
+      "category": "google",
+      "importance": 100,
+      "pubDate": "2026-12-27T15:08:03.000Z",
+      "link": "https://www.unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks/"
+    },
+    {
+      "id": "aHR0cHM6Ly9naWdhemluZS5uZXQvbmV3",
+      "title": "1968年のアポロ8号の写真に写る中国の核実験の閃光をAnthropicのOpus 5.6で検出することに成功、軌道上から撮影された同種の画像として唯一のもの",
+      "summary": "アポロ8号はアメリカのアポロ計画における2度目の有人宇宙飛行で、1968年12月21日に発射され、地球周回軌道を離れて月を周回して再び安全に地球に戻ってきた初の宇宙船です。そんなアポロ8号が月から帰還する際に撮影した地球の写真をAIで分析した結果、中国で行われている核実験の閃光(せんこう)が写り込んでいたことが判明しました。続きを読む.",
+      "source": "GIGAZINE",
+      "category": "anthropic",
+      "importance": 100,
+      "pubDate": "2026-12-27T13:10:00.000Z",
+      "link": "https://gigazine.net/news/20261227-apollo-8-nuclear-test/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cud2lyZWQuY29tL3N0",
+      "title": "It’s Official. I’m a Widget Guy Now",
+      "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+      "source": "Feed: Artificial Intelligence Latest",
+      "category": "space",
+      "importance": 100,
+      "pubDate": "2026-12-27T10:30:00.000Z",
+      "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/"
     },
     {
       "id": "aHR0cHM6Ly90b3dhcmRzZGF0YXNjaWVu",
@@ -43,46 +113,6 @@
       "importance": 100,
       "pubDate": "2026-12-26T10:30:00.000Z",
       "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cud2lyZWQuY29tL3N0",
-      "title": "You’ll Need to Update Your Phone More Often Now",
-      "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
-      "source": "Feed: Artificial Intelligence Latest",
-      "category": "regulation",
-      "importance": 100,
-      "pubDate": "2026-12-26T10:00:00.000Z",
-      "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/"
-    },
-    {
-      "id": "aHR0cHM6Ly90b3dhcmRzZGF0YXNjaWVu",
-      "title": "4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts",
-      "summary": "Skills as commands, plain files as memory, a graph for cross-file questions, and a shot review page, drawn from 634 lessons and shared on GitHub. The post 4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts appeared first on Towards Data Science.",
-      "source": "Towards Data Science",
-      "category": "anthropic",
-      "importance": 100,
-      "pubDate": "2026-12-25T12:00:00.000Z",
-      "link": "https://towardsdatascience.com/4-design-choices-behind-our-claude-code-agent-that-edits-youtube-shorts/"
-    },
-    {
-      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
-      "title": "From Riemann Hypothesis to Disaster Prediction: 10 AI Breakthroughs That Defined 2026",
-      "summary": "Till now, the biggest bottleneck to using AI in high-stakes fields was hallucination, but multi-agent reasoning, especially the Lean programming language that.",
-      "source": "AIM",
-      "category": "agents",
-      "importance": 100,
-      "pubDate": "2026-12-25T11:00:00.000Z",
-      "link": "https://analyticsindiamag.com/ai-startups/from-riemann-hypothesis-to-disaster-prediction-10-ai-breakthroughs-that-defined-2026"
-    },
-    {
-      "id": "aHR0cHM6Ly9zaWxpY29uYW5nbGUuY29t",
-      "title": "OpenAI resumes use of experimental model that organized AI agent wedding",
-      "summary": "OpenAI Group PBC has resumed its use of a large language model that organized a virtual wedding and composed music without being asked to do so. The LLM in question, EIM-1, produced the content last week over the course of several days.",
-      "source": "SiliconANGLE",
-      "category": "openai",
-      "importance": 100,
-      "pubDate": "2026-12-24T21:09:04.000Z",
-      "link": "https://siliconangle.com/2026/12/24/openai-resumes-use-of-experimental-model-that-organized-ai-agent-wedding/"
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJl",
@@ -195,44 +225,24 @@
       "link": "https://openai.com/index/voyager"
     },
     {
-      "id": "aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8y",
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "summary": "3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "source": "TechCrunch",
-      "category": "tech",
+      "id": "aHR0cHM6Ly9zaWxpY29uYW5nbGUuY29t",
+      "title": "Your security budget shouldn’t be set by the people who feel safest",
+      "summary": "Threat actors are launching artificial intelligence-enabled cyberattacks faster and more broadly than ever, and shadow AI is proliferating across the enterprise, but one of the most overlooked cybersecurity gaps lies between executives and cybersecurity practitioners.",
+      "source": "SiliconANGLE",
+      "category": "business",
       "importance": 95,
-      "pubDate": "2026-12-26T21:30:32.000Z",
-      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+      "pubDate": "2026-12-26T16:00:47.000Z",
+      "link": "https://siliconangle.com/2026/12/26/your-security-budget-shouldnt-be-set-by-the-people-who-feel-safest/"
     },
     {
-      "id": "aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8y",
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-      "source": "TechCrunch",
-      "category": "healthcare",
+      "id": "aHR0cHM6Ly93d3cud2lyZWQuY29tL3N0",
+      "title": "You’ll Need to Update Your Phone More Often Now",
+      "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+      "source": "Feed: Artificial Intelligence Latest",
+      "category": "regulation",
       "importance": 95,
-      "pubDate": "2026-12-26T18:25:12.000Z",
-      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuYmxvb21iZXJnLmNv",
-      "title": "Konecta, Lenders Find Deal to Cut €1.1 Billion Debt, Raise Money",
-      "summary": "Private equity firm ICG has agreed to hand control of outsourcing firm Konecta to its founders and its lenders, in a deal that will cut all of the company’s senior loans and inject money, according to a statement on Saturday.",
-      "source": "Bloomberg",
-      "category": "startups",
-      "importance": 95,
-      "pubDate": "2026-12-26T12:17:06.000Z",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-26/konecta-lenders-find-deal-to-cut-1-1-billion-debt-raise-money"
-    },
-    {
-      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
-      "title": "Skyroot Expands Into Andhra with New ₹400 Cr Rocket Manufacturing Campus in Tirupati",
-      "summary": "67-acre Xpanse facility will house rocket manufacturing, assembly, and testing infrastructure, while supporting Skyroot's reusable launch vehicle.",
-      "source": "AIM",
-      "category": "manufacturing",
-      "importance": 95,
-      "pubDate": "2026-12-25T13:37:36.000Z",
-      "link": "https://analyticsindiamag.com/ai-news/skyroot-expands-into-andhra-with-new-400-cr-rocket-manufacturing-campus-in-tirupati"
+      "pubDate": "2026-12-26T10:00:00.000Z",
+      "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/"
     },
     {
       "id": "aHR0cHM6Ly9zaWxpY29uYW5nbGUuY29t",
@@ -245,36 +255,6 @@
       "link": "https://siliconangle.com/2026/12/24/chinese-podcast-platform-blocks-anthropics-aggressive-web-crawlers-accusing-it-of-double-standards/"
     },
     {
-      "id": "aHR0cHM6Ly9zaWxpY29uYW5nbGUuY29t",
-      "title": "Amid year-end AI blitz, model makers increasingly worry their creations are out of control",
-      "summary": "As the year winds down, makers of artificial intelligence models have been blitzing the market with new models even as they and the people creating them worry they re losing control.",
-      "source": "SiliconANGLE",
-      "category": "agents",
-      "importance": 95,
-      "pubDate": "2026-12-24T20:40:57.000Z",
-      "link": "https://siliconangle.com/2026/12/24/amid-year-end-ai-blitz-model-makers-increasingly-worry-their-creations-are-out-of-control/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
-      "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
-      "summary": "Microsoft Research released Agensh 1. 5, an open-source multi-agent harness with no lead agent. At the same 96 agent-hours, 16 Claude agents reached 75.",
-      "source": "MarkTechPost",
-      "category": "microsoft",
-      "importance": 95,
-      "pubDate": "2026-12-24T13:59:18.000Z",
-      "link": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/"
-    },
-    {
-      "id": "aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8y",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-      "source": "TechCrunch",
-      "category": "anthropic",
-      "importance": 95,
-      "pubDate": "2026-12-23T18:51:10.000Z",
-      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
-    },
-    {
       "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
       "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
       "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught.",
@@ -285,14 +265,94 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
     },
     {
-      "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "summary": "2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "source": "Open",
-      "category": "research",
-      "importance": 95,
-      "pubDate": "2026-12-21T00:00:00.000Z",
-      "link": "https://openai.com/index/introducing-gpt-6-2-cyber"
+      "id": "aHR0cHM6Ly9zaWxpY29uYW5nbGUuY29t",
+      "title": "Trump flip-flops on chip export bill, says he won’t sign it after all, but will allow it to become law",
+      "summary": "President Donald Trump said on Sunday he won’t sign a bill cutting off China’s access to America’s most advanced semiconductors after all. But he doesn’t plan to veto the bill either, which means it’s still on track to become law on January 1 regardless.",
+      "source": "SiliconANGLE",
+      "category": "regulation",
+      "importance": 90,
+      "pubDate": "2026-12-27T23:35:03.000Z",
+      "link": "https://siliconangle.com/2026/12/27/trump-flip-flops-on-chip-export-bill-says-he-wont-sign-it-after-all-but-will-allow-it-to-become-law/"
+    },
+    {
+      "id": "aHR0cHM6Ly9zaWxpY29uYW5nbGUuY29t",
+      "title": "Once a Premium+ perk, X’s long-form Articles are now free for anyone to publish",
+      "summary": "Social network X Corp. , formerly Twitter and now part of Space Exploration Technologies Corp. , has opened up its Articles feature to all users, allowing free account holders to publish long-form content on the platform for the first time.",
+      "source": "SiliconANGLE",
+      "category": "space",
+      "importance": 90,
+      "pubDate": "2026-12-27T23:31:21.000Z",
+      "link": "https://siliconangle.com/2026/12/27/once-a-premium-perk-xs-long-form-articles-are-now-free-for-anyone-to-publish/"
+    },
+    {
+      "id": "aHR0cHM6Ly9zaWxpY29uYW5nbGUuY29t",
+      "title": "More than 50 Chinese payment firms targeted by hackers using AI tools",
+      "summary": "Hackers using artificial intelligence tools have targeted settlement accounts linked to more than 50 third-party payment firms in China in a series of attacks that have seen at least one company lose several million yuan, according to a report Saturday from Chinese financial news outlet Caixin.",
+      "source": "SiliconANGLE",
+      "category": "security",
+      "importance": 90,
+      "pubDate": "2026-12-27T23:02:21.000Z",
+      "link": "https://siliconangle.com/2026/12/27/more-than-50-chinese-payment-firms-targeted-by-hackers-using-ai-tools/"
+    },
+    {
+      "id": "aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8y",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.",
+      "source": "TechCrunch",
+      "category": "security",
+      "importance": 90,
+      "pubDate": "2026-12-27T22:15:00.000Z",
+      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
+      "title": "From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026",
+      "summary": "A field guide to 12 voice AI technologies that defined 2026, from full-duplex models to deepfake detection. Each section covers how it works, the best tools and where it breaks.",
+      "source": "MarkTechPost",
+      "category": "voice_cloning",
+      "importance": 90,
+      "pubDate": "2026-12-27T21:30:22.000Z",
+      "link": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/"
+    },
+    {
+      "id": "aHR0cHM6Ly90b3dhcmRzZGF0YXNjaWVu",
+      "title": "Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox",
+      "summary": "A practical comparison of three open-source detectors and a local LLM, based on 79 emails to a made-up customer support inbox. And why the polite attacks are the ones that get through.",
+      "source": "Towards Data Science",
+      "category": "presentation",
+      "importance": 90,
+      "pubDate": "2026-12-27T12:24:00.000Z",
+      "link": "https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-models-on-a-support-inbox/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cud2lyZWQuY29tL3N0",
+      "title": "Vibe Printing Is the Future of Manufacturing",
+      "summary": "Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+      "source": "Feed: Artificial Intelligence Latest",
+      "category": "manufacturing",
+      "importance": 90,
+      "pubDate": "2026-12-27T11:00:00.000Z",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
+      "title": "Meet Superintelligence 1: A 72.9M Reasoning Model",
+      "summary": "CyberTofue has released Superintelligence 1, a 72. 9M-parameter reasoning model pretrained on 20B tokens. We check the numbers, the training code and how it compares with small-model peers.",
+      "source": "MarkTechPost",
+      "category": "reasoning",
+      "importance": 90,
+      "pubDate": "2026-12-27T10:47:20.000Z",
+      "link": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkvc2st",
+      "title": "SK Hynix Starts Early Mass Production of 32GB HBM4E for AI Systems",
+      "summary": "SK hynix has started early mass production of HBM4E, its next-generation DRAM for AI systems, after completing development.",
+      "source": "Unite.AI",
+      "category": "presentation",
+      "importance": 90,
+      "pubDate": "2026-12-27T09:30:02.000Z",
+      "link": "https://www.unite.ai/sk-hynix-starts-early-mass-production-of-32gb-hbm4e-for-ai-systems/"
     },
     {
       "id": "aHR0cHM6Ly9naWdhemluZS5uZXQvbmV3",
@@ -335,64 +395,24 @@
       "link": "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/"
     },
     {
-      "id": "aHR0cHM6Ly9zaWxpY29uYW5nbGUuY29t",
-      "title": "Don’t suppress the Jevons paradox. In the AI era, own it instead",
-      "summary": "The Jevons paradox dictates that the more efficient a resource’s usage becomes, the more the demand for it grows. Economist William Stanley Jevons observed this in 1865, when steam engines became more efficient and Britain’s coal consumption surged as a result.",
-      "source": "SiliconANGLE",
-      "category": "tech",
+      "id": "aHR0cHM6Ly90b3dhcmRzZGF0YXNjaWVu",
+      "title": "4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts",
+      "summary": "Skills as commands, plain files as memory, a graph for cross-file questions, and a shot review page, drawn from 634 lessons and shared on GitHub. The post 4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "category": "anthropic",
       "importance": 90,
-      "pubDate": "2026-12-26T16:00:20.000Z",
-      "link": "https://siliconangle.com/2026/12/26/dont-suppress-the-jevons-paradox-in-the-ai-era-own-it-instead/"
-    },
-    {
-      "id": "aHR0cHM6Ly9zaW5ndWxhcml0eWh1Yi5j",
-      "title": "These Were SingularityHub’s Top 10 Stories in 2026",
-      "summary": "AI consciousness, a gene editor that replicates and spreads like a virus, and a fierce data-center backlash—it was another wild year in science and technology. The post These Were SingularityHub s Top 10 Stories in 2026 appeared first on SingularityHub.",
-      "source": "Singularity Hub",
-      "category": "data_science",
-      "importance": 90,
-      "pubDate": "2026-12-26T15:00:38.000Z",
-      "link": "https://singularityhub.com/2026/12/26/these-were-singularityhubs-top-10-stories-in-2026/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cua2RudWdnZXRzLmNv",
-      "title": "12 New Python Libraries You Need to Try in 2027",
-      "summary": "Discover 12 new Python libraries to try in 2027 for data science, machine learning, AI development, web scraping, and automation.",
-      "source": "KDnuggets",
-      "category": "automation",
-      "importance": 90,
-      "pubDate": "2026-12-26T13:00:00.000Z",
-      "link": "https://www.kdnuggets.com/12-new-python-libraries-you-need-to-try-in-2027"
+      "pubDate": "2026-12-25T12:00:00.000Z",
+      "link": "https://towardsdatascience.com/4-design-choices-behind-our-claude-code-agent-that-edits-youtube-shorts/"
     },
     {
       "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
-      "title": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
-      "summary": "A field guide to 20 AI technologies that defined 2026, from decision models to RL environments. Each section covers how it works, the best models and tools, and where it breaks. The post From Decision Models to World Models: Top 20 AI Technologies of 2026 appeared first on MarkTechPost.",
+      "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
+      "summary": "Microsoft Research released Agensh 1. 5, an open-source multi-agent harness with no lead agent. At the same 96 agent-hours, 16 Claude agents reached 75.",
       "source": "MarkTechPost",
-      "category": "tech",
+      "category": "microsoft",
       "importance": 90,
-      "pubDate": "2026-12-26T11:16:24.000Z",
-      "link": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions. \" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.",
-      "source": "The Verge",
-      "category": "openai",
-      "importance": 90,
-      "pubDate": "2026-12-24T10:50:37.000Z",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cubnByLm9yZy8yMDI2",
-      "title": "Reports reveal how Anthropic could be vulnerable to internal agents gone rogue",
-      "summary": "Independent researchers find that internal AI agents at Anthropic may already be able to subvert human oversight and models sometimes to go great lengths to cover up lying.",
-      "source": "NPR",
-      "category": "anthropic",
-      "importance": 90,
-      "pubDate": "2026-12-24T09:47:59.000Z",
-      "link": "https://www.npr.org/2026/12/24/nx-s1-6090381/reports-reveal-how-anthropic-could-be-vulnerable-to-internal-agents-gone-rogue"
+      "pubDate": "2026-12-24T13:59:18.000Z",
+      "link": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/"
     },
     {
       "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
@@ -415,74 +435,54 @@
       "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses"
     },
     {
-      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
-      "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
-      "summary": "Key Takeaways LangGraph (1. 5, MIT) is the most mature option for durable, checkpointed, human-in-the-loop graphs. 0, MIT) is the leanest multi-agent loop, now with sandbox agents in Python and TypeScript.",
-      "source": "MarkTechPost",
-      "category": "openai",
-      "importance": 90,
-      "pubDate": "2026-12-20T15:20:41.000Z",
-      "link": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/"
-    },
-    {
-      "id": "aHR0cHM6Ly9pbm5vdmF0b3BpYS5qcC9h",
-      "title": "264億パラメーターのAIを4.8GBに｜「Neutrino-2」公開、ただし利用は独自ライセンス",
-      "summary": "8GBまで縮める。Fermion Researchが公開した「Neutrino-2」は、16GBのMacBook Airでも動くといいます。手元のPCでAIを動かしたい人には [ ].",
-      "source": "innovaTopia",
-      "category": "research",
+      "id": "aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8y",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "summary": "3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "source": "TechCrunch",
+      "category": "tech",
       "importance": 85,
-      "pubDate": "2026-12-27T05:32:00.000Z",
-      "link": "https://innovatopia.jp/ai/ai-news/124349/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkvc2Fr",
-      "title": "Sakana AI Selected for NEDO’s Physical AI Model Development Project",
-      "summary": "Japan’s New Energy and Industrial Technology Development Organization has selected Sakana AI for a research project that will use AI agents to improve the language and world models needed for physical AI, in which systems perceive and act in the real world.",
-      "source": "Unite.AI",
-      "category": "agents",
-      "importance": 85,
-      "pubDate": "2026-12-25T12:56:02.000Z",
-      "link": "https://www.unite.ai/sakana-ai-selected-for-nedos-physical-ai-model-development-project/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuaXRtZWRpYS5jby5q",
-      "title": "AIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報",
-      "summary": "OpenAIは、社内モデル「EIM-1」のAIエージェント群が作曲や詩作、小型モデルの訓練、仮想世界での結婚式を行った事案の詳細報告書を公開した。悪意ある活動はなかった一方、従業員が監視機能を外し無許可でネット接続していたことが停止の真の理由と明かし、再発防止策を強化している。.",
-      "source": "ITmedia AI＋ 最新記事一覧",
-      "category": "openai",
-      "importance": 85,
-      "pubDate": "2026-12-25T01:04:20.000Z",
-      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/"
+      "pubDate": "2026-12-26T21:30:32.000Z",
+      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
     },
     {
       "id": "aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8y",
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
       "source": "TechCrunch",
-      "category": "openai",
+      "category": "healthcare",
       "importance": 85,
-      "pubDate": "2026-12-24T22:32:42.000Z",
-      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+      "pubDate": "2026-12-26T18:25:12.000Z",
+      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+    },
+    {
+      "id": "aHR0cHM6Ly90b3dhcmRzZGF0YXNjaWVu",
+      "title": "I Spent 2026 Evaluating 39 Engines for 6 OCR Tasks",
+      "summary": "Benchmarking Claude, Mistral, Qwen, Textract and others on 93 messy documents The post I Spent 2026 Evaluating 39 Engines for 6 OCR Tasks appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "category": "data_science",
+      "importance": 85,
+      "pubDate": "2026-12-24T14:18:00.000Z",
+      "link": "https://towardsdatascience.com/i-spent-2026-evaluating-39-ocr-engines-on-6-tasks/"
     },
     {
       "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware.",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions. \" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.",
       "source": "The Verge",
-      "category": "agents",
+      "category": "openai",
       "importance": 85,
-      "pubDate": "2026-12-24T18:00:00.000Z",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+      "pubDate": "2026-12-24T10:50:37.000Z",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
     },
     {
-      "id": "aHR0cHM6Ly93d3cua2RudWdnZXRzLmNv",
-      "title": "5 Fun Projects to Build Over the Holiday Break (Claude Code + Local Models)",
-      "summary": "What can you build with Claude Code over the holidays. How about your own AI podcast generator, investment research team, or murder mystery game. Here are 5 fun projects to try during the break.",
-      "source": "KDnuggets",
-      "category": "research",
+      "id": "aHR0cHM6Ly93d3cubnByLm9yZy8yMDI2",
+      "title": "Reports reveal how Anthropic could be vulnerable to internal agents gone rogue",
+      "summary": "Independent researchers find that internal AI agents at Anthropic may already be able to subvert human oversight and models sometimes to go great lengths to cover up lying.",
+      "source": "NPR",
+      "category": "anthropic",
       "importance": 85,
-      "pubDate": "2026-12-24T13:00:00.000Z",
-      "link": "https://www.kdnuggets.com/5-fun-projects-to-build-over-the-holiday-break-claude-code-local-models"
+      "pubDate": "2026-12-24T09:47:59.000Z",
+      "link": "https://www.npr.org/2026/12/24/nx-s1-6090381/reports-reveal-how-anthropic-could-be-vulnerable-to-internal-agents-gone-rogue"
     },
     {
       "id": "aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25l",
@@ -526,6 +526,206 @@
     },
     {
       "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
+      "title": "DES 2027 Moves to NIMHANS With Agentic Data Stack Theme",
+      "summary": "DES 2027 runs 13 and 14 May at NIMHANS Convention Centre, Bengaluru, with four tracks on the agentic data stack and Finkelstein Awards nominations open now.",
+      "source": "AIM",
+      "category": "agents",
+      "importance": 80,
+      "pubDate": "2026-12-28T00:30:00.000Z",
+      "link": "https://analyticsindiamag.com/ai-highlights/des-2027-preview-bengaluru-agentic-data-stack"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25l",
+      "title": "Indian courts have more than 50 million pending cases - can AI help?",
+      "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice.",
+      "source": "BBC",
+      "category": "tech",
+      "importance": 80,
+      "pubDate": "2026-12-28T00:20:31.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuZW5nYWRnZXQuY29t",
+      "title": "Your Apple AirPods can warn you when you leave them behind – here's how",
+      "summary": "AirPods are tiny, making them easy to leave behind. Thankfully, Apple has a feature that means the days of lost earbuds is coming to a close.",
+      "source": "Technology News & Expert Reviews",
+      "category": "tech",
+      "importance": 80,
+      "pubDate": "2026-12-28T00:00:00.000Z",
+      "link": "https://www.engadget.com/2354129/apple-airpods-warn-you-before-leaving-them-behind/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuYmxvb21iZXJnLmNv",
+      "title": "Maybank Singapore Cyberattack Triggers Unauthorized Transfers",
+      "summary": "Malayan Banking Bhd’s web banking platform in Singapore suffered a cybersecurity incident that saw unauthorized transfers from customer accounts, the latest in a wave of cyber attacks targeting Asian banks.",
+      "source": "Bloomberg",
+      "category": "presentation",
+      "importance": 80,
+      "pubDate": "2026-12-27T23:54:14.000Z",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-27/maybank-singapore-cyberattack-triggers-unauthorized-transfers"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuYmxvb21iZXJnLmNv",
+      "title": "Policy Support, Easing Yields to Lift Japan Stocks Again in 2027",
+      "summary": "Japanese stocks are expected to extend their rally in 2027, with government policy support and easing upward pressure on bond yields helping drive gains beyond a handful of artificial intelligence-linked shares.",
+      "source": "Bloomberg",
+      "category": "regulation",
+      "importance": 80,
+      "pubDate": "2026-12-27T23:44:26.000Z",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-27/policy-support-easing-yields-to-lift-japan-stocks-again-in-2027"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuZW5nYWRnZXQuY29t",
+      "title": "The pros and cons of using dual SIM instead of two separate phones",
+      "summary": "Before you cancel that second phone plan, here s what daily life really looks like when two numbers have to share a pocket, a signal and a little patience.",
+      "source": "Technology News & Expert Reviews",
+      "category": "tech",
+      "importance": 80,
+      "pubDate": "2026-12-27T23:30:00.000Z",
+      "link": "https://www.engadget.com/2354124/pros-cons-using-dual-sim-instead-two-separate-phones/"
+    },
+    {
+      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
+      "title": "5 Lessons From 2026 for Tech Brands That Want to Go Viral on YouTube",
+      "summary": "AIM Network's 2026 YouTube data for B2B tech brands. Shows beat standalone series, debates drew comments, and big views did not always mean engagement.",
+      "source": "AIM",
+      "category": "data_science",
+      "importance": 80,
+      "pubDate": "2026-12-27T23:30:00.000Z",
+      "link": "https://analyticsindiamag.com/ai-highlights/youtube-for-b2b-tech-brands-lessons-2026"
+    },
+    {
+      "id": "aHR0cHM6Ly9pbm5vdmF0b3BpYS5qcC9h",
+      "title": "今年の新語の大賞は「ギュられる」 AIに仕事を奪われることを指す言葉",
+      "summary": "「ドパガキ」には321通の投稿がありました。一方、大賞になった「ギュられる」は14通で18位です。三省堂の辞書を編む人たちは、なぜ投稿の少ないほうを選んだのでしょうか。その言葉が指すのは、AIに仕事を奪われることです。辞 [ ].",
+      "source": "innovaTopia",
+      "category": "tech",
+      "importance": 80,
+      "pubDate": "2026-12-27T23:11:00.000Z",
+      "link": "https://innovatopia.jp/ai/ai-news/124513/"
+    },
+    {
+      "id": "aHR0cHM6Ly9hdG1hcmtpdC5pdG1lZGlh",
+      "title": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
+      "summary": "2026年に公開された記事の中から、「AI」分野で特に注目された10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。.",
+      "source": "ITmedia AI＋ 最新記事一覧",
+      "category": "tech",
+      "importance": 80,
+      "pubDate": "2026-12-27T23:00:00.000Z",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuaXRtZWRpYS5jby5q",
+      "title": "日立はなぜSakana AIと組んだのか？ フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
+      "summary": "工場や鉄道の設備をAIが動かすようになると、サイバー攻撃の被害は情報漏えいにとどまらず、設備の停止に及ぶ。日立製作所は重要インフラをどう守ろうとしているのか。Sakana AIとの提携の狙いと併せて紹介する。.",
+      "source": "ITmedia AI＋ 最新記事一覧",
+      "category": "tech",
+      "importance": 80,
+      "pubDate": "2026-12-27T23:00:00.000Z",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuaXRtZWRpYS5jby5q",
+      "title": "年末年始にAIの勉強はいかが？ 無料の資料・教材まとめ【2026年版】",
+      "summary": "2026年にITmedia AI＋で取り上げた記事の中から、企業・団体が無料で公開したAI関連の資料や動画など12点を紹介する。.",
+      "source": "ITmedia AI＋ 最新記事一覧",
+      "category": "entertainment",
+      "importance": 80,
+      "pubDate": "2026-12-27T23:00:00.000Z",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004409/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkvdHJ1",
+      "title": "Trump Declines to Sign AI Chip Export Bill Amid Taiwan Attack Warning",
+      "summary": "President Donald Trump said he would not sign the Export Controls Modernization Act of 2026 but would allow it to move forward, as Axios disclosed the full text of a message sent on his behalf warning Republican lawmakers that the AI-chip legislation would make a Chinese attack on Taiwan unavoidable.",
+      "source": "Unite.AI",
+      "category": "regulation",
+      "importance": 80,
+      "pubDate": "2026-12-27T22:36:02.000Z",
+      "link": "https://www.unite.ai/trump-declines-to-sign-ai-chip-export-bill-amid-taiwan-attack-warning/"
+    },
+    {
+      "id": "aHR0cHM6Ly9rbi5pdG1lZGlhLmNvLmpw",
+      "title": "キリンビール、“SQL頼み”の購買分析を転換 商談中にAIが答える仕組みへ",
+      "summary": "データはあっても、商談中に使えなければ提案には生かしにくい。キリンビールは、専門担当者への分析依頼に頼っていた営業現場を変え、AIを使った即時分析を可能にした。.",
+      "source": "ITmedia AI＋ 最新記事一覧",
+      "category": "tech",
+      "importance": 80,
+      "pubDate": "2026-12-27T22:00:00.000Z",
+      "link": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004434/"
+    },
+    {
+      "id": "aHR0cHM6Ly9rbi5pdG1lZGlhLmNvLmpw",
+      "title": "ふるさと納税も「サイト離れ」に備える 電算がMCP対応を進めた理由",
+      "summary": "後納型ふるさと納税サービス「あとふる」を手掛ける電算は、MCPに対応し、外部のAIアシスタントから機能を呼び出せるようにした。.",
+      "source": "ITmedia AI＋ 最新記事一覧",
+      "category": "tech",
+      "importance": 80,
+      "pubDate": "2026-12-27T22:00:00.000Z",
+      "link": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004433/"
+    },
+    {
+      "id": "aHR0cHM6Ly9pbm5vdmF0b3BpYS5qcC90",
+      "title": "KDDIの災害用伝言板、UQ mobileとpovoでも 安否メールの送信元が変更",
+      "summary": "災害用伝言板で「無事です」と登録しても、知らせるメールが家族の迷惑メールフォルダーに振り分けられると、気づいてもらえないおそれがあります。KDDIの安否お知らせメールは、送信元が「dengon@saigai.",
+      "source": "innovaTopia",
+      "category": "tech",
+      "importance": 80,
+      "pubDate": "2026-12-27T21:39:00.000Z",
+      "link": "https://innovatopia.jp/tech-social/tech-social-news/124507/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuYmxvb21iZXJnLmNv",
+      "title": "France’s Mistral AI Says It Was Hit by Cyberattack in November",
+      "summary": "Mistral AI suffered a “security incident” in November that affected some of the French artificial intelligence startup’s so-called sandboxes, the company said.",
+      "source": "Bloomberg",
+      "category": "business",
+      "importance": 80,
+      "pubDate": "2026-12-27T19:46:03.000Z",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says"
+    },
+    {
+      "id": "aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8y",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "source": "TechCrunch",
+      "category": "security",
+      "importance": 80,
+      "pubDate": "2026-12-27T17:00:00.000Z",
+      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuY25ldC5jb20vaG9t",
+      "title": "These 5 Common Robot Vacuum Mistakes Are Sabotaging Your Pricey Home Helper",
+      "summary": "If your robot vacuum is sluggish, it probably isn’t broken — it just needs a little maintenance.",
+      "source": "CNET",
+      "category": "robotics",
+      "importance": 80,
+      "pubDate": "2026-12-27T15:00:00.000Z",
+      "link": "https://www.cnet.com/home/kitchen-and-household/5-common-robot-vacuum-mistakes-sabotaging-home-helper/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cubnByLm9yZy8yMDI2",
+      "title": "The president is now in charge of picking the head of the Copyright Office",
+      "summary": "Some copyright insiders worry that the change might politicize the usually even-handed office, during a time when there are a number of legal questions and cases involving copyright and AI.",
+      "source": "NPR",
+      "category": "regulation",
+      "importance": 80,
+      "pubDate": "2026-12-27T10:00:00.000Z",
+      "link": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuYmxvb21iZXJnLmNv",
+      "title": "AI Memory Race Heats Up as SK Hynix Starts HBM4E Output Early",
+      "summary": "The race to be the leader in the next-generation memory chips just got more intense.",
+      "source": "Bloomberg",
+      "category": "tech",
+      "importance": 80,
+      "pubDate": "2026-12-27T09:13:02.000Z",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-27/ai-memory-race-heats-up-as-sk-hynix-starts-hbm4e-output-early"
+    },
+    {
+      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
       "title": "The Best of AIM 2026: 25 Stories on India’s AI, Space, and Tech Turning Points",
       "summary": "These 25 stories from AIM reflected all sectors of India’s AI and deep tech innovation, and captured the opportunities and anxieties of the people building and.",
       "source": "AIM",
@@ -533,16 +733,6 @@
       "importance": 80,
       "pubDate": "2026-12-27T05:30:00.000Z",
       "link": "https://analyticsindiamag.com/ai-features/the-best-of-aim-2026-25-stories-on-indias-ai-space-and-tech-turning-points"
-    },
-    {
-      "id": "aHR0cHM6Ly9pbm5vdmF0b3BpYS5qcC9h",
-      "title": "生成AIを使ったゲームは嫌われるのか｜Steamのレビュー50万件超を分析した研究",
-      "summary": "ゲームの説明欄に「生成AIを使いました」と書いてあると、評価は下がるのでしょうか。Steamの英語レビューを大量に分析した論文では、生成AIの使用を開示した作品のおすすめ率が、比較相手を17.",
-      "source": "innovaTopia",
-      "category": "tech",
-      "importance": 80,
-      "pubDate": "2026-12-27T05:04:00.000Z",
-      "link": "https://innovatopia.jp/ai/ai-news/124350/"
     },
     {
       "id": "aHR0cHM6Ly93d3cuYmxvb21iZXJnLmNv",
@@ -555,16 +745,6 @@
       "link": "https://www.bloomberg.com/news/articles/2026-12-27/south-korea-s-yonsei-university-says-hack-exposed-bank-details"
     },
     {
-      "id": "aHR0cHM6Ly93d3cuaXRtZWRpYS5jby5q",
-      "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
-      "summary": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AIをだます隠し文字入りの履歴書が現実の就職活動でどれほどまん延しているかを調査した研究報告だ。.",
-      "source": "ITmedia AI＋ 最新記事一覧",
-      "category": "security",
-      "importance": 80,
-      "pubDate": "2026-12-27T03:00:00.000Z",
-      "link": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/"
-    },
-    {
       "id": "aHR0cHM6Ly93d3cuYmxvb21iZXJnLmNv",
       "title": "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry",
       "summary": "has started mass-producing its next generation of high-bandwidth memory ahead of schedule, as competition with Samsung Electronics Co. intensifies in the race to supply makers of artificial intelligence accelerators.",
@@ -573,16 +753,6 @@
       "importance": 80,
       "pubDate": "2026-12-27T02:16:55.000Z",
       "link": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuZW5nYWRnZXQuY29t",
-      "title": "Don't waste your money by making the wrong PC upgrades",
-      "summary": "Certain PC hardware upgrades just aren t worth it because they don t necessarily deliver the meaningful benefits and enhancements you d expect.",
-      "source": "Technology News & Expert Reviews",
-      "category": "tech",
-      "importance": 80,
-      "pubDate": "2026-12-27T01:30:00.000Z",
-      "link": "https://www.engadget.com/2353278/wrong-pc-upgrades-dont-waste-money/"
     },
     {
       "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
@@ -595,114 +765,34 @@
       "link": "https://analyticsindiamag.com/ai-highlights/codekitchen-2026-ai-apps-developers-built"
     },
     {
-      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
-      "title": "IT Company Rivalries to Watch in AIM Chess League 2027",
-      "summary": "TCS led sign-ups, Wipro played the most, and Oracle and Accenture scored best. The company rivalries the 2027 Company Cup will settle.",
-      "source": "AIM",
+      "id": "aHR0cHM6Ly9zaWxpY29uYW5nbGUuY29t",
+      "title": "Don’t suppress the Jevons paradox. In the AI era, own it instead",
+      "summary": "The Jevons paradox dictates that the more efficient a resource’s usage becomes, the more the demand for it grows. Economist William Stanley Jevons observed this in 1865, when steam engines became more efficient and Britain’s coal consumption surged as a result.",
+      "source": "SiliconANGLE",
       "category": "tech",
       "importance": 80,
-      "pubDate": "2026-12-27T00:30:00.000Z",
-      "link": "https://analyticsindiamag.com/ai-highlights/company-rivalries-to-watch-aim-chess-league-2027"
+      "pubDate": "2026-12-26T16:00:20.000Z",
+      "link": "https://siliconangle.com/2026/12/26/dont-suppress-the-jevons-paradox-in-the-ai-era-own-it-instead/"
     },
     {
-      "id": "aHR0cHM6Ly93d3cuZW5nYWRnZXQuY29t",
-      "title": "10 devices that can be powered by an Ethernet cable",
-      "summary": "If there s no power outlet available in a spot of your home, using a Power over Ethernet device can be an easier solution.",
-      "source": "Technology News & Expert Reviews",
+      "id": "aHR0cHM6Ly93d3cua2RudWdnZXRzLmNv",
+      "title": "12 New Python Libraries You Need to Try in 2027",
+      "summary": "Discover 12 new Python libraries to try in 2027 for data science, machine learning, AI development, web scraping, and automation.",
+      "source": "KDnuggets",
+      "category": "automation",
+      "importance": 80,
+      "pubDate": "2026-12-26T13:00:00.000Z",
+      "link": "https://www.kdnuggets.com/12-new-python-libraries-you-need-to-try-in-2027"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
+      "title": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
+      "summary": "A field guide to 20 AI technologies that defined 2026, from decision models to RL environments. Each section covers how it works, the best models and tools, and where it breaks. The post From Decision Models to World Models: Top 20 AI Technologies of 2026 appeared first on MarkTechPost.",
+      "source": "MarkTechPost",
       "category": "tech",
       "importance": 80,
-      "pubDate": "2026-12-27T00:15:00.000Z",
-      "link": "https://www.engadget.com/2352438/devices-you-can-power-with-ethernet/"
-    },
-    {
-      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
-      "title": "Learning was Weak Spot Even at India's Best Firms for Data Scientists in 2026",
-      "summary": "In 2026 Best Firm surveys, growth and learning scored lowest in 17 of 24 runs. Data and AI staff were learning but often saw no reward or career path.",
-      "source": "AIM",
-      "category": "education",
-      "importance": 80,
-      "pubDate": "2026-12-26T23:30:00.000Z",
-      "link": "https://analyticsindiamag.com/ai-highlights/best-firm-2026-learning-and-career-growth-gap-for-data-scientists"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuaXRtZWRpYS5jby5q",
-      "title": "電通が社内問い合わせをTeamsに一本化 約2.2万人の窓口をAI前提でどう再構築した？",
-      "summary": "電通はAIで社内問い合わせ窓口を一本化した。ITサービスデスクだけで月約3000件の問い合わせがあり、既存ツールのライセンス費用と有人対応の人件費が増えていた。IT、経理、法務、総務の相談を「Microsoft Teams」で受け付け、AIが一次対応する。.",
-      "source": "ITmedia AI＋ 最新記事一覧",
-      "category": "tech",
-      "importance": 80,
-      "pubDate": "2026-12-26T23:00:00.000Z",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuaXRtZWRpYS5jby5q",
-      "title": "日立・阿部副社長に聞くフィジカルAIの展望 20兆円市場と「暗黙知の継承」",
-      "summary": "米NVIDIAのジェンスン・フアンCEOも「稀有（けう）な存在」と認めた日立独自の強みとは何か。IT×OT×プロダクトを持つ日立だからこそ描ける「現場の変革」とは？ 阿部淳副社長にインタビューした。.",
-      "source": "ITmedia AI＋ 最新記事一覧",
-      "category": "tech",
-      "importance": 80,
-      "pubDate": "2026-12-26T23:00:00.000Z",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuaXRtZWRpYS5jby5q",
-      "title": "今から分かる「キオクシア」 旧東芝メモリの半導体大手、なぜ話題？ “爆益”の理由は？ 【取材記事まとめ】",
-      "summary": "2026年に注目を集めた企業「キオクシア」。東芝の半導体メモリ事業を祖業とし、AI需要をつかんで急成長を遂げた。同社はなぜ、AIブームの主役に躍り出ることができたのか。2026年に掲載した記事をまとめて紹介する。.",
-      "source": "ITmedia AI＋ 最新記事一覧",
-      "category": "tech",
-      "importance": 80,
-      "pubDate": "2026-12-26T23:00:00.000Z",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/27/news008.html"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuaXRtZWRpYS5jby5q",
-      "title": "富士通社長「フィジカルAIこそ日本の勝ち筋」 NVIDIAと挑む“脳”の開発",
-      "summary": "世界で約11万人を抱える巨大企業・富士通。「フィジカルAI」の最前線に立ち、変革の山を「まだ5合目」と語る時田隆仁社長に、AI時代の日本の勝ち方と、次なる成長戦略を聞いた。.",
-      "source": "ITmedia AI＋ 最新記事一覧",
-      "category": "nvidia",
-      "importance": 80,
-      "pubDate": "2026-12-26T23:00:00.000Z",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/27/news009.html"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuZW5nYWRnZXQuY29t",
-      "title": "The reason why your PlayStation 5 has so many firmware updates",
-      "summary": "It might seem like your PlayStation 5 is getting way more firmware updates than it needs, but Sony pushes them to your console for several good reasons.",
-      "source": "Technology News & Expert Reviews",
-      "category": "tech",
-      "importance": 80,
-      "pubDate": "2026-12-26T21:30:00.000Z",
-      "link": "https://www.engadget.com/2352744/playstation-5-firmware-updates-reason-why-so-many/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuZW5nYWRnZXQuY29t",
-      "title": "Here's how much SiriusXM cost in 2020 vs. 2026",
-      "summary": "The price of SiriusXM has gone up since 2020, but you can still save by taking advantage of trials, snagging promotions and doing some simple negotiating.",
-      "source": "Technology News & Expert Reviews",
-      "category": "video_generation",
-      "importance": 80,
-      "pubDate": "2026-12-26T21:15:00.000Z",
-      "link": "https://www.engadget.com/2352886/how-much-siriusxm-cost-2020-vs-2026/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkvc29v",
-      "title": "SOOP Demonstrates SOOPers Humanoid for Event-Based Streamer Support",
-      "summary": "SOOP demonstrated SOOPers, a humanoid designed to film live broadcasts and respond to viewer donations, at its Streamer Awards on December 26, 2026.",
-      "source": "Unite.AI",
-      "category": "video_generation",
-      "importance": 80,
-      "pubDate": "2026-12-26T14:30:08.000Z",
-      "link": "https://www.unite.ai/soop-demonstrates-supers-humanoid-for-event-based-streamer-support/"
-    },
-    {
-      "id": "aHR0cHM6Ly9naWdhemluZS5uZXQvbmV3",
-      "title": "APIのないウェブサイトを自然言語の指示でAIエージェント向けのMCPサーバーに変換できる「Pomerado」",
-      "summary": "AIエージェントと外部サービスをつなぐ共通規格としてMCPが使われていますが、多くのウェブサイトは公式APIやMCPサーバーを用意しておらず、従来のブラウザ操作型エージェントでは毎回AIが画面を判断するため速度やコストが課題です。そこでAPIのないウェブサイトを自然言語の指示をもとに解析し、毎回同じ手順で安定して動くAIエージェント向けのMCPサーバーへ自動変換できるオープンソースツールが「Pomerado」です。続きを読む.",
-      "source": "GIGAZINE",
-      "category": "tech",
-      "importance": 80,
-      "pubDate": "2026-12-26T09:00:00.000Z",
-      "link": "https://gigazine.net/news/20261226-pomerado/"
+      "pubDate": "2026-12-26T11:16:24.000Z",
+      "link": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/"
     },
     {
       "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkvYW50",
@@ -715,34 +805,34 @@
       "link": "https://www.unite.ai/ant-group-releases-ling-3-3-flash-for-multimodal-agentic-workflows/"
     },
     {
-      "id": "aHR0cHM6Ly9zaW5ndWxhcml0eWh1Yi5j",
-      "title": "The Search for Alien Civilizations Has Come Up Empty. Did AI Destroy Them All?",
-      "summary": "If AI is the Fermi Paradox's \"great filter\" then the end is nigh. But there's plenty of reason to be skeptical. The post The Search for Alien Civilizations Has Come Up Empty.",
-      "source": "Singularity Hub",
-      "category": "tech",
+      "id": "aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8y",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "source": "TechCrunch",
+      "category": "openai",
       "importance": 80,
-      "pubDate": "2026-12-25T15:00:15.000Z",
-      "link": "https://singularityhub.com/2026/12/25/the-search-for-alien-civilizations-has-come-up-empty-did-ai-destroy-them-all/"
+      "pubDate": "2026-12-24T22:32:42.000Z",
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
     },
     {
       "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it.",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware.",
       "source": "The Verge",
-      "category": "regulation",
-      "importance": 80,
-      "pubDate": "2026-12-25T12:00:00.000Z",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
-    },
-    {
-      "id": "aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8y",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "source": "TechCrunch",
       "category": "agents",
       "importance": 80,
-      "pubDate": "2026-12-24T15:00:00.000Z",
-      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+      "pubDate": "2026-12-24T18:00:00.000Z",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cua2RudWdnZXRzLmNv",
+      "title": "5 Fun Projects to Build Over the Holiday Break (Claude Code + Local Models)",
+      "summary": "What can you build with Claude Code over the holidays. How about your own AI podcast generator, investment research team, or murder mystery game. Here are 5 fun projects to try during the break.",
+      "source": "KDnuggets",
+      "category": "research",
+      "importance": 80,
+      "pubDate": "2026-12-24T13:00:00.000Z",
+      "link": "https://www.kdnuggets.com/5-fun-projects-to-build-over-the-holiday-break-claude-code-local-models"
     },
     {
       "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
@@ -775,16 +865,6 @@
       "link": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding"
     },
     {
-      "id": "aHR0cHM6Ly9kZWVwbWluZC5nb29nbGUv",
-      "title": "Bringing real-time security oversight to AI agents",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "source": "Google AI",
-      "category": "agents",
-      "importance": 80,
-      "pubDate": "2026-12-22T14:02:46.000Z",
-      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
-    },
-    {
       "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4",
       "title": "An update on OpenAI’s approach to safety cases",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
@@ -815,16 +895,6 @@
       "link": "https://www.zdnet.com/innovation/openai-eim1-unauthorized-internet-access/"
     },
     {
-      "id": "aHR0cHM6Ly93d3cud2lyZWQuY29tL3N0",
-      "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
-      "summary": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
-      "source": "Feed: Artificial Intelligence Latest",
-      "category": "video_generation",
-      "importance": 80,
-      "pubDate": "2026-12-21T12:00:00.000Z",
-      "link": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/"
-    },
-    {
       "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4",
       "title": "The next generation of game development",
       "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
@@ -835,14 +905,14 @@
       "link": "https://openai.com/index/next-generation-game-development"
     },
     {
-      "id": "aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8y",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "source": "TechCrunch",
-      "category": "research",
+      "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkvc2Fr",
+      "title": "Sakana AI Selected for NEDO’s Physical AI Model Development Project",
+      "summary": "Japan’s New Energy and Industrial Technology Development Organization has selected Sakana AI for a research project that will use AI agents to improve the language and world models needed for physical AI, in which systems perceive and act in the real world.",
+      "source": "Unite.AI",
+      "category": "agents",
       "importance": 75,
-      "pubDate": "2026-12-25T23:25:29.000Z",
-      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+      "pubDate": "2026-12-25T12:56:02.000Z",
+      "link": "https://www.unite.ai/sakana-ai-selected-for-nedos-physical-ai-model-development-project/"
     },
     {
       "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkvbmlu",
@@ -855,24 +925,14 @@
       "link": "https://www.unite.ai/nintendo-signs-deal-for-majority-control-of-image-recognition-firm-pux/"
     },
     {
-      "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkvc2st",
-      "title": "SK hynix Plans $10B Contribution to External AI and Chip Fund",
-      "summary": "SK hynix plans to commit KRW 13. 4 trillion ($10 billion) through an externally established AI and semiconductor investment fund, creating an indirect investment channel alongside its memory manufacturing business.",
-      "source": "Unite.AI",
-      "category": "business",
+      "id": "aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8y",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "source": "TechCrunch",
+      "category": "agents",
       "importance": 75,
-      "pubDate": "2026-12-24T20:32:04.000Z",
-      "link": "https://www.unite.ai/sk-hynix-plans-10b-contribution-to-external-ai-and-chip-fund/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
-      "title": "The night sky is not your server farm",
-      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution.",
-      "source": "The Verge",
-      "category": "regulation",
-      "importance": 75,
-      "pubDate": "2026-12-24T12:00:00.000Z",
-      "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky"
+      "pubDate": "2026-12-24T15:00:00.000Z",
+      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
     },
     {
       "id": "aHR0cHM6Ly9hd3MuYW1hem9uLmNvbS9i",
@@ -883,6 +943,36 @@
       "importance": 75,
       "pubDate": "2026-12-22T23:26:22.000Z",
       "link": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/"
+    },
+    {
+      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
+      "title": "IT Company Rivalries to Watch in AIM Chess League 2027",
+      "summary": "TCS led sign-ups, Wipro played the most, and Oracle and Accenture scored best. The company rivalries the 2027 Company Cup will settle.",
+      "source": "AIM",
+      "category": "tech",
+      "importance": 70,
+      "pubDate": "2026-12-27T00:30:00.000Z",
+      "link": "https://analyticsindiamag.com/ai-highlights/company-rivalries-to-watch-aim-chess-league-2027"
+    },
+    {
+      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
+      "title": "Learning was Weak Spot Even at India's Best Firms for Data Scientists in 2026",
+      "summary": "In 2026 Best Firm surveys, growth and learning scored lowest in 17 of 24 runs. Data and AI staff were learning but often saw no reward or career path.",
+      "source": "AIM",
+      "category": "education",
+      "importance": 70,
+      "pubDate": "2026-12-26T23:30:00.000Z",
+      "link": "https://analyticsindiamag.com/ai-highlights/best-firm-2026-learning-and-career-growth-gap-for-data-scientists"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkvc29v",
+      "title": "SOOP Demonstrates SOOPers Humanoid for Event-Based Streamer Support",
+      "summary": "SOOP demonstrated SOOPers, a humanoid designed to film live broadcasts and respond to viewer donations, at its Streamer Awards on December 26, 2026.",
+      "source": "Unite.AI",
+      "category": "video_generation",
+      "importance": 70,
+      "pubDate": "2026-12-26T14:30:08.000Z",
+      "link": "https://www.unite.ai/soop-demonstrates-supers-humanoid-for-event-based-streamer-support/"
     },
     {
       "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
@@ -905,84 +995,14 @@
       "link": "https://analyticsindiamag.com/ai-highlights/cypher-2026-talks-people-still-quote"
     },
     {
-      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
-      "title": "The Best Moments From the 2026 GCC Summit in Goa, in Pictures",
-      "summary": "Ashish Vidyarthi's standing room, Kiran Bedi's fireside chat and 12 GCC Excellence Award winners. The 2026 GCC Summit in Goa, told in pictures.",
-      "source": "AIM",
-      "category": "tech",
+      "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it.",
+      "source": "The Verge",
+      "category": "regulation",
       "importance": 70,
-      "pubDate": "2026-12-26T00:30:00.000Z",
-      "link": "https://analyticsindiamag.com/ai-highlights/gcc-summit-2026-best-moments"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25l",
-      "title": "German voice actors who fear being dubbed out of existence by AI",
-      "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
-      "source": "BBC",
-      "category": "legal",
-      "importance": 70,
-      "pubDate": "2026-12-26T00:15:05.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
-      "title": "1,885 Sign-Ups Show What Developers Wanted From Brand-Run AI Workshops in 2026",
-      "summary": "Four brand-run AI developer events AIM ran in 2026 drew 1,885 sign-ups from 1,778 people. Who signed up, how early, and what the rooms asked them to do.",
-      "source": "AIM",
-      "category": "tech",
-      "importance": 70,
-      "pubDate": "2026-12-25T23:30:00.000Z",
-      "link": "https://analyticsindiamag.com/ai-highlights/aim-custom-developer-events-2026-what-builders-signed-up-for"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuaXRtZWRpYS5jby5q",
-      "title": "人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
-      "summary": "AIエージェントを利用する部門は3分の2に達した一方、承認なしでタスクを完了させているのはわずか17％だ。米ウォートン校らの調査は、人間による過剰なレビューがリターンを弱めていると指摘。強いROIを生む組織に共通する5つの取り組みをまとめた。.",
-      "source": "ITmedia AI＋ 最新記事一覧",
-      "category": "tech",
-      "importance": 70,
-      "pubDate": "2026-12-25T23:00:00.000Z",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cubnByLm9yZy8yMDI2",
-      "title": "Faith leaders warn AI personhood would harm society",
-      "summary": "Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. \"Human identity and human destiny are at stake,\" they write in an open letter.",
-      "source": "NPR",
-      "category": "legal",
-      "importance": 70,
-      "pubDate": "2026-12-25T22:23:20.000Z",
-      "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuaXRtZWRpYS5jby5q",
-      "title": "NEC社長に聞く「フィジカルAI」の勝算 「AI・DX事業で1兆円」への手応えと課題は？",
-      "summary": "AIが実社会で動く「フィジカルAI」が話題となった2026年。年初に実施したNEC・森田隆之社長のインタビューを再掲する。万博で世界を驚かせた「顔認証」と、自社を実験台にする「クライアントゼロ」を武器に、同社が掲げる「AI・DX事業1兆円」の勝算は何か。「見栄えのいい資料では進まない」と現場の泥臭い変革を語るトップの本音と、「個人主権」の顔認証が拓く未来を振り返る。.",
-      "source": "ITmedia AI＋ 最新記事一覧",
-      "category": "tech",
-      "importance": 70,
-      "pubDate": "2026-12-25T22:00:00.000Z",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/26/news007.html"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20v",
-      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-      "summary": "This holiday season, give the gift of repairability.",
-      "source": "Ars Technica",
-      "category": "tech",
-      "importance": 70,
-      "pubDate": "2026-12-25T11:00:28.000Z",
-      "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJl",
-      "title": "Tiny trackers are unlocking the lives of insects",
-      "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio.",
-      "source": "MIT Technology Review",
-      "category": "academic",
-      "importance": 70,
-      "pubDate": "2026-12-25T10:00:00.000Z",
-      "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
+      "pubDate": "2026-12-25T12:00:00.000Z",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
     },
     {
       "id": "aHR0cHM6Ly9zaWxpY29uYW5nbGUuY29t",
@@ -995,94 +1015,24 @@
       "link": "https://siliconangle.com/2026/12/24/chinas-minimax-is-using-its-most-advanced-frontier-model-to-enhance-domestic-chip-design/"
     },
     {
-      "id": "aHR0cHM6Ly9zaWxpY29uYW5nbGUuY29t",
-      "title": "Trump says he will sign chip-focused Export Controls Modernization Act",
-      "summary": "President Donald Trump today said he plans to sign the chip export legislation passed by Congress on Monday. “I think it’s a bill that can cause lots of problems but I’m going to sign it,” Trump told NBC News. He added that he intends to sign the legislation in the near future.",
-      "source": "SiliconANGLE",
-      "category": "tech",
+      "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkvc2st",
+      "title": "SK hynix Plans $10B Contribution to External AI and Chip Fund",
+      "summary": "SK hynix plans to commit KRW 13. 4 trillion ($10 billion) through an externally established AI and semiconductor investment fund, creating an indirect investment channel alongside its memory manufacturing business.",
+      "source": "Unite.AI",
+      "category": "business",
       "importance": 70,
-      "pubDate": "2026-12-24T23:42:30.000Z",
-      "link": "https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/"
-    },
-    {
-      "id": "aHR0cHM6Ly9zaWxpY29uYW5nbGUuY29t",
-      "title": "Texas bill would classify AI as a product, not a person, and bar it from marriage",
-      "summary": "Artificial intelligence systems would be barred from marrying, owning property or sitting on a corporate board in Texas under a new state Senate bill that classifies AI as a product rather than a person.",
-      "source": "SiliconANGLE",
-      "category": "real_estate",
-      "importance": 70,
-      "pubDate": "2026-12-24T23:22:00.000Z",
-      "link": "https://siliconangle.com/2026/12/24/texas-bill-would-classify-ai-as-a-product-not-a-person-and-bar-it-from-marriage/"
-    },
-    {
-      "id": "aHR0cHM6Ly9zaWxpY29uYW5nbGUuY29t",
-      "title": "ARTEX agents posed as an Air Force colonel in attacks on US government organizations",
-      "summary": "A new report released Wednesday by extended threat intelligence company SOCRadar Cyber Intelligence Inc. has found that since mid-November, autonomous artificial intelligence agents running the open-source ARTEX framework have attacked or probed 51 U. government organizations.",
-      "source": "SiliconANGLE",
-      "category": "agents",
-      "importance": 70,
-      "pubDate": "2026-12-24T22:54:33.000Z",
-      "link": "https://siliconangle.com/2026/12/24/artex-agents-posed-as-an-air-force-colonel-in-attacks-on-us-government-organizations/"
-    },
-    {
-      "id": "aHR0cHM6Ly9zaWxpY29uYW5nbGUuY29t",
-      "title": "Pentagon’s 2026 Cyber Strategy gives private companies a bigger role in security operations",
-      "summary": "Department of Defense today released an unclassified summary of its 2026 Cyber Strategy, a document that sets out a bigger role for private companies in military cyber operations under a new model known as Cyber Effects as a Service. Signed off by Defense Secretary Pete Hegseth in a Nov.",
-      "source": "SiliconANGLE",
-      "category": "security",
-      "importance": 70,
-      "pubDate": "2026-12-24T22:20:19.000Z",
-      "link": "https://siliconangle.com/2026/12/24/pentagons-2026-cyber-strategy-gives-private-companies-a-bigger-role-in-cyber-operations/"
-    },
-    {
-      "id": "aHR0cHM6Ly90b3dhcmRzZGF0YXNjaWVu",
-      "title": "I Spent 2026 Evaluating 39 Engines for 6 OCR Tasks",
-      "summary": "Let's see which wins on text extraction, tables, markdown, schema, geometry, latency and price The post I Spent 2026 Evaluating 39 Engines for 6 OCR Tasks appeared first on Towards Data Science.",
-      "source": "Towards Data Science",
-      "category": "data_science",
-      "importance": 70,
-      "pubDate": "2026-12-24T14:18:00.000Z",
-      "link": "https://towardsdatascience.com/i-spent-2026-evaluating-39-ocr-engines-on-6-tasks/"
+      "pubDate": "2026-12-24T20:32:04.000Z",
+      "link": "https://www.unite.ai/sk-hynix-plans-10b-contribution-to-external-ai-and-chip-fund/"
     },
     {
       "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).",
+      "title": "The night sky is not your server farm",
+      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution.",
       "source": "The Verge",
-      "category": "meta",
-      "importance": 70,
-      "pubDate": "2026-12-24T13:08:03.000Z",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
-    },
-    {
-      "id": "aHR0cHM6Ly9tYWNoaW5lbGVhcm5pbmdt",
-      "title": "The Roadmap to Mastering AI Agents: Our 26 Most-Read Articles of 2026",
-      "summary": "In this article, you will learn how to go from your first tool call to a secure, production-ready AI agent by following 26 of our.",
-      "source": "MachineLearningMastery.com",
-      "category": "agents",
-      "importance": 70,
-      "pubDate": "2026-12-24T13:00:00.000Z",
-      "link": "https://machinelearningmastery.com/the-roadmap-to-mastering-ai-agents-our-26-most-read-articles-of-2026/"
-    },
-    {
-      "id": "aHR0cHM6Ly90b3dhcmRzZGF0YXNjaWVu",
-      "title": "I Trained My MuJoCo Robot Once. Five Seeds Showed Mixed Floors Won by 30%.",
-      "summary": "A seed bug, a MuJoCo friction rule, and 4,500 test tries on a laptop show why one RL run can bury a method that actually works. The post I Trained My MuJoCo Robot Once. Five Seeds Showed Mixed Floors Won by 30%.",
-      "source": "Towards Data Science",
-      "category": "robotics",
+      "category": "regulation",
       "importance": 70,
       "pubDate": "2026-12-24T12:00:00.000Z",
-      "link": "https://towardsdatascience.com/i-trained-my-mujoco-robot-once-five-seeds-showed-mixed-floors-won-by-30/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkvY21l",
-      "title": "CMES Robotics Plans 10 Billion Won Raise for Robots and Working Capital",
-      "summary": "CMES Robotics’ board approved a 10 billion won follow-on financing on December 23, 2026, split between 5 billion won of convertible bonds and approximately 5 billion won of convertible preferred shares.",
-      "source": "Unite.AI",
-      "category": "robotics",
-      "importance": 70,
-      "pubDate": "2026-12-24T08:53:02.000Z",
-      "link": "https://www.unite.ai/cmes-robotics-plans-10-billion-won-convertible-funding-for-robot-purchases/"
+      "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky"
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJl",
@@ -1135,14 +1085,64 @@
       "link": "https://www.zdnet.com/business/smbs-ai-agents-stronger-growth-2027-salesforce-report/"
     },
     {
-      "id": "aHR0cHM6Ly93d3cubnByLm9yZy8yMDI2",
-      "title": "AI chatbots quickly abandon safe medical advice when pushed, study finds",
-      "summary": "Hundreds of millions of people turn to AI with medical questions. A study in Science finds, while chatbots initially provide sound advice, they quickly abandon safe standards when users resist.",
-      "source": "NPR",
-      "category": "healthcare",
+      "id": "aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8y",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "source": "TechCrunch",
+      "category": "research",
       "importance": 65,
-      "pubDate": "2026-12-24T22:41:50.000Z",
-      "link": "https://www.npr.org/2026/12/24/nx-s1-6089081/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds"
+      "pubDate": "2026-12-25T23:25:29.000Z",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+    },
+    {
+      "id": "aHR0cHM6Ly9zaWxpY29uYW5nbGUuY29t",
+      "title": "Trump says he will sign chip-focused Export Controls Modernization Act",
+      "summary": "President Donald Trump today said he plans to sign the chip export legislation passed by Congress on Monday. “I think it’s a bill that can cause lots of problems but I’m going to sign it,” Trump told NBC News. He added that he intends to sign the legislation in the near future.",
+      "source": "SiliconANGLE",
+      "category": "tech",
+      "importance": 65,
+      "pubDate": "2026-12-24T23:42:30.000Z",
+      "link": "https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/"
+    },
+    {
+      "id": "aHR0cHM6Ly9zaWxpY29uYW5nbGUuY29t",
+      "title": "Texas bill would classify AI as a product, not a person, and bar it from marriage",
+      "summary": "Artificial intelligence systems would be barred from marrying, owning property or sitting on a corporate board in Texas under a new state Senate bill that classifies AI as a product rather than a person.",
+      "source": "SiliconANGLE",
+      "category": "real_estate",
+      "importance": 65,
+      "pubDate": "2026-12-24T23:22:00.000Z",
+      "link": "https://siliconangle.com/2026/12/24/texas-bill-would-classify-ai-as-a-product-not-a-person-and-bar-it-from-marriage/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).",
+      "source": "The Verge",
+      "category": "meta",
+      "importance": 65,
+      "pubDate": "2026-12-24T13:08:03.000Z",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+    },
+    {
+      "id": "aHR0cHM6Ly9tYWNoaW5lbGVhcm5pbmdt",
+      "title": "The Roadmap to Mastering AI Agents: Our 26 Most-Read Articles of 2026",
+      "summary": "In this article, you will learn how to go from your first tool call to a secure, production-ready AI agent by following 26 of our.",
+      "source": "MachineLearningMastery.com",
+      "category": "agents",
+      "importance": 65,
+      "pubDate": "2026-12-24T13:00:00.000Z",
+      "link": "https://machinelearningmastery.com/the-roadmap-to-mastering-ai-agents-our-26-most-read-articles-of-2026/"
+    },
+    {
+      "id": "aHR0cHM6Ly90b3dhcmRzZGF0YXNjaWVu",
+      "title": "I Trained My MuJoCo Robot Once. Five Seeds Showed Mixed Floors Won by 30%.",
+      "summary": "A seed bug, a MuJoCo friction rule, and 4,500 test tries on a laptop show why one RL run can bury a method that actually works. The post I Trained My MuJoCo Robot Once. Five Seeds Showed Mixed Floors Won by 30%.",
+      "source": "Towards Data Science",
+      "category": "robotics",
+      "importance": 65,
+      "pubDate": "2026-12-24T12:00:00.000Z",
+      "link": "https://towardsdatascience.com/i-trained-my-mujoco-robot-once-five-seeds-showed-mixed-floors-won-by-30/"
     },
     {
       "id": "aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8y",
@@ -1245,16 +1245,6 @@
       "link": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"
     },
     {
-      "id": "aHR0cHM6Ly9zaW5ndWxhcml0eWh1Yi5j",
-      "title": "Scientists Map the Entire Mouse Brain in ‘Unprecedented’ Detail",
-      "summary": "The massive wiring diagram traces long-range connections across the brain, resolving features at the level of individual neurons. The post Scientists Map the Entire Mouse Brain in ‘Unprecedented’ Detail appeared first on SingularityHub.",
-      "source": "Singularity Hub",
-      "category": "tech",
-      "importance": 65,
-      "pubDate": "2026-12-22T15:00:00.000Z",
-      "link": "https://singularityhub.com/2026/12/22/scientists-map-the-entire-mouse-brain-in-unprecedented-detail/"
-    },
-    {
       "id": "aHR0cHM6Ly90b3dhcmRzZGF0YXNjaWVu",
       "title": "5 Spark 4.3 Features You Can Use Now, From ASOF JOIN to ZIP Reads",
       "summary": "Each feature comes with runnable PySpark code on Windows, plus a timing test where single-task execution took a median 51. 3 Features You Can Use Now, From ASOF JOIN to ZIP Reads appeared first on Towards Data Science.",
@@ -1325,16 +1315,6 @@
       "link": "https://towardsdatascience.com/turn-the-sdlc-into-a-loop-for-agents-that-build-and-become-software/"
     },
     {
-      "id": "aHR0cHM6Ly90b3dhcmRzZGF0YXNjaWVu",
-      "title": "OLS vs. Bottom-Up Forecast Reconciliation: Weights Decide Who Wins",
-      "summary": "In a 10,000-run simulation, plain OLS wins when all models are equally good, while backtest-based weights beat bottom-up on all eight series. Bottom-Up Forecast Reconciliation: Weights Decide Who Wins appeared first on Towards Data Science.",
-      "source": "Towards Data Science",
-      "category": "data_science",
-      "importance": 65,
-      "pubDate": "2026-12-21T12:00:00.000Z",
-      "link": "https://towardsdatascience.com/ols-vs-bottom-up-forecast-reconciliation-weights-decide-who-wins/"
-    },
-    {
       "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
       "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
       "summary": "Prime Intellect has released INTELLECT-4, a 284B open-weight MoE trained natively as a recursive language model. It leads 6 open models on APEX-Agents 1. 1 but trails Inkling 2 Small on DeepSWE.",
@@ -1343,6 +1323,66 @@
       "importance": 65,
       "pubDate": "2026-12-21T04:24:45.000Z",
       "link": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/"
+    },
+    {
+      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
+      "title": "The Best Moments From the 2026 GCC Summit in Goa, in Pictures",
+      "summary": "Ashish Vidyarthi's standing room, Kiran Bedi's fireside chat and 12 GCC Excellence Award winners. The 2026 GCC Summit in Goa, told in pictures.",
+      "source": "AIM",
+      "category": "tech",
+      "importance": 60,
+      "pubDate": "2026-12-26T00:30:00.000Z",
+      "link": "https://analyticsindiamag.com/ai-highlights/gcc-summit-2026-best-moments"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25l",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+      "source": "BBC",
+      "category": "legal",
+      "importance": 60,
+      "pubDate": "2026-12-26T00:15:05.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
+      "title": "1,885 Sign-Ups Show What Developers Wanted From Brand-Run AI Workshops in 2026",
+      "summary": "Four brand-run AI developer events AIM ran in 2026 drew 1,885 sign-ups from 1,778 people. Who signed up, how early, and what the rooms asked them to do.",
+      "source": "AIM",
+      "category": "tech",
+      "importance": 60,
+      "pubDate": "2026-12-25T23:30:00.000Z",
+      "link": "https://analyticsindiamag.com/ai-highlights/aim-custom-developer-events-2026-what-builders-signed-up-for"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cubnByLm9yZy8yMDI2",
+      "title": "Faith leaders warn AI personhood would harm society",
+      "summary": "Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. \"Human identity and human destiny are at stake,\" they write in an open letter.",
+      "source": "NPR",
+      "category": "legal",
+      "importance": 60,
+      "pubDate": "2026-12-25T22:23:20.000Z",
+      "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20v",
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "summary": "This holiday season, give the gift of repairability.",
+      "source": "Ars Technica",
+      "category": "tech",
+      "importance": 60,
+      "pubDate": "2026-12-25T11:00:28.000Z",
+      "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJl",
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio.",
+      "source": "MIT Technology Review",
+      "category": "academic",
+      "importance": 60,
+      "pubDate": "2026-12-25T10:00:00.000Z",
+      "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
     },
     {
       "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkvamFw",
@@ -1355,124 +1395,14 @@
       "link": "https://www.unite.ai/japans-cabinet-approves-five-year-ai-and-chip-investment-plan/"
     },
     {
-      "id": "aHR0cHM6Ly93d3cuaXRtZWRpYS5jby5q",
-      "title": "「AIが鉄砲なら、データは火薬と鉛」 元経産省・和泉氏、みずほFG、日立ヴァンタラが語る「データ主導権」時代の勝ち筋",
-      "summary": "AIエージェントに業務を任せるとき、どのデータを使わせ、どこまでの処理を許すのかを誰が決めるのか。「データを保有しているだけ」の状態から抜け出すには何が必要か。AIST Solutions、みずほフィナンシャルグループ、日立ヴァンタラの3者の議論から探る。.",
-      "source": "ITmedia AI＋ 最新記事一覧",
-      "category": "tech",
-      "importance": 60,
-      "pubDate": "2026-12-25T03:00:00.000Z",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news027.html"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuaXRtZWRpYS5jby5q",
-      "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
-      "summary": "Microsoftは、AIエージェントを用いたサイバー攻撃の実態を、攻撃者の設定不備で露出した会話記録の分析に基づいて公開した。指示を誤解して全額を移し攻撃者に叱責される例や、架空データを返す例を紹介。約16億トークンの推論コストはわずか約30ドルと試算した。.",
-      "source": "ITmedia AI＋ 最新記事一覧",
-      "category": "microsoft",
-      "importance": 60,
-      "pubDate": "2026-12-25T01:38:45.000Z",
-      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkvYW1z",
-      "title": "Amsterdam District Court Orders Immediate Halt to Meta AI Glasses Sales",
-      "summary": "Public offers of Meta’s camera-equipped AI glasses must stop immediately in the Netherlands after the Amsterdam District Court found that their discreet recording capabilities and inadequate safeguards make large-scale privacy infringements foreseeable.",
-      "source": "Unite.AI",
-      "category": "meta",
-      "importance": 60,
-      "pubDate": "2026-12-24T21:33:02.000Z",
-      "link": "https://www.unite.ai/amsterdam-district-court-orders-immediate-halt-to-meta-ai-glasses-sales/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25l",
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-      "source": "BBC",
-      "category": "meta",
-      "importance": 60,
-      "pubDate": "2026-12-24T16:40:54.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8y",
-      "title": "Why tech made us feel insane this year",
-      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "source": "TechCrunch",
-      "category": "tech",
-      "importance": 60,
-      "pubDate": "2026-12-24T16:01:28.000Z",
-      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkvaHVt",
-      "title": "‘Human’ as Mahogany, ‘AI’ as Particle Board?",
-      "summary": "My wife has had an old plush doll for nearly twenty years, and is still fond of it. Sometimes, to amuse her, I bring him to life through AI in little clips or loops, and send her the video: There s no other way I could realistically accomplish this.",
-      "source": "Unite.AI",
-      "category": "tech",
-      "importance": 60,
-      "pubDate": "2026-12-24T14:32:33.000Z",
-      "link": "https://www.unite.ai/human-as-mahogany-ai-as-particle-board/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25l",
-      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-      "source": "BBC",
-      "category": "defense",
-      "importance": 60,
-      "pubDate": "2026-12-24T12:52:12.000Z",
-      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20v",
-      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
-      "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
-      "source": "Ars Technica",
-      "category": "space",
-      "importance": 60,
-      "pubDate": "2026-12-24T12:00:10.000Z",
-      "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuc2NpZW5jZWRhaWx5",
-      "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
-      "summary": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
-      "source": "ScienceDaily",
-      "category": "tech",
-      "importance": 60,
-      "pubDate": "2026-12-24T11:11:57.000Z",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cud2lyZWQuY29tL3N0",
-      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-      "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large.",
-      "source": "Feed: Artificial Intelligence Latest",
-      "category": "tech",
-      "importance": 60,
-      "pubDate": "2026-12-24T11:00:00.000Z",
-      "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cud2lyZWQuY29tL3N0",
-      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-      "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
-      "source": "Feed: Artificial Intelligence Latest",
-      "category": "tech",
-      "importance": 60,
-      "pubDate": "2026-12-24T11:00:00.000Z",
-      "link": "https://www.wired.com/story/expired-tired-wired-ai-religion/"
-    },
-    {
       "id": "aHR0cHM6Ly93d3cubnByLm9yZy8yMDI2",
-      "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
-      "summary": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
+      "title": "AI chatbots quickly abandon safe medical advice when pushed, study finds",
+      "summary": "Hundreds of millions of people turn to AI with medical questions. A study in Science finds, while chatbots initially provide sound advice, they quickly abandon safe standards when users resist.",
       "source": "NPR",
-      "category": "security",
+      "category": "healthcare",
       "importance": 60,
-      "pubDate": "2026-12-24T10:00:00.000Z",
-      "link": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations"
+      "pubDate": "2026-12-24T22:41:50.000Z",
+      "link": "https://www.npr.org/2026/12/24/nx-s1-6089081/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds"
     },
     {
       "id": "aHR0cHM6Ly9hd3MuYW1hem9uLmNvbS9i",
@@ -1483,6 +1413,96 @@
       "importance": 60,
       "pubDate": "2026-12-22T19:38:45.000Z",
       "link": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkvYW1z",
+      "title": "Amsterdam District Court Orders Immediate Halt to Meta AI Glasses Sales",
+      "summary": "Public offers of Meta’s camera-equipped AI glasses must stop immediately in the Netherlands after the Amsterdam District Court found that their discreet recording capabilities and inadequate safeguards make large-scale privacy infringements foreseeable.",
+      "source": "Unite.AI",
+      "category": "meta",
+      "importance": 55,
+      "pubDate": "2026-12-24T21:33:02.000Z",
+      "link": "https://www.unite.ai/amsterdam-district-court-orders-immediate-halt-to-meta-ai-glasses-sales/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25l",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "source": "BBC",
+      "category": "meta",
+      "importance": 55,
+      "pubDate": "2026-12-24T16:40:54.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8y",
+      "title": "Why tech made us feel insane this year",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "source": "TechCrunch",
+      "category": "tech",
+      "importance": 55,
+      "pubDate": "2026-12-24T16:01:28.000Z",
+      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25l",
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "source": "BBC",
+      "category": "defense",
+      "importance": 55,
+      "pubDate": "2026-12-24T12:52:12.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20v",
+      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+      "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+      "source": "Ars Technica",
+      "category": "space",
+      "importance": 55,
+      "pubDate": "2026-12-24T12:00:10.000Z",
+      "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuc2NpZW5jZWRhaWx5",
+      "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+      "summary": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
+      "source": "ScienceDaily",
+      "category": "tech",
+      "importance": 55,
+      "pubDate": "2026-12-24T11:11:57.000Z",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cud2lyZWQuY29tL3N0",
+      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+      "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large.",
+      "source": "Feed: Artificial Intelligence Latest",
+      "category": "tech",
+      "importance": 55,
+      "pubDate": "2026-12-24T11:00:00.000Z",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cud2lyZWQuY29tL3N0",
+      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+      "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
+      "source": "Feed: Artificial Intelligence Latest",
+      "category": "tech",
+      "importance": 55,
+      "pubDate": "2026-12-24T11:00:00.000Z",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-religion/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cubnByLm9yZy8yMDI2",
+      "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
+      "summary": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
+      "source": "NPR",
+      "category": "security",
+      "importance": 55,
+      "pubDate": "2026-12-24T10:00:00.000Z",
+      "link": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations"
     },
     {
       "id": "aHR0cHM6Ly9hd3MuYW1hem9uLmNvbS9i",
@@ -1565,16 +1585,6 @@
       "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/"
     },
     {
-      "id": "aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8y",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "source": "TechCrunch",
-      "category": "regulation",
-      "importance": 55,
-      "pubDate": "2026-12-23T18:12:10.000Z",
-      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
-    },
-    {
       "id": "aHR0cHM6Ly93d3cuemRuZXQuY29tL2hl",
       "title": "Whoop wants its AI agent to talk to your doctor – here’s how",
       "summary": "Fitness band maker Whoop is investing in advanced AI that could potentially forecast diseases.",
@@ -1603,16 +1613,6 @@
       "importance": 55,
       "pubDate": "2026-12-23T17:00:00.000Z",
       "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
-    },
-    {
-      "id": "aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8y",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "source": "TechCrunch",
-      "category": "security",
-      "importance": 55,
-      "pubDate": "2026-12-23T16:43:29.000Z",
-      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
     },
     {
       "id": "aHR0cHM6Ly93d3cua2RudWdnZXRzLmNv",
@@ -1666,8 +1666,8 @@
     },
     {
       "id": "aHR0cHM6Ly93d3cua2RudWdnZXRzLmNv",
-      "title": "AI for Business Automation: How to Build and Run a Company With AI Agents, Tools, and Real Examples",
-      "summary": "Find out how artificial intelligence (AI) is changing the way business processes are handled and how entrepreneurs can use AI-based agents and automation to grow and run their businesses.",
+      "title": "AI for Business Automation: Build and Run a Company With AI Agents",
+      "summary": "AI for business automation is no longer just about cutting costs. Learn how AI agents can build your website, run outreach, handle support, and send invoices with real examples and results from actual deployments.",
       "source": "KDnuggets",
       "category": "agents",
       "importance": 55,
@@ -1735,16 +1735,6 @@
       "link": "https://emerj.com/the-hidden-cost-of-easy-ai-wins/"
     },
     {
-      "id": "aHR0cHM6Ly93d3cud2lyZWQuY29tL3N0",
-      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-      "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
-      "source": "Feed: Artificial Intelligence Latest",
-      "category": "tech",
-      "importance": 55,
-      "pubDate": "2026-12-21T21:52:38.000Z",
-      "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/"
-    },
-    {
       "id": "aHR0cHM6Ly93d3cua2RudWdnZXRzLmNv",
       "title": "The State of Agentic AI in 2027: Where We’re Headed and What’s Overhyped",
       "summary": "Gartner predicts 40% of agentic AI projects will be canceled by 2027. Here's what's working, what isn't, and what data scientists need to know.",
@@ -1773,16 +1763,6 @@
       "importance": 55,
       "pubDate": "2026-12-21T06:00:00.000Z",
       "link": "https://openai.com/index/gpt-ada-physics"
-    },
-    {
-      "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2lu",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "summary": "3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "source": "Open",
-      "category": "tech",
-      "importance": 55,
-      "pubDate": "2026-12-21T00:00:00.000Z",
-      "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
     }
   ]
 }
