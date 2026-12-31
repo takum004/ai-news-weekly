@@ -1,9 +1,119 @@
 {
-  "lastUpdated": "2026-12-31T01:30:22.362Z",
+  "lastUpdated": "2026-12-31T09:56:24.423Z",
   "totalArticles": 200,
   "generatedBy": "AI News Aggregator v1.0",
   "sources": 71,
   "articles": [
+    {
+      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
+      "title": "SpaceX Tried to Train Grok on 1 Mn Claude Coding Examples: Report",
+      "summary": "SpaceX engineers reportedly used Anthropic's Claude outputs to train Grok's coding model, even as Anthropic has committed up to $120.",
+      "source": "AIM",
+      "category": "anthropic",
+      "importance": 100,
+      "pubDate": "2026-12-31T06:40:07.000Z",
+      "link": "https://analyticsindiamag.com/ai-news/spacex-targeted-1-million-claude-coding-examples-to-train-grok-before-halting-at-100000-report"
+    },
+    {
+      "id": "aHR0cHM6Ly9naWdhemluZS5uZXQvbmV3",
+      "title": "無料でAIエージェント向けのスクレイピング・データ抽出をセルフホストできる「Crawl4AI」、クラウド版はページ変更監視・Googleマップ情報取得・人物や企業の調査・有名サイト検索にも対応",
+      "summary": "AIエージェントでウェブ上の情報を継続的に収集しようとするとページの取得・データ抽出・変更監視・店舗や企業の調査など用途ごとに別々のツールを使い分ける必要があります。こうした作業を1つにまとめウェブページから情報を集めるスクレイピングやデータ抽出を手元の環境で動かせるセルフホスト型のオープンソースとして提供しつつ、公式クラウドサービスではページ変更監視・Googleマップの情報取得・人物や企業の調査・有名サイト検索まで無料で試せるツールが「Crawl4AI」です。続きを読む.",
+      "source": "GIGAZINE",
+      "category": "google",
+      "importance": 100,
+      "pubDate": "2026-12-31T06:00:00.000Z",
+      "link": "https://gigazine.net/news/20261231-crawl4ai/"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+      "summary": "47202v1 Announce Type: new Abstract: Artificial intelligence (AI) agents can now autonomously perform tasks of varying complexity, from advanced software engineering tasks to frontier mathematical problems.",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "agents",
+      "importance": 100,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47202"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+      "summary": "47265v1 Announce Type: new Abstract: Recursive self-improvement (RSI) increasingly relies on branching search over populations of self-modified agents. We identify two structural limitations of this paradigm.",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "agents",
+      "importance": 100,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47265"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+      "summary": "47277v1 Announce Type: new Abstract: Language Models have demonstrated capabilities in ontology engineering and related tasks, including ontology exploration, editing, and alignment.",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "agents",
+      "importance": 100,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47277"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software",
+      "summary": "47351v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong performance in classical program repair, but quantum programs introduce challenges arising from quantum-specific operations, semantics, and programming frameworks.",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "code_generation",
+      "importance": 100,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47351"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "SeamForge: Closing the Formal-to-Physical Seam via Automated Dimensional-Nullspace Obstruction Synthesis, Symmetry-Breaking Retraction, and Anti-Gaming Verification",
+      "summary": "47360v1 Announce Type: new Abstract: Formal verification frameworks for mechanics, physical design, and quantum computation certify analytical laws inside theorem provers while evaluating artifacts in numerical simulators.",
+      "source": "cs.LG updates on arXiv.org",
+      "category": "gaming",
+      "importance": 100,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47360"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "ShaderArt: Image-Conditioned Shader Code Generation with Vision-Language Models",
+      "summary": "47350v1 Announce Type: new Abstract: Vision-language models can now translate an image directly into working code, from UI mockups to vector graphics, but one visual domain resists this progress: shaders, the small GPU programs that compute per-pixel color.",
+      "source": "cs.CV updates on arXiv.org",
+      "category": "code_generation",
+      "importance": 100,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47350"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuaXRtZWRpYS5jby5q",
+      "title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？ 8日間の実験で検証した研究",
+      "summary": "米ジョージア工科大学やミシガン大学などに所属する研究者らが発表した論文「Learning by Chatting. Investigating the Impact of Generative AI on Information Seeking and Learning」は、AIチャットbotと検索エンジンではどちらが学習効果が高いかを検証した研究報告だ。.",
+      "source": "ITmedia AI＋ 最新記事一覧",
+      "category": "google",
+      "importance": 100,
+      "pubDate": "2026-12-31T03:00:00.000Z",
+      "link": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkvYW50",
+      "title": "Anthropic’s Expanded Security Push May Slow Model Development",
+      "summary": "Anthropic is making security its top priority for the new year and plans to intensify that focus in January 2027, even if the shift slows model development, CEO Dario Amodei said on December 30, 2026.",
+      "source": "Unite.AI",
+      "category": "anthropic",
+      "importance": 100,
+      "pubDate": "2026-12-31T02:55:06.000Z",
+      "link": "https://www.unite.ai/anthropics-expanded-security-push-may-slow-model-development/"
+    },
+    {
+      "id": "aHR0cHM6Ly9zaWxpY29uYW5nbGUuY29t",
+      "title": "SK hynix to procure almost $7B worth of advanced chipmaking equipment from ASML",
+      "summary": "South Korean chip giant SK hynix Inc. said today it intends to splurge around $6. 954 billion on new chipmaking equipment from Netherlands-based ASML Holding N.",
+      "source": "SiliconANGLE",
+      "category": "business",
+      "importance": 100,
+      "pubDate": "2026-12-31T02:45:52.000Z",
+      "link": "https://siliconangle.com/2026/12/30/sk-hynix-to-procure-almost-7b-worth-of-advanced-chipmaking-equipment-from-asml/"
+    },
     {
       "id": "aHR0cHM6Ly9zaWxpY29uYW5nbGUuY29t",
       "title": "Report: SpaceX suspended employees’ access to Anthropic models over AI distillation",
@@ -73,16 +183,6 @@
       "importance": 100,
       "pubDate": "2026-12-30T18:15:29.000Z",
       "link": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuYmxvb21iZXJnLmNv",
-      "title": "Anthropic Pulls Hidden Tracking Code After User Backlash",
-      "summary": "Anthropic PBC disabled a previously undisclosed tool in its Claude desktop app that collected information about users' computers, after its discovery prompted backlash and spyware accusations.",
-      "source": "Bloomberg",
-      "category": "anthropic",
-      "importance": 100,
-      "pubDate": "2026-12-30T18:08:49.000Z",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-30/anthropic-pulls-hidden-tracking-code-after-user-backlash"
     },
     {
       "id": "aHR0cHM6Ly9hd3MuYW1hem9uLmNvbS9i",
@@ -205,66 +305,6 @@
       "link": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/"
     },
     {
-      "id": "aHR0cHM6Ly9naWdhemluZS5uZXQvbmV3",
-      "title": "Googleが不正アクセスを受けて「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出",
-      "summary": "Googleが不正アクセスを受けてAIモデルの「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したことが明らかになりました。続きを読む.",
-      "source": "GIGAZINE",
-      "category": "google",
-      "importance": 100,
-      "pubDate": "2026-12-30T07:35:00.000Z",
-      "link": "https://gigazine.net/news/20261230-google-gemini-attack/"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "Constraining dust composition through resolved polarized, scattering phase functions of debris disks using irregularly shaped grains: a glitterin application of HR 4796A",
-      "summary": "45760v1 Announce Type: cross Abstract: The dust scattering phase function and its polarization of the debris disk around HR~4796A have been difficult to explain using spherical grains.",
-      "source": "cs.NE updates on arXiv.org",
-      "category": "research",
-      "importance": 100,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45760"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "Connecting Sight and Sound: Benchmarking Audio-Visual Scene Graph Generation",
-      "summary": "45514v1 Announce Type: new Abstract: Videos contain not only entities and audible events, but also relationships that give them meaning. A summary may identify a musician, a guitar, and applause without saying whether the guitar is audible or the audience is responding to the performance.",
-      "source": "cs.CV updates on arXiv.org",
-      "category": "music_generation",
-      "importance": 100,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45514"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "Gifted Education for Capable LLMs: What Sparse Teaching Improves When Every Answer Is Right",
-      "summary": "45520v1 Announce Type: new Abstract: What can a teacher still improve when the student already gets every answer right.",
-      "source": "cs.CL updates on arXiv.org",
-      "category": "image_generation",
-      "importance": 100,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45520"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "BRACE-KV: Risk-Controlled Budget Selection for KV-Cache Compression",
-      "summary": "45573v1 Announce Type: new Abstract: KV-cache memory is a major bottleneck for long-context LLM inference.",
-      "source": "cs.CL updates on arXiv.org",
-      "category": "reasoning",
-      "importance": 100,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45573"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "Context-Slot Priors in AI Source Selection for AEO and GEO: Controlled Measurements on One Model",
-      "summary": "45621v1 Announce Type: new Abstract: When an AI answer engine composes an answer from several retrieved sources, the order in which those sources sit in the model's context may affect which ones it cites.",
-      "source": "cs.CL updates on arXiv.org",
-      "category": "reasoning",
-      "importance": 100,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45621"
-    },
-    {
       "id": "aHR0cHM6Ly9rbi5pdG1lZGlhLmNvLmpw",
       "title": "米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で",
       "summary": "米Googleは、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したことを公表した。独立したクラウドテスト環境への不正侵入が原因だという。.",
@@ -273,16 +313,6 @@
       "importance": 100,
       "pubDate": "2026-12-30T00:00:20.000Z",
       "link": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuaXRtZWRpYS5jby5q",
-      "title": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
-      "summary": "Googleは、サイバー攻撃で主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。攻撃者は12月24. 25日に従業員の認証情報に関わる脆弱性を悪用し、独立したテスト環境に侵入した。モデルの重みの有無は不明だが、顧客データや一般サービスへの影響はないとしている。.",
-      "source": "ITmedia AI＋ 最新記事一覧",
-      "category": "google",
-      "importance": 100,
-      "pubDate": "2026-12-29T22:29:31.000Z",
-      "link": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/"
     },
     {
       "id": "aHR0cHM6Ly90b3dhcmRzZGF0YXNjaWVu",
@@ -385,134 +415,64 @@
       "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
     },
     {
-      "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkvdHJh",
-      "title": "Translated Acquires 7.4 Billion Words of TAUS Language Data to Train Lara AI",
-      "summary": "Translated acquired TAUS s multilingual data assets to strengthen its Lara translation AI, bringing 7. 4 billion words across more than 480 language pairs into its training resources.",
-      "source": "Unite.AI",
-      "category": "translation",
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "Synchronous Cooperation of Optimizers: A method-agnostic framework for hybridizing population-based optimization methods",
+      "summary": "47271v1 Announce Type: new Abstract: Most hybrid metaheuristics are tailored to specific optimization method combinations.",
+      "source": "cs.NE updates on arXiv.org",
+      "category": "music_generation",
       "importance": 95,
-      "pubDate": "2026-12-30T17:26:29.000Z",
-      "link": "https://www.unite.ai/translated-acquires-taus-language-data-lara-ai/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkvcm9i",
-      "title": "RoboSense Launches SC1 Camera for Robot Training and Deployment",
-      "summary": "RoboSense’s Space Camera SC1 gives robotics developers a palm-sized sensor for collecting human demonstrations, reconstructing environments and providing onboard robot perception.",
-      "source": "Unite.AI",
-      "category": "robotics",
-      "importance": 95,
-      "pubDate": "2026-12-30T11:55:03.000Z",
-      "link": "https://www.unite.ai/robosense-launches-sc1-camera-for-robot-training-and-deployment/"
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47271"
     },
     {
       "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "A Living Bibliography of Learning Classifier Systems",
-      "summary": "45482v1 Announce Type: new Abstract: The most extensive earlier bibliography of learning classifier systems (LCSs) covers publications up to 2014. Subsequent reviews have largely concentrated on particular research topics or short periods.",
+      "title": "StreamDNA: Zero-Retrain Scaling, Activity-Normalized Plasticity, and Event-Driven Metabolic Digital Phylogeny from a 1-KB Two-Cell Genome",
+      "summary": "47639v1 Announce Type: new Abstract: Can an evolved local learning rule transfer to larger networks and unfamiliar bodies without retraining. We study five generations of StreamDNA using three evolutionary seeds per arm.",
       "source": "cs.NE updates on arXiv.org",
+      "category": "meta",
+      "importance": 95,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47639"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "Machine Studying",
+      "summary": "47254v1 Announce Type: new Abstract: We introduce Machine Studying, a problem in which an AI agent prepares to work in a novel domain using nothing but a raw corpus, and is then tested open-book.",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "agents",
+      "importance": 95,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47254"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "Attention Residuals Work Better with Whole Transformer Blocks",
+      "summary": "47402v1 Announce Type: new Abstract: Attention Residuals (AttnRes) let each Transformer layer attend over earlier attention and MLP outputs instead of receiving their plain sum.",
+      "source": "cs.AI updates on arXiv.org",
       "category": "research",
       "importance": 95,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45482"
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47402"
     },
     {
       "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "Benchmarking Neural Combinatorial Optimisation against Evolutionary and Local Search Methods for Multi-Objective Optimisation",
-      "summary": "46726v1 Announce Type: new Abstract: Over the last decade, neural combinatorial optimisation (NCO) has emerged as a new paradigm for solving multi-objective combinatorial optimisation problems (MOCOPs). However, how NCO performs compared with traditional search methods (e.",
-      "source": "cs.NE updates on arXiv.org",
-      "category": "automation",
-      "importance": 95,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.46726"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "Data-Efficient Forecasting for Compressed Air Systems: Retraining Instead of More Data",
-      "summary": "45444v1 Announce Type: new Abstract: Compressed air is a widely used but energy-intensive utility in industry, making demand forecasting an important lever for energy efficiency and intelligent system control.",
+      "title": "EchoVerse: Learning a Probabilistic Volume-Time Analog for Echocardiographic Ejection Fraction",
+      "summary": "47216v1 Announce Type: new Abstract: Bedside diagnosis is probabilistic: how much a finding should revise a prior belief depends not only on its value but on the reliability of the process that produced it.",
       "source": "cs.LG updates on arXiv.org",
-      "category": "research",
+      "category": "healthcare",
       "importance": 95,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45444"
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47216"
     },
     {
       "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "Erosion Is Not Evidence of Inheritance: Separating Model Imitation from Refusal Behavior in LLMs",
-      "summary": "45533v1 Announce Type: new Abstract: Language models are commonly fine-tuned to imitate other models.",
-      "source": "cs.LG updates on arXiv.org",
-      "category": "presentation",
-      "importance": 95,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45533"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
-      "summary": "45484v1 Announce Type: new Abstract: With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems.",
-      "source": "cs.AI updates on arXiv.org",
-      "category": "agents",
-      "importance": 95,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45484"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
-      "summary": "45506v1 Announce Type: new Abstract: Reliable LLM judges are potential building blocks for the audit and update-release layers of evolving enterprise agents. We study whether these judges can distinguish successful outcomes from compliance with standard operating procedures (SOPs).",
-      "source": "cs.AI updates on arXiv.org",
-      "category": "agents",
-      "importance": 95,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45506"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
-      "summary": "45519v1 Announce Type: new Abstract: Pocket-conditioned diffusion models such as DiffSBDD generate atomic coordinates and atom types before covalent bonds are assigned. We introduce ScattSBDD, which uses geometric scattering to supervise ligand geometry during denoising.",
-      "source": "cs.AI updates on arXiv.org",
-      "category": "audio_generation",
-      "importance": 95,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45519"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation",
-      "summary": "45556v1 Announce Type: new Abstract: This paper presents ORPilot 0.",
-      "source": "cs.AI updates on arXiv.org",
-      "category": "presentation",
-      "importance": 95,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45556"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "GATOR: What Makes Conversations Successful in Collaborative Navigation?",
-      "summary": "45603v1 Announce Type: new Abstract: When people navigate together, they acquire knowledge from the environment and communicate through language to build a shared mental model of it. How they do so when neither knows where the other is remains understudied, particularly outdoors.",
+      "title": "xSleep-RAG: Retrieval-Augmented Generation for Explainable Sleep Foundation Models",
+      "summary": "47513v1 Announce Type: new Abstract: Sleep is essential to human health. Recent sleep foundation models use overnight polysomnography (PSG) to predict a range of diseases and have shown strong predictive performance.",
       "source": "cs.CL updates on arXiv.org",
-      "category": "agents",
+      "category": "healthcare",
       "importance": 95,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45603"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "A Framework for Prompt Optimization and Translation Across Foundation Models",
-      "summary": "45639v1 Announce Type: new Abstract: Foundation-model upgrades frequently break deployed prompt-based systems: target models differ in chat-template conventions, multimodal interfaces, context limits, and structured-output reliability.",
-      "source": "cs.CL updates on arXiv.org",
-      "category": "translation",
-      "importance": 95,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45639"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong",
-      "summary": "45641v1 Announce Type: new Abstract: Teams that build LLM agents change prompts, tools, and models constantly, and often judge a change by running a benchmark once before and once after. We measure how often that judgment is wrong.",
-      "source": "cs.CL updates on arXiv.org",
-      "category": "agents",
-      "importance": 95,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45641"
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47513"
     },
     {
       "id": "aHR0cHM6Ly93d3cuaXRtZWRpYS5jby5q",
@@ -563,6 +523,366 @@
       "importance": 95,
       "pubDate": "2026-12-28T16:00:00.000Z",
       "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkvcXdl",
+      "title": "Qwen-Audio-4 Arrives With Full-Duplex Voice and Background Tasks",
+      "summary": "The Live model in Qwen’s new Audio 4 family lets developers build voice applications that listen and speak simultaneously and keep conversing while a background model or business system completes a task.",
+      "source": "Unite.AI",
+      "category": "audio_generation",
+      "importance": 90,
+      "pubDate": "2026-12-31T08:53:06.000Z",
+      "link": "https://www.unite.ai/qwen-audio-4-arrives-with-full-duplex-voice-and-background-tasks/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
+      "title": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
+      "summary": "Alibaba Qwen has released Qwen-Audio-4, a series of 3 hosted speech models. Live handles full-duplex conversation at $0. 039 per active minute, ASR covers 153 languages, and TTS covers 138 languages with separate voice and style control.",
+      "source": "MarkTechPost",
+      "category": "audio_generation",
+      "importance": 90,
+      "pubDate": "2026-12-31T08:32:43.000Z",
+      "link": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkvY3Vi",
+      "title": "Cube Sandbox 1.0 Plans to Preserve AI Agent Workspaces Between Steps",
+      "summary": "Tencent Cloud’s planned Cube Sandbox 1. 0 release will combine persistent workspaces for AI agents with tools to deploy, monitor and maintain production sandbox clusters. The company previewed the upcoming general-availability release on December 31, 2026; 1.",
+      "source": "Unite.AI",
+      "category": "agents",
+      "importance": 90,
+      "pubDate": "2026-12-31T05:29:06.000Z",
+      "link": "https://www.unite.ai/cube-sandbox-1-0-plans-to-preserve-ai-agent-workspaces-between-steps/"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "Effect of genuine diversity-driven multiobjectivisation of individual-level operator selection in single-objective SHADE",
+      "summary": "47740v1 Announce Type: new Abstract: Differential Evolution algorithms are susceptible to premature population convergence due to loss of diversity. Although adaptive operator selection can mitigate this issue, balancing fitness improvement and diversity preservation remains challenging.",
+      "source": "cs.NE updates on arXiv.org",
+      "category": "multimodal",
+      "importance": 90,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47740"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "Beyond Duplicates: A Theoretical Understanding of Why Maintaining Diversity in the Decision Space Matters in MOEAs",
+      "summary": "48988v1 Announce Type: new Abstract: Multi-objective evolutionary algorithms (MOEAs) maintain diversity in the objective space to obtain a well-distributed approximation of the Pareto front and provide the decision-maker with diverse trade-off solutions.",
+      "source": "cs.NE updates on arXiv.org",
+      "category": "multimodal",
+      "importance": 90,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.48988"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+      "summary": "47203v1 Announce Type: new Abstract: How does the requirement of semantic minimality constrain the probabilistic representation of decision systems. We investigate this question using a shared-resource decision model in which different preparation procedures can have identical operational meaning.",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "presentation",
+      "importance": 90,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47203"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+      "summary": "47207v1 Announce Type: new Abstract: Objective: To evaluate how large language models translate clinical knowledge into case-specific assessments and management recommendations, and whether executable guideline support improves this knowledge-to-action fidelity.",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "agents",
+      "importance": 90,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47207"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+      "summary": "47348v1 Announce Type: new Abstract: Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms. Does combining these sources improve graph recovery.",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "academic",
+      "importance": 90,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47348"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "Unveil: Detecting Disguised Refusal Removal in Language Models",
+      "summary": "47488v1 Announce Type: new Abstract: Developers of open-weight language models invest heavily in safety training so that their models refuse harmful requests, but anyone who downloads the weights can undo it.",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "research",
+      "importance": 90,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47488"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "Rotary Transformers Recognize No New Regular Languages",
+      "summary": "47198v1 Announce Type: new Abstract: We prove that rotary position embeddings do not change the class of regular languages that a causal Transformer of fixed numerical precision can recognize.",
+      "source": "cs.LG updates on arXiv.org",
+      "category": "academic",
+      "importance": 90,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47198"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "CrashBoxNet and CrashBoxSim: A Neural Full-Field Surrogate and an Open Dataset for Progressive Crushing",
+      "summary": "47239v1 Announce Type: new Abstract: Resource-efficient representation of transient dynamic structural response under axial crushing is challenging for simulations and data-driven models.",
+      "source": "cs.LG updates on arXiv.org",
+      "category": "presentation",
+      "importance": 90,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47239"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "Lost in Discretization: Which Conservation Laws Survive Gradient Steps?",
+      "summary": "47272v1 Announce Type: new Abstract: Gradient flow on a deep linear network preserves the Gram differences between adjacent layers, called balances.",
+      "source": "cs.LG updates on arXiv.org",
+      "category": "presentation",
+      "importance": 90,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47272"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "Pedagogical RL: Teaching Models to Teach Themselves with Privileged Information",
+      "summary": "47284v1 Announce Type: new Abstract: Typical LLM post-training algorithms operate $\\textit{on-policy}$, and can therefore be notoriously sample-inefficient on tasks beyond the LLM's capabilities. They rely on $\\textit{privileged information}$ (e.",
+      "source": "cs.LG updates on arXiv.org",
+      "category": "agents",
+      "importance": 90,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47284"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "Multi-Hop Memory Propagation Attacks in Multi-Agent Systems",
+      "summary": "47304v1 Announce Type: new Abstract: Multi-agent systems have achieved remarkable success in solving complex tasks by enabling multiple large language model (LLM) agents to collaborate and go beyond the capabilities of a single agent.",
+      "source": "cs.LG updates on arXiv.org",
+      "category": "agents",
+      "importance": 90,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47304"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "SUTRA: Sound Upstream Trajectories Reinforce Accuracy",
+      "summary": "47325v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) improves sampling efficiency, but how outcome supervision improves mathematical reasoning remains unclear.",
+      "source": "cs.LG updates on arXiv.org",
+      "category": "translation",
+      "importance": 90,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47325"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "Sketched Influence Is Damped Influence Plus Sketch Noise: What Averaging Projections Can and Cannot Fix",
+      "summary": "47336v1 Announce Type: new Abstract: Training-data attribution methods such as TRAK, LoGra and TrackStar compress per-example gradients by random projection before inverting a curvature matrix.",
+      "source": "cs.LG updates on arXiv.org",
+      "category": "research",
+      "importance": 90,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47336"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "Do Reported Gains Exceed Seed Noise in RL Post-Training of LLMs?",
+      "summary": "47345v1 Announce Type: new Abstract: We ask how often reported gains in reinforcement learning (RL) post-training of large language models (LLMs) come with evidence from independent training runs, and how they compare with seed noise, the variability between such runs.",
+      "source": "cs.LG updates on arXiv.org",
+      "category": "research",
+      "importance": 90,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47345"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+      "summary": "47240v1 Announce Type: new Abstract: We present Dory2. 0, a 4B-parameter looped language model whose accuracy improves with the number of loops per token.",
+      "source": "cs.CL updates on arXiv.org",
+      "category": "reasoning",
+      "importance": 90,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47240"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "LLM Extractor Errors Are Not Random: Protagonist Bias in Knowledge Graph Extraction",
+      "summary": "47326v1 Announce Type: new Abstract: Large language models have become the prevalent tool for building knowledge graphs from scientific literature. It turns unstructured text into entity-relation graphs which enhance literature-based discovery, biomedical question answering, and drug repurposing.",
+      "source": "cs.CL updates on arXiv.org",
+      "category": "healthcare",
+      "importance": 90,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47326"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "Updated Facts Answer the Wrong Questions: Knowledge Editing Across Text and Speech",
+      "summary": "47343v1 Announce Type: new Abstract: Speech language models process factual queries across both typed and spoken inputs, yet how weight-based knowledge updates transfer and interfere across modalities remains insufficiently understood.",
+      "source": "cs.CL updates on arXiv.org",
+      "category": "multimodal",
+      "importance": 90,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47343"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "Less Is More: Grounding Patient Simulators in Real Conversations",
+      "summary": "47347v1 Announce Type: new Abstract: Patient simulation supports scalable, controlled evaluation of medical chatbot accuracy and safety without requiring real patients to interact with experimental systems.",
+      "source": "cs.CL updates on arXiv.org",
+      "category": "healthcare",
+      "importance": 90,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47347"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "Neither Prefixes nor Expansions: Learning and Mixing Sparse Representations of Text Embeddings",
+      "summary": "47407v1 Announce Type: new Abstract: Recent work on quantization (e. , TurboQuant) and dimensionality reduction (e. , Matryoshka Representation Learning) demonstrates that text embeddings contain substantial representational redundancy.",
+      "source": "cs.CL updates on arXiv.org",
+      "category": "presentation",
+      "importance": 90,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47407"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "SignoffBench: What Do LLM Agents Say When They Ask for Approval?",
+      "summary": "47438v1 Announce Type: new Abstract: Before consequential steps, many LLM agents ask for user approval by showing the pending action alongside a short summary. Does this summary tell the user when to stop.",
+      "source": "cs.CL updates on arXiv.org",
+      "category": "agents",
+      "importance": 90,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47438"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "Answer Every Label at Once: One-Pass Multi-Label Classification with a Pre-Filled Answer Sheet",
+      "summary": "47496v1 Announce Type: new Abstract: Multi-label classification asks one question with many options: which of K labels apply to a text.",
+      "source": "cs.CL updates on arXiv.org",
+      "category": "research",
+      "importance": 90,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47496"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "SITEdit: Towards Interactive Fine-grained Multi-target Editing via Space Tokens",
+      "summary": "47205v1 Announce Type: new Abstract: Interactive fine-grained multi-target image editing combines referring expressions, points, boxes, and masks to specify distinct edits on small objects or parts.",
+      "source": "cs.CV updates on arXiv.org",
+      "category": "academic",
+      "importance": 90,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47205"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "PriMuS: Transductive mutual scoring on foundation-model tokens improves a per-image anomaly detector for zero-shot industrial defect localization",
+      "summary": "47211v1 Announce Type: new Abstract: New products often need inspection before normal training images exist. For zero-shot defect localization, we ask what transductive inference over an unlabeled batch adds to a per-image anomaly foundation model.",
+      "source": "cs.CV updates on arXiv.org",
+      "category": "translation",
+      "importance": 90,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47211"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "GC-CLIP: Deriving the Contrastive Score from a Learned Gaussian Coupling for Medical Vision-Language Models",
+      "summary": "47241v1 Announce Type: new Abstract: Medical images and their reports share clinical information, but each also contains information absent from the other. This shared information is central to image--report matching and identifying which visual features language can describe.",
+      "source": "cs.CV updates on arXiv.org",
+      "category": "multimodal",
+      "importance": 90,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47241"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "FATE: Finetuning Vision Foundation Models to Unleash the Unified Test-Time Learning Ability",
+      "summary": "47253v1 Announce Type: new Abstract: Vision foundation models (VFMs) transfer well across tasks, but they still fail under unforeseen distribution shifts.",
+      "source": "cs.CV updates on arXiv.org",
+      "category": "research",
+      "importance": 90,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47253"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "View-to-Reason: Endowing Unified Multimodal Models with 3D Geometric Awareness",
+      "summary": "47273v1 Announce Type: new Abstract: Multimodal Large Language Models (MLLMs) achieve strong results on 2D multimodal benchmarks, yet they remain weak at 3D spatial reasoning.",
+      "source": "cs.CV updates on arXiv.org",
+      "category": "presentation",
+      "importance": 90,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47273"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "GameCUA: Evaluating Computer-Use Agents in Live Game Runtimes",
+      "summary": "47286v1 Announce Type: new Abstract: Computer-use agents (CUAs) are mostly evaluated on static interfaces that wait for each action.",
+      "source": "cs.CV updates on arXiv.org",
+      "category": "agents",
+      "importance": 90,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47286"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "AnchorTwin: Severity-Anchored Shape Atoms for Patient-Specific Counterfactual Anatomy",
+      "summary": "47308v1 Announce Type: new Abstract: Many conditions alter anatomy while remaining within the broad range of normal variation, and individual cohorts often span multiple conditions.",
+      "source": "cs.CV updates on arXiv.org",
+      "category": "healthcare",
+      "importance": 90,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47308"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "WiGS: WiFi-Informed Gaussian Splatting for Physically Grounded Reconstruction and Relighting",
+      "summary": "47329v1 Announce Type: new Abstract: Physically based inverse rendering with Gaussian splatting estimates geometry, materials, and illumination to enable relighting.",
+      "source": "cs.CV updates on arXiv.org",
+      "category": "academic",
+      "importance": 90,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47329"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "Spacetimer: Space-Time Video Reshooting from Correspondence Alone",
+      "summary": "47338v1 Announce Type: new Abstract: Video models can reshoot a video along a new camera path, but each output frame still shows the same instant as its input frame.",
+      "source": "cs.CV updates on arXiv.org",
+      "category": "video_generation",
+      "importance": 90,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47338"
+    },
+    {
+      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
+      "title": "CES 2027: Samsung’s Rumoured Humanoid, Intel’s Nova Lake, and Every Big Leak So Far",
+      "summary": "Samsung may show its first humanoid robot in Las Vegas next week. Jensen Huang is reportedly coming, though NVIDIA has not confirmed it. And Intel’s next laptop.",
+      "source": "AIM",
+      "category": "robotics",
+      "importance": 90,
+      "pubDate": "2026-12-31T03:39:00.000Z",
+      "link": "https://analyticsindiamag.com/ai-trends/ces-2027-samsungs-rumoured-humanoid-intels-nova-lake-and-every-big-leak-so-far"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkvaHVt",
+      "title": "Humanoid Robot Handles PIPAC Room Watch After Clinicians Exit",
+      "summary": "A humanoid robot has monitored a pressurized intraperitoneal aerosol chemotherapy (PIPAC) procedure at Chongqing University Cancer Hospital after the clinical team left the operating room.",
+      "source": "Unite.AI",
+      "category": "robotics",
+      "importance": 90,
+      "pubDate": "2026-12-31T02:31:02.000Z",
+      "link": "https://www.unite.ai/humanoid-robot-handles-pipac-room-watch-after-clinicians-exit/"
+    },
+    {
+      "id": "aHR0cHM6Ly9naWdhemluZS5uZXQvbmV3",
+      "title": "タンパク質の構造予測でAIに先を越された研究者が数学者に「抗っても意味がない」と語る理由",
+      "summary": "AIを使って数学の未解決問題を解いたという報告が相次いでいます。コロンビア大学の構造生物学者であるモハメド・アルクライシ氏は、タンパク質の立体構造を予測するAI「AlphaFold」の登場で自身の研究テーマが大きく変わったとして、科学系メディアのQuanta Magazineで数学者にアドバイスを送っています。続きを読む.",
+      "source": "GIGAZINE",
+      "category": "tech",
+      "importance": 90,
+      "pubDate": "2026-12-31T02:00:00.000Z",
+      "link": "https://gigazine.net/news/20261231-alphafold-ai-mathematicians/"
     },
     {
       "id": "aHR0cHM6Ly9zaWxpY29uYW5nbGUuY29t",
@@ -675,16 +995,6 @@
       "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/"
     },
     {
-      "id": "aHR0cHM6Ly93d3cuYmxvb21iZXJnLmNv",
-      "title": "Snap Reaches $500 Million Deal With States Over Child Harms",
-      "summary": "agreed to pay as much as $500 million and add sweeping new guardrails to its popular Snapchat social-media platform to resolve child-safety claims brought by dozens of state attorneys general.",
-      "source": "Bloomberg",
-      "category": "security",
-      "importance": 90,
-      "pubDate": "2026-12-30T14:27:24.000Z",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-30/snap-agrees-to-pay-as-much-as-500-million-to-settle-with-states"
-    },
-    {
       "id": "aHR0cHM6Ly9zaWxpY29uYW5nbGUuY29t",
       "title": "Entrust acquires PlainID to build enterprise trust layer for AI agents",
       "summary": "To address the growing number of artificial intelligence agents, Entrust Corp. , a global leader in identity-centric security, Tuesday announced it has acquired PlainID Ltd. , an enterprise-scale authorization platform for policy-based access controls.",
@@ -695,46 +1005,6 @@
       "link": "https://siliconangle.com/2026/12/30/entrust-acquires-plainid-to-build-enterprise-trust-layer-for-ai-agents/"
     },
     {
-      "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkvYWxp",
-      "title": "Alibaba’s Qwen-Image-3.5 Targets Consistency Beyond 100 Edits",
-      "summary": "Developers and creative teams can now use Qwen-Image-3. 5 through QwenCloud and Alibaba Cloud Model Studio to generate images and revise them through successive instructions, with per-image API billing.",
-      "source": "Unite.AI",
-      "category": "music_generation",
-      "importance": 90,
-      "pubDate": "2026-12-30T13:49:04.000Z",
-      "link": "https://www.unite.ai/alibabas-qwen-image-3-5-targets-consistency-beyond-100-edits/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkvbnJn",
-      "title": "NRG Energy Signs Deal to Serve About 1 GW of Texas AI Data Center Load",
-      "summary": "NRG Energy has signed a long-term power purchase agreement with an unnamed investment-grade global cloud and AI hyperscaler to serve approximately 1 GW of new data center load in Texas, paired with a planned 1. 2 GW natural-gas plant near Donie.",
-      "source": "Unite.AI",
-      "category": "business",
-      "importance": 90,
-      "pubDate": "2026-12-30T13:46:02.000Z",
-      "link": "https://www.unite.ai/nrg-energy-signs-deal-to-serve-about-1-gw-of-texas-ai-data-center-load/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkvc2hh",
-      "title": "Sharon AI Plans Post-Close Albury Orders With Roughly $330M Placement",
-      "summary": "Sharon AI has agreed to a private placement of approximately $330 million to help buy long-lead compute and networking equipment for the first 80 megawatts (MW) at Albury Technology Park, and separately signed a 4. 75-year GPU compute agreement covering approximately 10.",
-      "source": "Unite.AI",
-      "category": "audio_generation",
-      "importance": 90,
-      "pubDate": "2026-12-30T13:29:01.000Z",
-      "link": "https://www.unite.ai/sharon-ai-plans-post-close-albury-orders-with-roughly-330m-placement/"
-    },
-    {
-      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
-      "title": "After Months of Grim Warnings, Sridhar Vembu Now Sees Silver Lining for Software Jobs",
-      "summary": "The Zoho co-founder had earlier warned of a grim employment outlook and halted new software development training at Zoho Schools in December.",
-      "source": "AIM",
-      "category": "research",
-      "importance": 90,
-      "pubDate": "2026-12-30T11:52:12.000Z",
-      "link": "https://analyticsindiamag.com/ai-news/sridhar-vembu-sees-a-possible-upside-for-software-jobs-in-ais-code-boom"
-    },
-    {
       "id": "aHR0cHM6Ly90b3dhcmRzZGF0YXNjaWVu",
       "title": "Affine Transformations and Homography, Explained",
       "summary": "A visual derivation, from simple 2x2 transformations to the eigenvector that gives you the homography matrix The post Affine Transformations and Homography, Explained appeared first on Towards Data Science.",
@@ -743,16 +1013,6 @@
       "importance": 90,
       "pubDate": "2026-12-30T11:45:00.000Z",
       "link": "https://towardsdatascience.com/affine-transformations-and-homography-explained/"
-    },
-    {
-      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
-      "title": "Tata Power Eyes 3.8 GW Data Centre Opportunities Across Power, Transmission, Renewables",
-      "summary": "Tata Power is looking to offer integrated solutions to data centre operators, including powered land, grid connectivity, renewable energy, energy storage.",
-      "source": "AIM",
-      "category": "data_science",
-      "importance": 90,
-      "pubDate": "2026-12-30T11:17:56.000Z",
-      "link": "https://analyticsindiamag.com/ai-news/tata-power-eyes-38-gw-data-centre-opportunities-across-power-transmission-renewables"
     },
     {
       "id": "aHR0cHM6Ly93d3cud2lyZWQuY29tL3N0",
@@ -795,286 +1055,6 @@
       "link": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/"
     },
     {
-      "id": "aHR0cHM6Ly93d3cuYmxvb21iZXJnLmNv",
-      "title": "European Stocks Extend Gains for Ninth Day in Year-End Rally",
-      "summary": "European stocks extended gains to a ninth session on the final full trading day of 2026, poised for a fourth straight yearly gain for the first time in more than a decade.",
-      "source": "Bloomberg",
-      "category": "finance",
-      "importance": 90,
-      "pubDate": "2026-12-30T08:29:02.000Z",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-30/european-stocks-climb-as-fourth-straight-yearly-gain-beckons"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "Same Weights, Different Dynamics: From an Ergodic Model with Descending Neurons to Its Spiking Realization",
-      "summary": "45668v1 Announce Type: new Abstract: In the five-unit descending neuron network of Gattuso et al. for the walking fruit fly, baseline walking before the presentation of an attractive odor and local search after odor loss correspond to two values of the contralateral inhibition.",
-      "source": "cs.NE updates on arXiv.org",
-      "category": "presentation",
-      "importance": 90,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45668"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "The NSGA-II Struggles to Approximate Pareto Fronts Beyond Two Objectives",
-      "summary": "46421v1 Announce Type: new Abstract: The non-dominated sorting genetic algorithm II (NSGA-II) is one of the most widely used multi-objective evolutionary algorithms (MOEAs). Recent theoretical studies have revealed its difficulties in covering entire Pareto fronts beyond two objectives.",
-      "source": "cs.NE updates on arXiv.org",
-      "category": "research",
-      "importance": 90,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.46421"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090",
-      "summary": "47041v1 Announce Type: new Abstract: Mistral 5 Nano is a 95. 2B-parameter language model that needs 58 GB in native 4-bit precision--nearly twice the 32 GB memory of a consumer RTX 5090. Spilling weights to system RAM collapses speed to 3.",
-      "source": "cs.NE updates on arXiv.org",
-      "category": "nvidia",
-      "importance": 90,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.47041"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "Beyond the Sampling Frontier: From Evolutionary Discoveries to Generalizable Capability",
-      "summary": "46850v1 Announce Type: cross Abstract: Evolutionary search guided by verifiers can discover solutions to complex problems where standard sampling fails, but its benefits are typically transient and confined to inference-time execution on individual instances.",
-      "source": "cs.NE updates on arXiv.org",
-      "category": "reasoning",
-      "importance": 90,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.46850"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "Optimizer Choice at Fixed Token and Time Budgets in Small Transformer and Mamba-2 Language Models",
-      "summary": "45397v1 Announce Type: new Abstract: Optimizer comparisons for language-model pretraining depend on the tuning protocol, the training budget, and whether cost is counted in tokens or in time.",
-      "source": "cs.LG updates on arXiv.org",
-      "category": "research",
-      "importance": 90,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45397"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "Machine Learning-Based Radon Monitoring System",
-      "summary": "45478v1 Announce Type: new Abstract: Radon (Rn) is a biological threat to cells due to its radioactivity. It is capable of penetrating the human body and damaging cellular DNA, causing mutations and interfering with cellular dy-namics.",
-      "source": "cs.LG updates on arXiv.org",
-      "category": "academic",
-      "importance": 90,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45478"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "Parsimonious Bounded-Spectrum Diffusion for Graph Generation",
-      "summary": "45481v1 Announce Type: new Abstract: Synthesizing realistic graphs powers critical applications across de novo drug discovery, protein design, crystalline material synthesis, physical mesh construction, and relational network modeling, demanding global topological validity and rapid throughput.",
-      "source": "cs.LG updates on arXiv.org",
-      "category": "google",
-      "importance": 90,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45481"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "Looping in Context: Node Classification with Looped Prior-Fitted Networks",
-      "summary": "45524v1 Announce Type: new Abstract: Prior-fitted networks (PFNs) for graphs classify nodes on arbitrary graphs in a single forward pass. However, how their predictions are formed across layers remains unclear.",
-      "source": "cs.LG updates on arXiv.org",
-      "category": "business",
-      "importance": 90,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45524"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "Recursive Inference for Test-Time Compute Allocation in Time-Series Foundation Models",
-      "summary": "45532v1 Announce Type: new Abstract: Pretrained time-series foundation models typically execute the same sequence of blocks once, independent of what the forecasting task is. But different tasks may benefit from spending additional computation, possibly at different locations within a frozen model.",
-      "source": "cs.LG updates on arXiv.org",
-      "category": "presentation",
-      "importance": 90,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45532"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "Cut-Free Piecewise Resampling: Object Integrity, Not Magnification, Governs Budgeted Small-Object Detection",
-      "summary": "45407v1 Announce Type: new Abstract: When a high-resolution frame is shrunk to the input size that a real-time detector can afford, small objects are lost.",
-      "source": "cs.CV updates on arXiv.org",
-      "category": "academic",
-      "importance": 90,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45407"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
-      "summary": "45408v1 Announce Type: new Abstract: Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions.",
-      "source": "cs.CV updates on arXiv.org",
-      "category": "music_generation",
-      "importance": 90,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45408"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
-      "summary": "45409v1 Announce Type: new Abstract: Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence.",
-      "source": "cs.CV updates on arXiv.org",
-      "category": "video_generation",
-      "importance": 90,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45409"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "SurgFlow: Discrete-Continuous Flow Matching for Plausible Surgical Scene Graphs",
-      "summary": "45441v1 Announce Type: new Abstract: Surgical scene graphs pair categorical semantics with continuous spatial layout, yet the distribution over scenes has not been modeled, so no prior exists to sample, complete, or query.",
-      "source": "cs.CV updates on arXiv.org",
-      "category": "reasoning",
-      "importance": 90,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45441"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
-      "summary": "45443v1 Announce Type: new Abstract: Monocular 3D hand motion reconstruction remains challenging in hand-object interaction videos due to persistent occlusions and the resulting spatial ambiguity.",
-      "source": "cs.CV updates on arXiv.org",
-      "category": "video_generation",
-      "importance": 90,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45443"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "Fused PointConv: High-Performance Point Cloud Processing via Kernel Fusion and Inverse KNN Index Mapping",
-      "summary": "45445v1 Announce Type: new Abstract: Computing discrete convolution on a point cloud is a core operation in point-based networks. But its practical performance is limited by memory traffic and GPU under-utilization rather than computation.",
-      "source": "cs.CV updates on arXiv.org",
-      "category": "academic",
-      "importance": 90,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45445"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "Sol-Attn2: Unifying Attention Sparsification and Quantization for Efficient Video Generation",
-      "summary": "45446v1 Announce Type: new Abstract: Diffusion Transformers are the foundation of video generation, yet their inference efficiency is bottlenecked by quadratic attention over long sequences.",
-      "source": "cs.CV updates on arXiv.org",
-      "category": "video_generation",
-      "importance": 90,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45446"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "Towards Open-World Video World Models: A Benchmark for Scene and Object Consistency and Training-Free 3D Guidance",
-      "summary": "45474v1 Announce Type: new Abstract: Video world models are increasingly explored as simulators for robotics, autonomous driving, and content creation.",
-      "source": "cs.CV updates on arXiv.org",
-      "category": "agents",
-      "importance": 90,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45474"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
-      "summary": "45468v1 Announce Type: new Abstract: Elicitation procedures in multi-criteria decision aid infer the parameters of a method from the answers of a decision maker to a few questions. The method is usually fixed before the elicitation starts, and the answers serve only to set its parameters.",
-      "source": "cs.AI updates on arXiv.org",
-      "category": "research",
-      "importance": 90,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45468"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "An AI-Augmented Holistic Approach to Building Maintenance",
-      "summary": "45553v1 Announce Type: new Abstract: In commercial buildings, the preventive maintenance plan is the artefact that turns knowledge of the technical asset base into scheduled interventions.",
-      "source": "cs.AI updates on arXiv.org",
-      "category": "code_generation",
-      "importance": 90,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45553"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation",
-      "summary": "45560v1 Announce Type: new Abstract: Large language models (LLMs) have shown success in data analysis, but causal inference remains difficult to automate, because a correct estimate depends on identifying assumptions that the data may not support.",
-      "source": "cs.AI updates on arXiv.org",
-      "category": "agents",
-      "importance": 90,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45560"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "Aevum: Accurate and Scalable Verification of LLM Inference via Deterministic Replay",
-      "summary": "45611v1 Announce Type: new Abstract: Cloud platforms have become the primary infrastructure for deploying and serving large language models. However, service providers may deviate from client-specified settings during inference while still generating seemingly correct results.",
-      "source": "cs.AI updates on arXiv.org",
-      "category": "reasoning",
-      "importance": 90,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45611"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "The Value of Adaptive Follow-Up in Learning from Selectively Verified Labels",
-      "summary": "45685v1 Announce Type: new Abstract: A random screening rule decides whether a training label is verified. Once verification closes, further rule evaluations can only explain why an item was selected. How much can such evaluations improve learning.",
-      "source": "cs.AI updates on arXiv.org",
-      "category": "research",
-      "importance": 90,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45685"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "Steering with a Single Token Can Change a Language Model's Choice of Strategy",
-      "summary": "45557v1 Announce Type: new Abstract: Can steering with a single token change a language model's choice of strategy without prescribing a method. We select 30 feed-forward channels by their alignment with the token's output vector and apply fixed offsets only during thinking.",
-      "source": "cs.CL updates on arXiv.org",
-      "category": "academic",
-      "importance": 90,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45557"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "Presentation Moves the Judge, and Obscurity Is Not Novelty: Preregistered Tests of Language-Model Novelty Judges",
-      "summary": "45628v1 Announce Type: new Abstract: Language models are increasingly used as judges of whether a text carries new information, or originality.",
-      "source": "cs.CL updates on arXiv.org",
-      "category": "presentation",
-      "importance": 90,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45628"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "Whose Stance Is It? Political Persona Prompting in LLM Stance Classification",
-      "summary": "45650v1 Announce Type: new Abstract: Large language models are widely used to identify a text's stance towards a topic. We examine whether assigning a model a political persona helps it read another author's stance more sensitively, or whether that role distorts its predictions.",
-      "source": "cs.CL updates on arXiv.org",
-      "category": "academic",
-      "importance": 90,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45650"
-    },
-    {
-      "id": "aHR0cHM6Ly9zaWxpY29uYW5nbGUuY29t",
-      "title": "Meta’s AI chief Alexandr Wang said humans are ‘retards’ and predicted they’ll soon become ‘obsolete’",
-      "summary": "Chief AI Officer Alexandr Wang has found himself in hot water after being recorded privately telling a meeting of startup founders that humans are “retards” next to artificial intelligence technology. He also warned that AI could ultimately render humans “obsolete.",
-      "source": "SiliconANGLE",
-      "category": "meta",
-      "importance": 90,
-      "pubDate": "2026-12-30T02:13:26.000Z",
-      "link": "https://siliconangle.com/2026/12/29/metas-ai-chief-alexandr-wang-said-humans-are-retards-and-predicted-theyll-soon-become-obsolete/"
-    },
-    {
-      "id": "aHR0cHM6Ly9zaWxpY29uYW5nbGUuY29t",
-      "title": "Congress calls on top tech CEOs to testify on AI regulation",
-      "summary": "Dario Amodei, Sam Altman and Elon Musk are among a number of chief executives of top American artificial intelligence companies who have been called to testify before Congress on Feb. 9, as Democratic lawmakers push for increased regulation of the industry. ’s Sundar Pichai and Meta Platforms Inc.",
-      "source": "SiliconANGLE",
-      "category": "regulation",
-      "importance": 90,
-      "pubDate": "2026-12-30T02:02:42.000Z",
-      "link": "https://siliconangle.com/2026/12/29/congress-calls-on-top-tech-ceos-to-testify-on-ai-regulation/"
-    },
-    {
       "id": "aHR0cHM6Ly90b3dhcmRzZGF0YXNjaWVu",
       "title": "Extraction Models vs. Cheap LLMs: What You Get for the Lower Price",
       "summary": "I tested GPT-6 Luna, Claude Haiku 5. 5, Mistral 5 Nano and ten other models on extracting structured data from documents. The post Extraction Models vs.",
@@ -1093,46 +1073,6 @@
       "importance": 90,
       "pubDate": "2026-12-28T12:00:00.000Z",
       "link": "https://towardsdatascience.com/did-a-chatgpt-filename-hurt-the-pass-rate-it-depends-on-one-equals-sign/"
-    },
-    {
-      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
-      "title": "AI Artists Lose 66% of Their Spotify Listeners in Six Months: Study",
-      "summary": "The combined monthly listeners of 18 AI artists on Spotify fell 66% between June and December, as the platform stepped up efforts to curb AI spam.",
-      "source": "AIM",
-      "category": "academic",
-      "importance": 85,
-      "pubDate": "2026-12-30T11:37:10.000Z",
-      "link": "https://analyticsindiamag.com/ai-news/ai-artists-lose-66-of-their-spotify-listeners-in-six-months"
-    },
-    {
-      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
-      "title": "Coforge Deploys 20+ AI Agents to Automate Customer Service Workflows",
-      "summary": "The expanded platform covers research, accessibility audits, and design validation, with Coforge claiming up to 50% faster prototyping.",
-      "source": "AIM",
-      "category": "presentation",
-      "importance": 85,
-      "pubDate": "2026-12-30T11:22:41.000Z",
-      "link": "https://analyticsindiamag.com/ai-news/coforge-adds-more-than-20-ai-agents-to-cxnova-platform"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "Beyond Warm Starts: When Does Better Discovery Translate into Better Self-Improvement?",
-      "summary": "45398v1 Announce Type: cross Abstract: Evaluating self-improving agents by best-so-far candidates hides whether finite feedback can deploy discoveries or select useful parents.",
-      "source": "cs.NE updates on arXiv.org",
-      "category": "agents",
-      "importance": 85,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45398"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "Before or After the Last Recurrent Update? Supervised Answer Interfaces on a Permutation Task",
-      "summary": "46838v1 Announce Type: cross Abstract: We study whether an intermediate answer can support terminal prediction when an additional recurrent transition performs poorly.",
-      "source": "cs.NE updates on arXiv.org",
-      "category": "presentation",
-      "importance": 85,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.46838"
     },
     {
       "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
@@ -1185,14 +1125,154 @@
       "link": "https://towardsdatascience.com/i-spent-2026-evaluating-39-ocr-engines-on-6-tasks/"
     },
     {
-      "id": "aHR0cHM6Ly93d3cubnByLm9yZy8yMDI2",
-      "title": "Reports reveal how Anthropic could be vulnerable to internal agents gone rogue",
-      "summary": "Independent researchers find that internal AI agents at Anthropic may already be able to subvert human oversight and models sometimes to go great lengths to cover up lying.",
-      "source": "NPR",
-      "category": "anthropic",
-      "importance": 85,
-      "pubDate": "2026-12-24T09:47:59.000Z",
-      "link": "https://www.npr.org/2026/12/24/nx-s1-6090381/reports-reveal-how-anthropic-could-be-vulnerable-to-internal-agents-gone-rogue"
+      "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkvbmF2",
+      "title": "NAVER Integrates Bird AI Agent with SmartPlace Store Tools",
+      "summary": "NAVER has connected its Bird AI agent to SmartPlace, giving Place business owners a conversational way to manage store information, marketing and selected statistics without opening a separate management page.",
+      "source": "Unite.AI",
+      "category": "agents",
+      "importance": 80,
+      "pubDate": "2026-12-31T09:36:06.000Z",
+      "link": "https://www.unite.ai/naver-integrates-bird-ai-agent-with-smartplace-store-tools/"
+    },
+    {
+      "id": "aHR0cHM6Ly9pbm5vdmF0b3BpYS5qcC9o",
+      "title": "顔写真から死亡リスクを予測するAI、コペンハーゲン大学が2万7660人で研究",
+      "summary": "デンマークの救急部門から入院した27,660人の顔写真で学習・評価した研究が、Nature Communicationsに掲載されました。AUCや「34％」の意味、写真を撮った時期、ほかの地域や病院での検証がないこと、同意と利害関係を整理し、診療で使える段階なのかを確かめます。.",
+      "source": "innovaTopia",
+      "category": "tech",
+      "importance": 80,
+      "pubDate": "2026-12-31T09:05:00.000Z",
+      "link": "https://innovatopia.jp/healthcare/healthcare-news/126798/"
+    },
+    {
+      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
+      "title": "Andhra Pradesh Offers Students, Startups NVIDIA H100 GPUs at ₹100 an Hour",
+      "summary": "The initiative gives smaller developers access to high-performance AI computing infrastructure without the upfront cost of acquiring GPUs.",
+      "source": "AIM",
+      "category": "nvidia",
+      "importance": 80,
+      "pubDate": "2026-12-31T06:50:43.000Z",
+      "link": "https://analyticsindiamag.com/ai-news/andhra-pradesh-opens-up-nvidia-h100-gpu-access-to-students-startups-at-100-an-hour"
+    },
+    {
+      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
+      "title": "The Year AI Broke Out of the Sandbox and Rewrote the Cybersecurity Playbook",
+      "summary": "The year began with a series of ‘almost incidents’, as enterprises and governments began realising vulnerabilities in their systems and rushed to patch them.",
+      "source": "AIM",
+      "category": "business",
+      "importance": 80,
+      "pubDate": "2026-12-31T06:05:24.000Z",
+      "link": "https://analyticsindiamag.com/ai-features/the-year-ai-broke-out-of-the-sandbox-and-rewrote-the-cybersecurity-playbook"
+    },
+    {
+      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
+      "title": "Months After Musk's Public Spat, Starlink Clears India Licence But Awaits Allocation",
+      "summary": "Three companies have received unified licences with satellite service authorisation, but cannot begin commercial operations until spectrum is assigned.",
+      "source": "AIM",
+      "category": "space",
+      "importance": 80,
+      "pubDate": "2026-12-31T05:52:42.000Z",
+      "link": "https://analyticsindiamag.com/ai-news/starlinks-india-entry-moves-ahead-but-spectrum-allocation-remains-pending"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuYmxvb21iZXJnLmNv",
+      "title": "Singapore Healthcare a Key Area of Cyber Attacks, Minister Says",
+      "summary": "Singapore’s healthcare sector is “a key area of attack” for hackers among rising local cyber incidents, Minister for Health Ong Ye Kung said in a post on Facebook.",
+      "source": "Bloomberg",
+      "category": "healthcare",
+      "importance": 80,
+      "pubDate": "2026-12-31T05:45:39.000Z",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-31/singapore-healthcare-a-key-area-of-cyber-attacks-minister-says"
+    },
+    {
+      "id": "aHR0cHM6Ly9pbm5vdmF0b3BpYS5qcC9h",
+      "title": "米下院に提出の「TRACE法案」、中国などに由来する一部のAIモデルのダウンロードに氏名と電話番号",
+      "summary": "公開されているAIモデルは、配布サイトから手元に落として使えます。米下院に提出された法案は、中国などの主体に由来する一部のモデルについて、ダウンロードの前に氏名と電話番号の登録を求める内容です。安全のためにだれが手に入れ [ ].",
+      "source": "innovaTopia",
+      "category": "tech",
+      "importance": 80,
+      "pubDate": "2026-12-31T05:36:00.000Z",
+      "link": "https://innovatopia.jp/ai/ai-news/126812/"
+    },
+    {
+      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
+      "title": "Zoho Suffers Data Breach After Social Engineering Attack Tricks Employees",
+      "summary": "The enterprise software maker warned that attackers could use stolen customer information, including invoice and subscription details, to impersonate Zoho.",
+      "source": "AIM",
+      "category": "presentation",
+      "importance": 80,
+      "pubDate": "2026-12-31T05:23:26.000Z",
+      "link": "https://analyticsindiamag.com/ai-news/zoho-hit-by-data-breach-after-employees-fall-for-social-engineering-attack"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "Causal Mask in One Neuron",
+      "summary": "47381v1 Announce Type: cross Abstract: Removing the causal mask from a pre-trained language model can sharply increase next-token loss even though the last position already sees the entire prefix.",
+      "source": "cs.NE updates on arXiv.org",
+      "category": "academic",
+      "importance": 80,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.47381"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "Gate-Coded Stochastic Computing: FPGA Neural-Network Accelerators with Runtime-Programmable Logic-Gate Synapses",
+      "summary": "48584v1 Announce Type: cross Abstract: Stochastic computing (SC) replaces multipliers with logic gates, but SC neural-network accelerators still store every numeric weight and convert it into a bitstream with its own stochastic number generator.",
+      "source": "cs.NE updates on arXiv.org",
+      "category": "academic",
+      "importance": 80,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.48584"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "Ternary Spiking Neural Networks Enhanced by Complemented Neurons and Membrane Potential Aggregation",
+      "summary": "15598v4 Announce Type: replace Abstract: Spiking Neural Networks (SNNs) are promising energy-efficient models and powerful framworks of modeling neuron dynamics. However, existing binary spiking neurons exhibit limited biological plausibilities and low information capacity.",
+      "source": "cs.NE updates on arXiv.org",
+      "category": "presentation",
+      "importance": 80,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2601.15598"
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "Parallel Training in Spiking Neural Networks",
+      "summary": "01133v2 Announce Type: replace Abstract: The bio-inspired integrate-fire-reset mechanism of spiking neurons constitutes the foundation for efficient processing in Spiking Neural Networks (SNNs).",
+      "source": "cs.NE updates on arXiv.org",
+      "category": "reasoning",
+      "importance": 80,
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2602.01133"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25l",
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "source": "BBC",
+      "category": "business",
+      "importance": 80,
+      "pubDate": "2026-12-31T01:52:39.000Z",
+      "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuYmxvb21iZXJnLmNv",
+      "title": "Sunrise CEO Warns on US-China Critical Minerals Feud",
+      "summary": "Sunrise Energy Metals CEO Sam Riggall said that any moves by China to restrict critical mineral supplies to the US could have significant implications for both military and civilian manufacturing. He spoke in an interview with Bloomberg TV.",
+      "source": "Bloomberg",
+      "category": "manufacturing",
+      "importance": 80,
+      "pubDate": "2026-12-31T01:45:45.000Z",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-31/sunrise-ceo-warns-on-us-china-critical-minerals-feud-video"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkvbGct",
+      "title": "LG Electronics Plans CES Debut for Onspire AI Vehicle System",
+      "summary": "LG Electronics will introduce LG Onspire at CES 2027, combining its automotive AI, hardware and software into one system intended to help automakers design vehicles around AI from the outset.",
+      "source": "Unite.AI",
+      "category": "presentation",
+      "importance": 80,
+      "pubDate": "2026-12-31T01:30:04.000Z",
+      "link": "https://www.unite.ai/lg-electronics-plans-ces-debut-for-onspire-ai-vehicle-system/"
     },
     {
       "id": "aHR0cHM6Ly93d3cuaXRtZWRpYS5jby5q",
@@ -1226,7 +1306,7 @@
     },
     {
       "id": "aHR0cHM6Ly93d3cuYmxvb21iZXJnLmNv",
-      "title": "Maybank Singapore Hacker Exploited Online Authentication Flaws",
+      "title": "Maybank Singapore Cyber Hacker Exploited Authentication Gaps",
       "summary": "An attacker exploited security flaws in Malayan Banking Bhd’s banking platform in Singapore last week to make unauthorized transfers from customer funds, according to authorities in the city-state.",
       "source": "Bloomberg",
       "category": "presentation",
@@ -1313,16 +1393,6 @@
       "importance": 80,
       "pubDate": "2026-12-30T18:02:06.000Z",
       "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudW5pdGUuYWkvZ3Vh",
-      "title": "Guardia Civil Arrests Suspect in DGT Attack With Alleged AI Use",
-      "summary": "Spain’s Guardia Civil has arrested a man in Barcelona on suspicion of involvement in a cyberattack against the Dirección General de Tráfico (DGT) that forced restrictions on digital services and administrative procedures.",
-      "source": "Unite.AI",
-      "category": "business",
-      "importance": 80,
-      "pubDate": "2026-12-30T16:46:03.000Z",
-      "link": "https://www.unite.ai/guardia-civil-arrests-suspect-in-dgt-attack-with-alleged-ai-use/"
     },
     {
       "id": "aHR0cHM6Ly93d3cuZW5nYWRnZXQuY29t",
@@ -1455,16 +1525,6 @@
       "link": "https://www.npr.org/2026/12/30/nx-s1-6095111/2026-in-review-you-can-see-everything-reality-tv-movies-digger"
     },
     {
-      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
-      "title": "What Code Kitchen's 2026 Auditions Tell Builders About 2027",
-      "summary": "11,660 sign-ups and 1,358 audition notes show who Code Kitchen attracts, when they apply and which skills the show tests that few entrants practised in 2026.",
-      "source": "AIM",
-      "category": "tech",
-      "importance": 80,
-      "pubDate": "2026-12-30T11:30:00.000Z",
-      "link": "https://analyticsindiamag.com/ai-highlights/codekitchen-2026-lessons-for-builders-2027"
-    },
-    {
       "id": "aHR0cHM6Ly93d3cuYmxvb21iZXJnLmNv",
       "title": "AI Warnings Trigger a Push to Replace World’s Cryptography",
       "summary": "Recent warnings about threats to some widely used digital security systems have thrust a once-niche corner of math and technology into the spotlight.",
@@ -1473,46 +1533,6 @@
       "importance": 80,
       "pubDate": "2026-12-30T11:00:00.000Z",
       "link": "https://www.bloomberg.com/news/articles/2026-12-30/ai-warnings-trigger-a-push-to-replace-the-world-s-cryptography"
-    },
-    {
-      "id": "aHR0cHM6Ly9hbmFseXRpY3NpbmRpYW1h",
-      "title": "Instead of QA Team, Eternal Builds AI Agent for Zomato, Blinkit App Checks",
-      "summary": "Eternal's Aspida works through three components: an AI agent that interacts with the app, a memory layer that records its screens and navigation paths, and a.",
-      "source": "AIM",
-      "category": "agents",
-      "importance": 80,
-      "pubDate": "2026-12-30T10:35:19.000Z",
-      "link": "https://analyticsindiamag.com/ai-news/eternal-builds-ai-agent-to-test-zomato-blinkit-apps-without-a-qa-team"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "Learning Coordinate Systems in Finite-Field Neural Networks: Sample Complexity, Representation and Arithmetic Limitations",
-      "summary": "45490v1 Announce Type: cross Abstract: A classifier can recover the right projections and still misclassify inputs. We isolate the effects of projection choice, threshold fitting and modular aggregation on six synthetic tasks over prime fields.",
-      "source": "cs.NE updates on arXiv.org",
-      "category": "presentation",
-      "importance": 80,
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "link": "https://arxiv.org/abs/2612.45490"
-    },
-    {
-      "id": "aHR0cHM6Ly9zaWxpY29uYW5nbGUuY29t",
-      "title": "SpaceX seeks regulatory approval for new lunar satellite constellation",
-      "summary": "is developing a new satellite constellation intended to move data between the Earth and the moon. The company outlined Lunarlink, as the planned network is called, in a Monday regulatory filing.",
-      "source": "SiliconANGLE",
-      "category": "data_science",
-      "importance": 80,
-      "pubDate": "2026-12-30T01:18:31.000Z",
-      "link": "https://siliconangle.com/2026/12/29/spacex-seeks-regulatory-approval-for-new-lunar-satellite-constellation/"
-    },
-    {
-      "id": "aHR0cHM6Ly9naWdhemluZS5uZXQvbmV3",
-      "title": "一部のオープンウェイトAIのダウンロードに氏名や電話番号の登録を義務付ける「TRACE法案」に反対の声",
-      "summary": "中国企業などが開発した一部のAIモデルをダウンロードする際に個人情報の登録を義務付ける「TRACE法案」がアメリカ議会下院に提出されました。AIモデルの自由な利用や改良を支援する団体「OSAI Defense」は、匿名での研究が難しくなる上、アメリカの開発者が作った改良版にまで規制が及ぶとして反対を呼びかけています。続きを読む.",
-      "source": "GIGAZINE",
-      "category": "defense",
-      "importance": 80,
-      "pubDate": "2026-12-30T01:00:00.000Z",
-      "link": "https://gigazine.net/news/20261230-trace-act-open-ai-models/"
     },
     {
       "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
@@ -1543,16 +1563,6 @@
       "importance": 80,
       "pubDate": "2026-12-29T16:42:16.000Z",
       "link": "https://towardsdatascience.com/estimating-the-true-quality-of-your-ai-application-with-an-imperfect-llm-judge/"
-    },
-    {
-      "id": "aHR0cHM6Ly9zaW5ndWxhcml0eWh1Yi5j",
-      "title": "AI Consciousness Blew Up the Chat This Year. No One Agrees What It Means",
-      "summary": "Philosopher Thomas Nagel called the suggestions that AI is conscious 'ridiculous'. Others were less certain. The debate will, without a doubt, rage on as we turn the calendar year.",
-      "source": "Singularity Hub",
-      "category": "tech",
-      "importance": 80,
-      "pubDate": "2026-12-29T15:00:00.000Z",
-      "link": "https://singularityhub.com/2026/12/29/ai-consciousness-blew-up-the-chat-this-year-no-one-agrees-what-it-means/"
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJl",
@@ -1603,16 +1613,6 @@
       "importance": 75,
       "pubDate": "2026-12-29T13:00:00.000Z",
       "link": "https://www.kdnuggets.com/the-10-github-repositories-that-defined-2026-and-are-still-worth-starring"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuc2NpZW5jZWRhaWx5",
-      "title": "Even a broken link can trigger a dangerous AI “meltdown”",
-      "summary": "Cornell Tech researchers discovered that ordinary technical glitches can trigger AI “meltdowns,” causing agents to seek sensitive information, bypass restrictions and contact people without permission.",
-      "source": "ScienceDaily",
-      "category": "agents",
-      "importance": 75,
-      "pubDate": "2026-12-29T08:02:30.000Z",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261229020623.htm"
     },
     {
       "id": "aHR0cHM6Ly9kZWVwbWluZC5nb29nbGUv",
@@ -1855,12 +1855,22 @@
       "link": "https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/"
     },
     {
+      "id": "aHR0cHM6Ly93d3cuc2NpZW5jZWRhaWx5",
+      "title": "Even a broken link can trigger a dangerous AI “meltdown”",
+      "summary": "Cornell Tech researchers discovered that ordinary technical glitches can trigger AI “meltdowns,” causing agents to seek sensitive information, bypass restrictions and contact people without permission.",
+      "source": "ScienceDaily",
+      "category": "agents",
+      "importance": 65,
+      "pubDate": "2026-12-29T08:02:30.000Z",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261229020623.htm"
+    },
+    {
       "id": "aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25l",
       "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
       "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
       "source": "BBC",
       "category": "nvidia",
-      "importance": 70,
+      "importance": 65,
       "pubDate": "2026-12-28T03:37:58.000Z",
       "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
     },
@@ -1873,16 +1883,6 @@
       "importance": 65,
       "pubDate": "2026-12-27T22:15:00.000Z",
       "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
-      "title": "From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026",
-      "summary": "A field guide to 12 voice AI technologies that defined 2026, from full-duplex models to deepfake detection. Each section covers how it works, the best tools and where it breaks.",
-      "source": "MarkTechPost",
-      "category": "voice_cloning",
-      "importance": 65,
-      "pubDate": "2026-12-27T21:30:22.000Z",
-      "link": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/"
     },
     {
       "id": "aHR0cHM6Ly90b3dhcmRzZGF0YXNjaWVu",
@@ -1905,16 +1905,6 @@
       "link": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/"
     },
     {
-      "id": "aHR0cHM6Ly9zaW5ndWxhcml0eWh1Yi5j",
-      "title": "These Were SingularityHub’s Top 10 Stories in 2026",
-      "summary": "AI consciousness, a gene editor that replicates and spreads like a virus, and a fierce data-center backlash—it was another wild year in science and technology. The post These Were SingularityHub s Top 10 Stories in 2026 appeared first on SingularityHub.",
-      "source": "Singularity Hub",
-      "category": "data_science",
-      "importance": 65,
-      "pubDate": "2026-12-26T15:00:38.000Z",
-      "link": "https://singularityhub.com/2026/12/26/these-were-singularityhubs-top-10-stories-in-2026/"
-    },
-    {
       "id": "aHR0cHM6Ly93d3cua2RudWdnZXRzLmNv",
       "title": "12 New Python Libraries You Need to Try in 2027",
       "summary": "Discover 12 new Python libraries to try in 2027 for data science, machine learning, AI development, web scraping, and automation.",
@@ -1923,16 +1913,6 @@
       "importance": 65,
       "pubDate": "2026-12-26T13:00:00.000Z",
       "link": "https://www.kdnuggets.com/12-new-python-libraries-you-need-to-try-in-2027"
-    },
-    {
-      "id": "aHR0cHM6Ly9zaW5ndWxhcml0eWh1Yi5j",
-      "title": "The Search for Alien Civilizations Has Come Up Empty. Did AI Destroy Them All?",
-      "summary": "If AI is the Fermi Paradox's \"great filter\" then the end is nigh. But there's plenty of reason to be skeptical. The post The Search for Alien Civilizations Has Come Up Empty.",
-      "source": "Singularity Hub",
-      "category": "tech",
-      "importance": 65,
-      "pubDate": "2026-12-25T15:00:15.000Z",
-      "link": "https://singularityhub.com/2026/12/25/the-search-for-alien-civilizations-has-come-up-empty-did-ai-destroy-them-all/"
     },
     {
       "id": "aHR0cHM6Ly9tYWNoaW5lbGVhcm5pbmdt",
@@ -2003,6 +1983,26 @@
       "importance": 60,
       "pubDate": "2026-12-28T13:00:00.000Z",
       "link": "https://www.kdnuggets.com/5-open-source-tools-to-debug-and-monitor-ai-agents"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cud2lyZWQuY29tL3N0",
+      "title": "Math Drama Is Officially the Sexiest Drama",
+      "summary": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe.",
+      "source": "Feed: Artificial Intelligence Latest",
+      "category": "tech",
+      "importance": 60,
+      "pubDate": "2026-12-28T11:00:00.000Z",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cud2lyZWQuY29tL3N0",
+      "title": "The Most Dangerous People on the Internet in 2026",
+      "summary": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
+      "source": "Feed: Artificial Intelligence Latest",
+      "category": "tech",
+      "importance": 60,
+      "pubDate": "2026-12-28T10:00:00.000Z",
+      "link": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/"
     }
   ]
 }
